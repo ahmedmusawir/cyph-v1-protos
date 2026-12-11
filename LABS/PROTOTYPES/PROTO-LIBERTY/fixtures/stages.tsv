@@ -1,0 +1,49 @@
+# seq	group	label	store	window_start	window_end	dataset	mode	fault	page_size
+1	first	first import	A	2025-01-01	2025-01-31	g1_v1	fresh	none	3
+2	first	first import	B	2025-01-01	2025-01-31	g1_v1	fresh	none	3
+3	replay	the same feed again	A	2025-01-01	2025-01-31	g1_v1	fresh	none	3
+4	replay	the same feed again	B	2025-01-01	2025-01-31	g1_v1	fresh	none	3
+5	overlap	a window that overlaps the first	A	2025-01-20	2025-02-10	g1_v1	fresh	none	3
+6	overlap	a window that overlaps the first	B	2025-01-20	2025-02-10	g1_v1	fresh	none	3
+7	correction	corrected paid amount	A	2025-01-01	2025-01-31	g1_v2	fresh	none	3
+8	correction	corrected quantity and drug code	A	2025-01-01	2025-01-31	g1_v3	fresh	none	3
+9	old version	the first version served again	A	2025-01-01	2025-01-31	g1_v1	fresh	none	3
+10	correction	a real change back, newer marker	A	2025-01-01	2025-01-31	g1_v4	fresh	none	3
+11	contradiction	same marker, different content	A	2025-01-01	2025-01-31	g1_v5	fresh	none	3
+12	vanished	a claim is gone from the feed	A	2025-01-01	2025-01-31	g1_v6	fresh	none	3
+13	correction	store B's corrected paid amount	B	2025-01-01	2025-01-31	g1_v6	fresh	none	3
+14	old version	the first version served again	B	2025-01-01	2025-01-31	g1_v1	fresh	none	3
+15	bad rows	rows that cannot be stored; extra fields	A	2025-03-01	2025-05-31	g2_bad	fresh	none	3
+16	bad rows	the same page again	A	2025-03-01	2025-05-31	g2_bad	fresh	none	3
+17	bad rows	rows that cannot be stored; extra field	B	2025-03-01	2025-05-31	g2_bad	fresh	none	3
+18	failure	the feed fails on page 2	A	2025-06-01	2025-06-30	g3	fresh	feed_error@2	3
+19	restart	restart after: the feed fails on page 2	A	2025-06-01	2025-06-30	g3	resume	none	3
+20	failure	killed after page 2 is stored, before progress	A	2025-07-01	2025-07-31	g3	fresh	kill_after_store@2	3
+21	restart	restart after: killed after page 2 is stored, before progress	A	2025-07-01	2025-07-31	g3	resume	none	3
+22	failure	killed partway through page 2	A	2025-08-01	2025-08-31	g3	fresh	kill_mid_page@2	3
+23	restart	restart after: killed partway through page 2	A	2025-08-01	2025-08-31	g3	resume	none	3
+24	failure	page 2 arrives cut short	A	2025-09-01	2025-09-30	g3	fresh	cut_short@2	3
+25	restart	restart after: page 2 arrives cut short	A	2025-09-01	2025-09-30	g3	resume	none	3
+26	failure	the feed fails on page 2	B	2025-06-01	2025-06-30	g3	fresh	feed_error@2	3
+27	restart	restart after: the feed fails on page 2	B	2025-06-01	2025-06-30	g3	resume	none	3
+28	failure	killed after page 2 is stored, before progress	B	2025-07-01	2025-07-31	g3	fresh	kill_after_store@2	3
+29	restart	restart after: killed after page 2 is stored, before progress	B	2025-07-01	2025-07-31	g3	resume	none	3
+30	failure	killed partway through page 2	B	2025-08-01	2025-08-31	g3	fresh	kill_mid_page@2	3
+31	restart	restart after: killed partway through page 2	B	2025-08-01	2025-08-31	g3	resume	none	3
+32	failure	page 2 arrives cut short	B	2025-09-01	2025-09-30	g3	fresh	cut_short@2	3
+33	restart	restart after: page 2 arrives cut short	B	2025-09-01	2025-09-30	g3	resume	none	3
+34	shifting feed	a claim appears after page 1 is read	A	2025-10-01	2025-10-31	g4_before	fresh	shift_after@1:g4_after	3
+35	shifting feed	one further run	A	2025-10-01	2025-10-31	g4_after	fresh	none	3
+36	shifting feed	a claim appears after page 1 is read	B	2025-10-01	2025-10-31	g4_before	fresh	shift_after@1:g4_after	3
+37	shifting feed	one further run	B	2025-10-01	2025-10-31	g4_after	fresh	none	3
+38	location	one row on page 2 names the other store	A	2025-11-01	2025-11-30	g6_bad	fresh	none	3
+39	location	restart: the refused page is asked for again	A	2025-11-01	2025-11-30	g6_bad	resume	none	3
+40	location	restart after the feed is put right	A	2025-11-01	2025-11-30	g6_good	resume	none	3
+41	location	every row on the page names the other store	A	2025-12-01	2025-12-31	g6_bad	fresh	none	3
+42	location	one row names no location	A	2026-01-01	2026-01-31	g6_bad	fresh	none	3
+43	location	the only row on page 2 names the other store	B	2025-11-01	2025-11-30	g6_bad	fresh	none	3
+44	location	restart after the feed is put right	B	2025-11-01	2025-11-30	g6_good	resume	none	3
+45	cross-store	an id store B has, then a row of store B's location	A	2026-06-01	2026-06-30	g7_probe	fresh	none	1
+46	cross-store	an id store A has, then a row of store A's location	B	2026-06-01	2026-06-30	g7_probe	fresh	none	1
+47	probe	a run opened and closed by the isolation checks	B	2026-07-01	2026-07-31	none	fresh	open_close	3
+48	probe	a run opened and closed by the isolation checks	A	2026-07-01	2026-07-31	none	fresh	open_close	3

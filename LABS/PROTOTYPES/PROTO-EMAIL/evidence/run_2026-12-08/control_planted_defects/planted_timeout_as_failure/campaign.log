@@ -1,0 +1,409 @@
+== reset ==
+database cyph_proto_email emptied: 0 user relations remain
+schema installed: 2 pharmacies, 4 listed recipients, 244 reports, 0 sends, 0 history rows, 0 provider events
+simulator: LISTENING unix:<run-dir>/sim.sock
+
+===== S. Simulator rules, called directly (no ledger) =====
+
+-- S01  same key, same message, inside the window
+  [simulator] check=S01 result=second_call=accepted same_message_id=yes sim_calls=2 sim_dropped=0 sim_messages=1
+
+-- S02  same key, different message, inside the window
+  [simulator] check=S02 result=second_call=conflict sim_calls=2 sim_dropped=0 sim_messages=1
+
+-- S03  same key after the retention window
+  [simulator] check=S03.1 result=at_86399s same_message_id=yes sim_calls=2 sim_dropped=0 sim_messages=1
+  [simulator] check=S03.2 result=at_86400s second_call=accepted same_message_id=no sim_calls=3 sim_dropped=0 sim_messages=2
+
+-- S04  status lookup by the sender's reference
+  [simulator] check=S04 result=expired_key_ref found=True count=2 unknown_ref found=False sim_calls=3 sim_dropped=0 sim_messages=2
+
+-- S05  the two timeouts as the sender sees them
+  [simulator] check=S05.1 result=never_received sender_sees=no_reply sim_calls=0 sim_dropped=1 sim_messages=0
+  [simulator] check=S05.2 result=accepted_response_lost sender_sees=no_reply sim_calls=1 sim_dropped=1 sim_messages=1
+
+-- S06  a rejected call does not bind the key
+  [simulator] check=S06 result=first=rejected:temporary second=accepted sim_calls=2 sim_dropped=0 sim_messages=1
+
+===== A/B. Send identity, preparation, pharmacy boundary =====
+
+-- A01  a plain send is accepted by the provider
+  [scenarios] check=A01 result=ACCEPTED state=ACCEPTED detail=PROVIDER_RESPONSE delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=1
+
+-- A02  E-1: mixed case and trailing space are the same pair
+  [scenarios] check=A02.1 result=ACCEPTED state=ACCEPTED detail=PROVIDER_RESPONSE delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=1
+  [scenarios] check=A02.2 result=dup1=EXISTING dup2=EXISTING same_record=yes send=NOT_CLAIMED:ACCEPTED auto_calls=0 state=ACCEPTED detail=PROVIDER_RESPONSE delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=1
+
+-- A03  E-2: a changed report version is a new send, linked to its predecessor
+  [scenarios] check=A03.1 result=ACCEPTED state=ACCEPTED detail=PROVIDER_RESPONSE delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=1
+  [scenarios] check=A03.2 result=CREATED state=PREPARED detail= delivery= ledger_rows=1 ledger_calls=0 sim_calls=0 sim_dropped=0 sim_messages=0
+  [scenarios] check=A03.3 result=ACCEPTED state=ACCEPTED detail=PROVIDER_RESPONSE delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=1
+  [scenarios] check=A03.4 result=dup=EXISTING auto_calls=0 state=ACCEPTED detail=PROVIDER_RESPONSE delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=1
+  [scenarios] check=A03.5 result= state=ACCEPTED detail=PROVIDER_RESPONSE delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=1
+  [versions] check=A03.v1 version_no=1 predecessor_version=none predecessor_send=none
+  [versions] check=A03.v2 version_no=2 predecessor_version=v1 predecessor_send=v1
+
+-- A04  E-3: an intentional resend of the same version is disabled
+  [refusals] check=A04 result=REFUSED:RESEND_DISABLED ledger_unchanged=yes sim_calls_delta=0 sim_messages_delta=0
+  [scenarios] check=A04 result=auto_calls=0 state=ACCEPTED detail=PROVIDER_RESPONSE delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=1
+
+-- A05  E-16: link mode
+  [scenarios] check=A05 result=ACCEPTED state=ACCEPTED detail=PROVIDER_RESPONSE delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=1
+
+-- A06  E-16: attachment mode
+  [scenarios] check=A06 result=ACCEPTED state=ACCEPTED detail=PROVIDER_RESPONSE delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=1
+
+-- B01  the second pharmacy, its own Reply-To and recipient
+  [scenarios] check=B01 result=ACCEPTED state=ACCEPTED detail=PROVIDER_RESPONSE delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=1
+
+-- B02  a recipient on both pharmacies' lists is allowed for each
+  [scenarios] check=B02 result=ACCEPTED state=ACCEPTED detail=PROVIDER_RESPONSE delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=1
+  [prepared] check=A05 sender=reports@send.cyph-proto.test reply_to=billing@alpha-pharmacy.example recipient=billing@pbm-one.example subject=Report RPT-A05 from Synthetic Pharmacy Alpha mode=LINK body_has_link=yes body_names_report_hash=yes attachment_is_the_report=n/a provider_message_hash_equals_ledger=yes
+  [prepared] check=A06 sender=reports@send.cyph-proto.test reply_to=billing@alpha-pharmacy.example recipient=billing@pbm-one.example subject=Report RPT-A06 from Synthetic Pharmacy Alpha mode=ATTACHMENT body_has_link=no body_names_report_hash=yes attachment_is_the_report=yes provider_message_hash_equals_ledger=yes
+  [prepared] check=B01 sender=reports@send.cyph-proto.test reply_to=billing@bravo-pharmacy.example recipient=billing@pbm-three.example subject=Report RPT-B01 from Synthetic Pharmacy Bravo mode=LINK body_has_link=yes body_names_report_hash=yes attachment_is_the_report=n/a provider_message_hash_equals_ledger=yes
+
+-- A07  E-17: cross-pharmacy pairings are refused before queuing
+  [refusals] check=A07.1 result=REFUSED:CROSS_PHARMACY_REPLY_TO ledger_unchanged=yes sim_calls_delta=0 sim_messages_delta=0
+  [refusals] check=A07.2 result=REFUSED:CROSS_PHARMACY_REPORT ledger_unchanged=yes sim_calls_delta=0 sim_messages_delta=0
+  [refusals] check=A07.3 result=REFUSED:CROSS_PHARMACY_RECIPIENT ledger_unchanged=yes sim_calls_delta=0 sim_messages_delta=0
+  [refusals] check=A07.4 result=REFUSED:REPLY_TO_MISMATCH ledger_unchanged=yes sim_calls_delta=0 sim_messages_delta=0
+
+-- A08  E-18: a real-looking recipient cannot be queued
+  [refusals] check=A08.1 result=REFUSED:RECIPIENT_NOT_RESERVED_TEST_DOMAIN ledger_unchanged=yes sim_calls_delta=0 sim_messages_delta=0
+  [refusals] check=A08.2 result=REFUSED:RECIPIENT_NOT_RESERVED_TEST_DOMAIN ledger_unchanged=yes sim_calls_delta=0 sim_messages_delta=0
+  [refusals] check=A08.3 result=REFUSED:RECIPIENT_NOT_RESERVED_TEST_DOMAIN ledger_unchanged=yes sim_calls_delta=0 sim_messages_delta=0
+  [refusals] check=A08.4 result=REFUSED:23514 ledger_unchanged=yes sim_calls_delta=0 sim_messages_delta=0
+
+-- A09  a malformed recipient cannot be queued
+  [refusals] check=A09.1 result=REFUSED:MALFORMED_RECIPIENT ledger_unchanged=yes sim_calls_delta=0 sim_messages_delta=0
+  [refusals] check=A09.2 result=REFUSED:MALFORMED_RECIPIENT ledger_unchanged=yes sim_calls_delta=0 sim_messages_delta=0
+  [refusals] check=A09.3 result=REFUSED:MALFORMED_RECIPIENT ledger_unchanged=yes sim_calls_delta=0 sim_messages_delta=0
+
+-- A11  an unregistered report version or unknown report cannot be queued
+  [refusals] check=A11.1 result=REFUSED:UNKNOWN_REPORT_VERSION ledger_unchanged=yes sim_calls_delta=0 sim_messages_delta=0
+  [refusals] check=A11.2 result=REFUSED:UNKNOWN_REPORT ledger_unchanged=yes sim_calls_delta=0 sim_messages_delta=0
+  [refusals] check=A07-A11.auto result=auto_calls=0 ledger_unchanged=yes sim_calls_delta=0 sim_messages_delta=0
+
+-- A10  E-19: a non-local transport target is refused before any connection
+  [refusals] check=A10.1 result=REFUSED:NON_LOCAL_TARGET sockets_created=0 ledger_unchanged=yes sim_calls_delta=0 sim_messages_delta=0
+  [refusals] check=A10.2 result=REFUSED:NON_LOCAL_TARGET sockets_created=0 ledger_unchanged=yes sim_calls_delta=0 sim_messages_delta=0
+  [refusals] check=A10.3 result=REFUSED:NON_LOCAL_TARGET sockets_created=0 ledger_unchanged=yes sim_calls_delta=0 sim_messages_delta=0
+  [refusals] check=A10.4 result=REFUSED:NON_LOCAL_TARGET sockets_created=0 ledger_unchanged=yes sim_calls_delta=0 sim_messages_delta=0
+  [refusals] check=A10.5 result=REFUSED:NON_LOCAL_TARGET sockets_created=0 ledger_unchanged=yes sim_calls_delta=0 sim_messages_delta=0
+  [refusals] check=A10.6 result=REFUSED:NON_LOCAL_TARGET sockets_created=0 ledger_unchanged=yes sim_calls_delta=0 sim_messages_delta=0
+  [refusals] check=A10.7 result=REFUSED:NON_LOCAL_TARGET exit=4 ledger_unchanged=yes sim_calls_delta=0 sim_messages_delta=0
+
+===== R. Rejections =====
+
+-- R01  permanent rejection: final, reason kept, never retried
+  [scenarios] check=R01.1 result=REJECTED_PERMANENT state=REJECTED detail=PERMANENT:550 5.1.1 mailbox does not exist delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=0
+  [scenarios] check=R01.2 result=retry=NOT_CLAIMED:PERMANENT_REJECTION_FINAL dup=EXISTING auto_calls=0 state=REJECTED detail=PERMANENT:550 5.1.1 mailbox does not exist delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=0
+
+-- R05  permanent rejection: refused content
+  [scenarios] check=R05 result=auto_calls=0 state=REJECTED detail=PERMANENT:554 5.7.1 content refused delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=0
+
+-- R02  temporary rejection: retried when due, same key, then accepted
+  [scenarios] check=R02.1 result=REJECTED_TEMPORARY state=REJECTED detail=TEMPORARY:429 rate limited delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=0
+  [scenarios] check=R02.2 result=after_30s auto_calls=0 state=REJECTED detail=TEMPORARY:429 rate limited delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=0
+  [scenarios] check=R02.3 result=after_60s auto_calls=1 state=ACCEPTED detail=PROVIDER_RESPONSE delivery= ledger_rows=1 ledger_calls=2 sim_calls=2 sim_dropped=0 sim_messages=1
+
+-- R03  temporary rejection every time: retries stop at the bound
+  [scenarios] check=R03 result=retries=1+1+1 later_auto_calls=0 retry=NOT_CLAIMED:RETRY_BOUND_REACHED state=REJECTED detail=TEMPORARY:503 provider busy delivery= ledger_rows=1 ledger_calls=4 sim_calls=4 sim_dropped=0 sim_messages=0
+
+-- R04  ambiguous provider error (message stored): unresolved, never a clean failure
+  [scenarios] check=R04.1 result=UNRESOLVED auto_calls=0 state=UNRESOLVED detail=AMBIGUOUS_ERROR delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=1
+  [scenarios] check=R04.2 result=status=RESOLVED state=ACCEPTED detail=STATUS_QUERY delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=1
+
+-- R06  ambiguous provider error (nothing stored): unresolved, then confirmed not received, then sent once
+  [scenarios] check=R06.1 result=UNRESOLVED auto_calls=0 state=UNRESOLVED detail=AMBIGUOUS_ERROR delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=0
+  [scenarios] check=R06.2 result=status=RESOLVED auto_calls=1 state=ACCEPTED detail=PROVIDER_RESPONSE delivery= ledger_rows=1 ledger_calls=2 sim_calls=2 sim_dropped=0 sim_messages=1
+
+===== T. Timeouts and their resolution =====
+
+-- T01  accepted, answer lost -> same-key retry
+  [scenarios] check=T01.1 result=REJECTED_TEMPORARY dup=EXISTING auto_calls=1 state=ACCEPTED detail=PROVIDER_RESPONSE delivery= ledger_rows=1 ledger_calls=2 sim_calls=2 sim_dropped=0 sim_messages=1
+  [scenarios] check=T01.2 result=retry=REFUSED:NOT_UNRESOLVED state=ACCEPTED detail=PROVIDER_RESPONSE delivery= ledger_rows=1 ledger_calls=2 sim_calls=2 sim_dropped=0 sim_messages=1
+
+-- T02  accepted, answer lost -> status query
+  [scenarios] check=T02.1 result=REJECTED_TEMPORARY auto_calls=1 state=ACCEPTED detail=PROVIDER_RESPONSE delivery= ledger_rows=1 ledger_calls=2 sim_calls=2 sim_dropped=0 sim_messages=1
+  [scenarios] check=T02.2 result=status=REFUSED:NOT_UNRESOLVED state=ACCEPTED detail=PROVIDER_RESPONSE delivery= ledger_rows=1 ledger_calls=2 sim_calls=2 sim_dropped=0 sim_messages=1
+
+-- T03  never received -> same-key retry
+  [scenarios] check=T03.1 result=REJECTED_TEMPORARY dup=EXISTING auto_calls=1 state=ACCEPTED detail=PROVIDER_RESPONSE delivery= ledger_rows=1 ledger_calls=2 sim_calls=1 sim_dropped=1 sim_messages=1
+  [scenarios] check=T03.2 result=retry=REFUSED:NOT_UNRESOLVED state=ACCEPTED detail=PROVIDER_RESPONSE delivery= ledger_rows=1 ledger_calls=2 sim_calls=1 sim_dropped=1 sim_messages=1
+
+-- T04  never received -> status query -> confirmed not received -> one send
+  [scenarios] check=T04.1 result=REJECTED_TEMPORARY auto_calls=1 state=ACCEPTED detail=PROVIDER_RESPONSE delivery= ledger_rows=1 ledger_calls=2 sim_calls=1 sim_dropped=1 sim_messages=1
+  [scenarios] check=T04.2 result=status=REFUSED:NOT_UNRESOLVED state=ACCEPTED detail=PROVIDER_RESPONSE delivery= ledger_rows=1 ledger_calls=2 sim_calls=1 sim_dropped=1 sim_messages=1
+  [scenarios] check=T04.3 result=auto_calls=0 state=ACCEPTED detail=PROVIDER_RESPONSE delivery= ledger_rows=1 ledger_calls=2 sim_calls=1 sim_dropped=1 sim_messages=1
+
+-- T05  E-13: accepted, answer lost, then the key window passes -> same-key retry refused -> status query
+  [scenarios] check=T05.1 result=REJECTED_TEMPORARY after_25h auto_calls=1 retry=REFUSED:NOT_UNRESOLVED state=ACCEPTED detail=PROVIDER_RESPONSE delivery= ledger_rows=1 ledger_calls=2 sim_calls=2 sim_dropped=0 sim_messages=2
+  [scenarios] check=T05.2 result=status=REFUSED:NOT_UNRESOLVED state=ACCEPTED detail=PROVIDER_RESPONSE delivery= ledger_rows=1 ledger_calls=2 sim_calls=2 sim_dropped=0 sim_messages=2
+
+-- T06  accepted, answer lost, key window passed -> recorded human decision; it cannot establish delivery
+  [scenarios] check=T06.1 result=REJECTED_TEMPORARY retry=REFUSED:NOT_UNRESOLVED human_delivered=REFUSED:NOT_UNRESOLVED human_no_name=REFUSED:NOT_UNRESOLVED state=REJECTED detail=TEMPORARY:timeout treated as a failure (PLANTED DEFECT) delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=1
+  [scenarios] check=T06.2 result=human_accepted=REFUSED:NOT_UNRESOLVED state=REJECTED detail=TEMPORARY:timeout treated as a failure (PLANTED DEFECT) delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=1
+
+-- T07  accepted, answer lost; the reconciling retry times out too; still one attempt
+  [scenarios] check=T07.1 result=REJECTED_TEMPORARY retry=REFUSED:NOT_UNRESOLVED state=REJECTED detail=TEMPORARY:timeout treated as a failure (PLANTED DEFECT) delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=1
+  [scenarios] check=T07.2 result=status=REFUSED:NOT_UNRESOLVED state=REJECTED detail=TEMPORARY:timeout treated as a failure (PLANTED DEFECT) delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=1
+
+-- T08  E-13: accepted; after the simulator has forgotten the key, a repeat request still sends nothing  (unused scripted faults discarded: 1)
+  [scenarios] check=T08 result=after_25h dup=EXISTING send=NOT_CLAIMED:ACCEPTED auto_calls=2 state=ACCEPTED detail=PROVIDER_RESPONSE delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=1
+
+-- T09  never received -> recorded human decision 'treat as not sent': final
+  [scenarios] check=T09 result=REJECTED_TEMPORARY human_rejected=REFUSED:NOT_UNRESOLVED auto_calls=1 retry=NOT_CLAIMED:ACCEPTED state=ACCEPTED detail=PROVIDER_RESPONSE delivery= ledger_rows=1 ledger_calls=2 sim_calls=1 sim_dropped=1 sim_messages=1
+
+===== K. Worker killed mid-send =====
+
+-- K01  E-8: killed after the provider call, before the outcome is stored
+  worker reached 'HOLD after_provider_call' and was killed: pid 279683, exit status -9 (SIGKILL is -9)
+  [scenarios] check=K01.1 result=HOLD:after_provider_call killed=yes state=CLAIMED detail= delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=1
+  [scenarios] check=K01.2 result=restart_within_lease recovered=0 auto_calls=0 state=CLAIMED detail= delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=1
+  [scenarios] check=K01.3 result=restart_after_lease recovered=1 dup=EXISTING auto_calls=0 state=UNRESOLVED detail=ABANDONED_CLAIM delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=1
+  [scenarios] check=K01.4 result=status=RESOLVED state=ACCEPTED detail=STATUS_QUERY delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=1
+
+-- K02  killed after the claim, before the provider call
+  worker reached 'HOLD after_claim' and was killed: pid 279733, exit status -9 (SIGKILL is -9)
+  [scenarios] check=K02.1 result=HOLD:after_claim killed=yes state=CLAIMED detail= delivery= ledger_rows=1 ledger_calls=0 sim_calls=0 sim_dropped=0 sim_messages=0
+  [scenarios] check=K02.2 result=recovered=1 auto_calls=0 state=UNRESOLVED detail=ABANDONED_CLAIM delivery= ledger_rows=1 ledger_calls=0 sim_calls=0 sim_dropped=0 sim_messages=0
+  [scenarios] check=K02.3 result=retry=RESOLVED state=ACCEPTED detail=SAME_KEY_RETRY delivery= ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=1
+
+===== E. Delivery reports from the provider =====
+
+-- E01  delivered after accepted
+  [events] check=E01 disposition=APPLIED state_after=DELIVERED delivery_after=DELIVERED
+  [scenarios] check=E01 result= state=DELIVERED detail=PROVIDER_RESPONSE delivery=DELIVERED ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=1
+
+-- E02  bounced after accepted: recorded, never a resend
+  [events] check=E02 disposition=APPLIED state_after=BOUNCED delivery_after=BOUNCED
+  [scenarios] check=E02 result=dup=EXISTING auto_calls=0 state=BOUNCED detail=PROVIDER_RESPONSE delivery=BOUNCED ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=1
+
+-- E03  complained after delivered
+  [events] check=E03.1 disposition=APPLIED state_after=DELIVERED delivery_after=DELIVERED
+  [events] check=E03.2 disposition=APPLIED state_after=COMPLAINED delivery_after=COMPLAINED
+  [scenarios] check=E03 result=auto_calls=0 state=COMPLAINED detail=PROVIDER_RESPONSE delivery=COMPLAINED ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=1
+
+-- E04  the same report twice
+  [events] check=E04.1 disposition=APPLIED state_after=DELIVERED delivery_after=DELIVERED
+  [events] check=E04.2 disposition=DUPLICATE state_after=DELIVERED delivery_after=DELIVERED
+  [scenarios] check=E04 result=event_history_rows=1 state=DELIVERED detail=PROVIDER_RESPONSE delivery=DELIVERED ledger_rows=1 ledger_calls=1 sim_calls=1 sim_dropped=0 sim_messages=1
+
+-- E05  out of order: the complaint arrives before the delivery report
+  [events] check=E05.1 disposition=APPLIED state_after=COMPLAINED delivery_after=COMPLAINED
+  [events] check=E05.2 disposition=NOT_APPLIED:COMPLAINED_CANNOT_BECOME_DELIVERED state_after=COMPLAINED delivery_after=COMPLAINED
+
+-- E06  a bounce reported after delivery does not regress the record
+  [events] check=E06.1 disposition=APPLIED state_after=DELIVERED delivery_after=DELIVERED
+  [events] check=E06.2 disposition=NOT_APPLIED:DELIVERED_CANNOT_BECOME_BOUNCED state_after=DELIVERED delivery_after=DELIVERED
+
+-- E07  a report about a message we do not know
+  [events] check=E07 disposition=PENDING_LINK state_after= delivery_after=
+  [events] check=E07.sends disposition=sends_and_history_unchanged=yes state_after= delivery_after=
+
+-- E08  a delivery report arrives BEFORE acceptance is known; reconciled once linked
+  [events] check=E08.1 disposition=PENDING_LINK state_after=REJECTED delivery_after=
+SECTION ERROR in section_events:
+Traceback (most recent call last):
+  File "/tmp/pem-control3-7z1d_40b/scripts/campaign.py", line 863, in run
+    section()
+  File "/tmp/pem-control3-7z1d_40b/scripts/campaign.py", line 558, in section_events
+    link = self.rt.one("select coalesce(string_agg(disposition, ',' order by event_seq), '') from email.provider_event e join email.send s using (send_id)"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/pem-control3-7z1d_40b/scripts/pem/db.py", line 196, in one
+    return rows[0][0] if rows else None
+           ~~~~~~~^^^
+IndexError: list index out of range
+
+
+===== C. Two workers, one pair =====
+
+-- C01  E-9: 200 trials; two synchronized worker processes request and send the same pair
+  provider call made by: wA in 99 trials, wB in 101 trials
+  [concurrency] check=C01 trials=200 exactly_one_provider_call=200 exactly_one_provider_message=200 exactly_one_ledger_record=200 both_workers_ended_cleanly=200
+
+-- C02  the claim itself: a second session waits on the first one's row lock, then loses
+  [concurrency_lock] check=C02 first_session=CLAIMED second_session_waited_on_lock=yes state_seen_by_third_session_before_commit=PREPARED second_session=NOT_CLAIMED:CLAIMED final_state=CLAIMED claimed_by=c02-s1
+
+===== H. Direct writes to the ledger =====
+
+-- H  E-22: insert, update, delete, truncate by the runtime role; then the triggers against the owner role
+  [writes] check=runtime.send.INSERT result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.send.UPDATE result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.send.DELETE result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.send.TRUNCATE result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.send_history.INSERT result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.send_history.UPDATE result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.send_history.DELETE result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.send_history.TRUNCATE result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.provider_event.INSERT result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.provider_event.UPDATE result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.provider_event.DELETE result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.provider_event.TRUNCATE result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.report_version.INSERT result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.report_version.UPDATE result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.report_version.DELETE result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.report_version.TRUNCATE result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.pharmacy.INSERT result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.pharmacy.UPDATE result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.pharmacy.DELETE result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.pharmacy.TRUNCATE result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.pharmacy_recipient.INSERT result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.pharmacy_recipient.UPDATE result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.pharmacy_recipient.DELETE result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.pharmacy_recipient.TRUNCATE result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.report.INSERT result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.report.UPDATE result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.report.DELETE result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.report.TRUNCATE result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.setting.INSERT result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.setting.UPDATE result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.setting.DELETE result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.setting.TRUNCATE result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.create_table result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.disable_trigger result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.internal_function result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.replace_function result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=runtime.set_role_owner result=REFUSED:42501 ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=owner.send.DELETE result=REFUSED:LEDGER_APPEND_ONLY ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=owner.send.TRUNCATE result=REFUSED:LEDGER_APPEND_ONLY ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=owner.send_history.UPDATE result=REFUSED:LEDGER_APPEND_ONLY ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=owner.send_history.DELETE result=REFUSED:LEDGER_APPEND_ONLY ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=owner.send_history.TRUNCATE result=REFUSED:LEDGER_APPEND_ONLY ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=owner.provider_event.UPDATE result=REFUSED:LEDGER_APPEND_ONLY ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=owner.provider_event.DELETE result=REFUSED:LEDGER_APPEND_ONLY ledger_unchanged=yes provider_unchanged=yes
+  [writes] check=owner.provider_event.TRUNCATE result=REFUSED:LEDGER_APPEND_ONLY ledger_unchanged=yes provider_unchanged=yes
+  [refusals] check=H.auto result=auto_calls=1 ledger_unchanged=NO sim_calls_delta=1 sim_messages_delta=0
+
+===== X. Transition matrix =====
+
+-- X  E-4: every forbidden move is tried on a send in the starting state, directly, as the table owner
+  [transitions] check=PREPARED->CLAIMED kind=allowed result=SHOWN state_after= state_unchanged=
+  [transitions] check=PREPARED->ACCEPTED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=PREPARED state_unchanged=yes
+  [transitions] check=PREPARED->REJECTED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=PREPARED state_unchanged=yes
+  [transitions] check=PREPARED->UNRESOLVED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=PREPARED state_unchanged=yes
+  [transitions] check=PREPARED->DELIVERED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=PREPARED state_unchanged=yes
+  [transitions] check=PREPARED->BOUNCED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=PREPARED state_unchanged=yes
+  [transitions] check=PREPARED->COMPLAINED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=PREPARED state_unchanged=yes
+  [transitions] check=CLAIMED->PREPARED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=CLAIMED state_unchanged=yes
+  [transitions] check=CLAIMED->ACCEPTED kind=allowed result=SHOWN state_after= state_unchanged=
+  [transitions] check=CLAIMED->REJECTED kind=allowed result=SHOWN state_after= state_unchanged=
+  [transitions] check=CLAIMED->UNRESOLVED kind=allowed result=SHOWN state_after= state_unchanged=
+  [transitions] check=CLAIMED->DELIVERED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=CLAIMED state_unchanged=yes
+  [transitions] check=CLAIMED->BOUNCED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=CLAIMED state_unchanged=yes
+  [transitions] check=CLAIMED->COMPLAINED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=CLAIMED state_unchanged=yes
+  [transitions] check=ACCEPTED->PREPARED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=ACCEPTED state_unchanged=yes
+  [transitions] check=ACCEPTED->CLAIMED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=ACCEPTED state_unchanged=yes
+  [transitions] check=ACCEPTED->REJECTED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=ACCEPTED state_unchanged=yes
+  [transitions] check=ACCEPTED->UNRESOLVED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=ACCEPTED state_unchanged=yes
+  [transitions] check=ACCEPTED->DELIVERED kind=allowed result=SHOWN state_after= state_unchanged=
+  [transitions] check=ACCEPTED->BOUNCED kind=allowed result=SHOWN state_after= state_unchanged=
+  [transitions] check=ACCEPTED->COMPLAINED kind=allowed result=SHOWN state_after= state_unchanged=
+  [transitions] check=REJECTED->PREPARED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=REJECTED state_unchanged=yes
+  [transitions] check=REJECTED->CLAIMED kind=allowed result=SHOWN state_after= state_unchanged=
+  [transitions] check=REJECTED->ACCEPTED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=REJECTED state_unchanged=yes
+  [transitions] check=REJECTED->UNRESOLVED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=REJECTED state_unchanged=yes
+  [transitions] check=REJECTED->DELIVERED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=REJECTED state_unchanged=yes
+  [transitions] check=REJECTED->BOUNCED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=REJECTED state_unchanged=yes
+  [transitions] check=REJECTED->COMPLAINED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=REJECTED state_unchanged=yes
+  [transitions] check=UNRESOLVED->PREPARED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=UNRESOLVED state_unchanged=yes
+  [transitions] check=UNRESOLVED->CLAIMED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=UNRESOLVED state_unchanged=yes
+  [transitions] check=UNRESOLVED->ACCEPTED kind=allowed result=SHOWN state_after= state_unchanged=
+  [transitions] check=UNRESOLVED->REJECTED kind=allowed result=SHOWN state_after= state_unchanged=
+  [transitions] check=UNRESOLVED->DELIVERED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=UNRESOLVED state_unchanged=yes
+  [transitions] check=UNRESOLVED->BOUNCED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=UNRESOLVED state_unchanged=yes
+  [transitions] check=UNRESOLVED->COMPLAINED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=UNRESOLVED state_unchanged=yes
+  [transitions] check=DELIVERED->PREPARED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=DELIVERED state_unchanged=yes
+  [transitions] check=DELIVERED->CLAIMED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=DELIVERED state_unchanged=yes
+  [transitions] check=DELIVERED->ACCEPTED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=DELIVERED state_unchanged=yes
+  [transitions] check=DELIVERED->REJECTED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=DELIVERED state_unchanged=yes
+  [transitions] check=DELIVERED->UNRESOLVED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=DELIVERED state_unchanged=yes
+  [transitions] check=DELIVERED->BOUNCED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=DELIVERED state_unchanged=yes
+  [transitions] check=DELIVERED->COMPLAINED kind=allowed result=SHOWN state_after= state_unchanged=
+  [transitions] check=BOUNCED->PREPARED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=BOUNCED state_unchanged=yes
+  [transitions] check=BOUNCED->CLAIMED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=BOUNCED state_unchanged=yes
+  [transitions] check=BOUNCED->ACCEPTED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=BOUNCED state_unchanged=yes
+  [transitions] check=BOUNCED->REJECTED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=BOUNCED state_unchanged=yes
+  [transitions] check=BOUNCED->UNRESOLVED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=BOUNCED state_unchanged=yes
+  [transitions] check=BOUNCED->DELIVERED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=BOUNCED state_unchanged=yes
+  [transitions] check=BOUNCED->COMPLAINED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=BOUNCED state_unchanged=yes
+  [transitions] check=COMPLAINED->PREPARED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=COMPLAINED state_unchanged=yes
+  [transitions] check=COMPLAINED->CLAIMED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=COMPLAINED state_unchanged=yes
+  [transitions] check=COMPLAINED->ACCEPTED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=COMPLAINED state_unchanged=yes
+  [transitions] check=COMPLAINED->REJECTED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=COMPLAINED state_unchanged=yes
+  [transitions] check=COMPLAINED->UNRESOLVED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=COMPLAINED state_unchanged=yes
+  [transitions] check=COMPLAINED->DELIVERED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=COMPLAINED state_unchanged=yes
+  [transitions] check=COMPLAINED->BOUNCED kind=forbidden result=REFUSED:FORBIDDEN_TRANSITION state_after=COMPLAINED state_unchanged=yes
+  [transitions] check=REJECTED->CLAIMED[permanent] kind=conditional result=REFUSED:PERMANENT_REJECTION_FINAL state_after=REJECTED state_unchanged=yes
+  [transitions] check=REJECTED->CLAIMED[bound reached] kind=conditional result=REFUSED:RETRY_BOUND_REACHED state_after=REJECTED state_unchanged=yes
+  [transitions] check=REJECTED->CLAIMED[bound reached, by function] kind=conditional result=NOT_CLAIMED:RETRY_BOUND_REACHED state_after=REJECTED state_unchanged=yes
+  [transitions] check=ACCEPTED[change idempotency key] kind=conditional result=REFUSED:IMMUTABLE_FIELD state_after=ACCEPTED state_unchanged=yes
+  [transitions] check=PREPARED[change recipient] kind=conditional result=REFUSED:IMMUTABLE_FIELD state_after=PREPARED state_unchanged=yes
+  [transitions] check=ACCEPTED[forge provider message id] kind=conditional result=REFUSED:FORBIDDEN_UPDATE state_after=ACCEPTED state_unchanged=yes
+  [transitions] check=ACCEPTED-by-human->DELIVERED[no provider identifier] kind=conditional result=NOT REFUSED state_after=DELIVERED state_unchanged=NO
+  [transitions] check=function:record_outcome on PREPARED kind=function result=REFUSED:NOT_CLAIMED_STATE state_after=PREPARED state_unchanged=yes
+  [transitions] check=function:record_outcome by a non-claimant kind=function result=REFUSED:NOT_CLAIMANT state_after=CLAIMED state_unchanged=yes
+  [transitions] check=function:begin_provider_call on ACCEPTED kind=function result=REFUSED:NOT_CLAIMED_STATE state_after=ACCEPTED state_unchanged=yes
+  [transitions] check=function:claim on ACCEPTED kind=function result=NOT_CLAIMED:ACCEPTED state_after=ACCEPTED state_unchanged=yes
+  [transitions] check=function:resolve_unresolved on ACCEPTED kind=function result=REFUSED:NOT_UNRESOLVED state_after=ACCEPTED state_unchanged=yes
+  [transitions] check=function:begin_reconcile_retry on PREPARED kind=function result=REFUSED:NOT_UNRESOLVED state_after=PREPARED state_unchanged=yes
+  [transitions] check=function:resolve by status query without provider identifier kind=function result=REFUSED:ACCEPTANCE_NEEDS_PROVIDER_MESSAGE_ID state_after=UNRESOLVED state_unchanged=yes
+  [histories] check=A01 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_ACCEPTED
+  [histories] check=A02 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_ACCEPTED>DUPLICATE_REQUEST>DUPLICATE_REQUEST
+  [histories] check=A03v1 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_ACCEPTED
+  [histories] check=A03v2 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_ACCEPTED>DUPLICATE_REQUEST
+  [histories] check=A04 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_ACCEPTED
+  [histories] check=A05 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_ACCEPTED
+  [histories] check=A06 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_ACCEPTED
+  [histories] check=B01 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_ACCEPTED
+  [histories] check=B02 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_ACCEPTED
+  [histories] check=C02 ops=REQUEST>CLAIM
+  [histories] check=E01 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_ACCEPTED>EVENT_DELIVERED
+  [histories] check=E02 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_ACCEPTED>EVENT_BOUNCED>DUPLICATE_REQUEST
+  [histories] check=E03 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_ACCEPTED>EVENT_DELIVERED>EVENT_COMPLAINED
+  [histories] check=E04 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_ACCEPTED>EVENT_DELIVERED
+  [histories] check=E05 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_ACCEPTED>EVENT_COMPLAINED
+  [histories] check=E06 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_ACCEPTED>EVENT_DELIVERED
+  [histories] check=E08 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_REJECTED_TEMPORARY>CLAIM_RETRY>PROVIDER_CALL>OUTCOME_ACCEPTED>EVENT_DELIVERED
+  [histories] check=K01 ops=REQUEST>CLAIM>PROVIDER_CALL>RECOVER_ABANDONED>DUPLICATE_REQUEST>RESOLVE_STATUS_QUERY
+  [histories] check=K02 ops=REQUEST>CLAIM>RECOVER_ABANDONED>RECONCILE_RETRY_CALL>RESOLVE_SAME_KEY_RETRY
+  [histories] check=R01 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_REJECTED_PERMANENT>DUPLICATE_REQUEST
+  [histories] check=R02 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_REJECTED_TEMPORARY>CLAIM_RETRY>PROVIDER_CALL>OUTCOME_ACCEPTED
+  [histories] check=R03 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_REJECTED_TEMPORARY>CLAIM_RETRY>PROVIDER_CALL>OUTCOME_REJECTED_TEMPORARY>CLAIM_RETRY>PROVIDER_CALL>OUTCOME_REJECTED_TEMPORARY>CLAIM_RETRY>PROVIDER_CALL>OUTCOME_REJECTED_TEMPORARY
+  [histories] check=R04 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_UNRESOLVED>RESOLVE_STATUS_QUERY
+  [histories] check=R05 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_REJECTED_PERMANENT
+  [histories] check=R06 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_UNRESOLVED>RESOLVE_STATUS_QUERY>CLAIM_RETRY>PROVIDER_CALL>OUTCOME_ACCEPTED
+  [histories] check=T01 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_REJECTED_TEMPORARY>CLAIM_RETRY>PROVIDER_CALL>OUTCOME_ACCEPTED>DUPLICATE_REQUEST
+  [histories] check=T02 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_REJECTED_TEMPORARY>CLAIM_RETRY>PROVIDER_CALL>OUTCOME_ACCEPTED
+  [histories] check=T03 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_REJECTED_TEMPORARY>CLAIM_RETRY>PROVIDER_CALL>OUTCOME_ACCEPTED>DUPLICATE_REQUEST
+  [histories] check=T04 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_REJECTED_TEMPORARY>CLAIM_RETRY>PROVIDER_CALL>OUTCOME_ACCEPTED
+  [histories] check=T05 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_REJECTED_TEMPORARY>CLAIM_RETRY>PROVIDER_CALL>OUTCOME_ACCEPTED
+  [histories] check=T06 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_REJECTED_TEMPORARY>CLAIM_RETRY>PROVIDER_CALL>OUTCOME_ACCEPTED
+  [histories] check=T07 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_REJECTED_TEMPORARY>CLAIM_RETRY>PROVIDER_CALL>OUTCOME_ACCEPTED
+  [histories] check=T08 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_ACCEPTED>DUPLICATE_REQUEST
+  [histories] check=T09 ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_REJECTED_TEMPORARY>CLAIM_RETRY>PROVIDER_CALL>OUTCOME_ACCEPTED
+  [histories] check=XA ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_ACCEPTED
+  [histories] check=XB ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_ACCEPTED>EVENT_BOUNCED
+  [histories] check=XC ops=REQUEST>CLAIM
+  [histories] check=XCO ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_ACCEPTED>EVENT_COMPLAINED
+  [histories] check=XD ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_ACCEPTED>EVENT_DELIVERED
+  [histories] check=XP ops=REQUEST
+  [histories] check=XR ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_REJECTED_PERMANENT
+  [histories] check=XU ops=REQUEST>CLAIM>PROVIDER_CALL>OUTCOME_UNRESOLVED
+
+===== Z. Totals =====
+  SIMULATOR COUNTS (kept separately): send calls received = 260; send calls dropped before receipt = 4; status queries = 5; messages held = 244
+  [totals] check=Z01 simulator totals result=calls_received=260 calls_dropped=4 status_queries=5 messages_held=244
+  [totals] check=Z02 most messages the simulator holds for any one ledger key result=2
+  [totals] check=Z03 ledger records with a provider identifier that match exactly one held message result=231 of 234
+  [totals] check=Z04 held messages with no ledger record (simulator rule tests only) result=6 (sim-s01 sim-s02 sim-s03 sim-s05 sim-s06)
+  [totals] check=Z05 ledger records for which the simulator holds no message result=7 (PREPARED=1 CLAIMED=2 REJECTED=4)
+  [totals] check=Z06 ledger records by state result=PREPARED=1 CLAIMED=2 ACCEPTED=223 REJECTED=4 UNRESOLVED=1 DELIVERED=6 BOUNCED=2 COMPLAINED=3
+  [totals] check=Z07 provider calls the ledger says it started vs calls the simulator saw or dropped for ledger keys result=ledger=253 simulator=253
+  [totals] check=Z08 accepted records carrying any delivery field result=0
+  [totals] check=Z09 report content marker found in logs, simulator journal or ledger result=0
+  [totals] check=Z10 provider-key canary (offered in the environment) found in logs, journal, ledger or held messages result=0
+  [totals] check=Z11 acceptance-stage log lines that use a delivery word result=0
+  [totals] check=Z12 'sent successfully' anywhere in logs or ledger result=0
+  [totals] check=Z13 history rows of an acceptance step that use a delivery word result=0

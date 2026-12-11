@@ -1,0 +1,10 @@
+1 database guard self-test: PASS
+2 live-client guard self-test: PASS
+3 expected results frozen and rebuilt: PASS
+4 campaign 1 (empty database): PASS
+5 campaign 1 graded: PASS
+6 controls: PASS
+7 campaign 2 (empty database): PASS
+8 campaign 2 graded: PASS
+9 campaigns compared: PASS
+RUN_ALL: ALL OK

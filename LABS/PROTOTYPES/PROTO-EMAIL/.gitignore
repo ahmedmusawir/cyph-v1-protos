@@ -1,0 +1,4 @@
+# PROTO-EMAIL: credentials live outside the module; this is a second fence.
+*.pgpass
+config/*.local
+__pycache__/

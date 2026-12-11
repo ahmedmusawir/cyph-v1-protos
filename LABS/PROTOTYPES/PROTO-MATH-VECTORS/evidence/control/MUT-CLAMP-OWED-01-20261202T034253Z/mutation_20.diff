@@ -1,0 +1,4 @@
+147c147
+<     r.owed := r.expected - c.paid_operand;                   -- step 8, signed, never clamped
+---
+>     r.owed := GREATEST(r.expected - c.paid_operand, 0); /* MUTATION MUT-CLAMP-OWED-01 */                  -- step 8, signed, never clamped

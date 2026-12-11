@@ -1,0 +1,3 @@
+# OD-8 (Director, 2026-12-07): raw CMS extracts go in the private final ZIP only, never in the public repo.
+*
+!.gitignore

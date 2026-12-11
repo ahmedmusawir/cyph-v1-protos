@@ -1,0 +1,4 @@
+run_id,page_no,row_no,claim_id,reason,field_name,raw_text
+65,1,2,8900002-00,paid amount is longer than 16 characters,paid,12345678901234567890
+66,2,1,,row holds a value that cannot be stored as text,,
+66,2,3,8900006-00,quantity is longer than 20 characters,quantity,1111111111111111111111111111111111111111111111111111111111111111

@@ -1,0 +1,4 @@
+check,sender,reply_to,recipient,subject,mode,body_has_link,body_names_report_hash,attachment_is_the_report,provider_message_hash_equals_ledger
+A05,reports@send.cyph-proto.test,billing@alpha-pharmacy.example,billing@pbm-one.example,Report RPT-A05 from Synthetic Pharmacy Alpha,LINK,yes,yes,n/a,yes
+A06,reports@send.cyph-proto.test,billing@alpha-pharmacy.example,billing@pbm-one.example,Report RPT-A06 from Synthetic Pharmacy Alpha,ATTACHMENT,no,yes,yes,yes
+B01,reports@send.cyph-proto.test,billing@bravo-pharmacy.example,billing@pbm-three.example,Report RPT-B01 from Synthetic Pharmacy Bravo,LINK,yes,yes,n/a,yes

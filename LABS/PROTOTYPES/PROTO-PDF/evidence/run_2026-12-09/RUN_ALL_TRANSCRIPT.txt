@@ -1,0 +1,41 @@
+
+== 1. runtime (recorded, not compared)
+Python 3.12.3
+pdftotext version 24.02.0
+mawk 1.3.4 20240123
+Linux 7.0.0-43-generic
+
+== 2. fixtures and expected files are the ones frozen before the generator existed
+frozen files: all match
+
+== 3. the expected files can be rebuilt by the independent method (shell and awk) and come out the same
+rebuilt expected files: 48 identical
+
+== 4. suite, run 1
+SUITE: 1039 checks, 1039 passed, 0 failed (12033 value comparisons)
+
+== 5. suite, run 2
+SUITE: 1039 checks, 1039 passed, 0 failed (12033 value comparisons)
+
+== 6. the two runs' outcome files are identical
+outcome files identical: 74 files
+
+== 7. controls: wrong expectation and planted defects, on temporary copies
+control 0_wrong_expectation: suite failed 3 of 1039 checks; named caught 3 of 3 -> CAUGHT
+control 1_cards_from_all_rows: suite failed 118 of 1039 checks; named caught 9 of 9 -> CAUGHT
+control 2_zero_in_positive: suite failed 91 of 1039 checks; named caught 7 of 7 -> CAUGHT
+control 3a_sign_flipped: suite failed 43 of 241 checks; named caught 3 of 3 -> CAUGHT
+control 3b_sign_flipped_self_check_too: suite failed 281 of 1039 checks; named caught 9 of 9 -> CAUGHT
+real module files unchanged by the controls: yes
+
+== 8. suite again after the controls (real code untouched)
+SUITE: 1039 checks, 1039 passed, 0 failed (12033 value comparisons)
+run 3 outcome files identical to run 1
+
+== 9. shipped sample PDFs carry the same text as this run's exports
+sample PDFs matching this run: 24
+
+== 10. font and page listing of the shipped samples
+every font in every sample is embedded (24 files listed)
+
+RUN_ALL: ALL OK

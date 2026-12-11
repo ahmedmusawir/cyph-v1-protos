@@ -1,0 +1,5 @@
+check,result
+Q00.0,parked_PREPARED_seed_XP auto_calls=1 then_auto_calls=0
+Q00.1,status_no_answer sender_sees=no_reply
+Q00.2,status_unreadable sender_sees=garbage
+Q00.3,next_status_query sender_sees=reply found=True

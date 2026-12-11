@@ -1,0 +1,12 @@
+# PROTO-REFDATA: what must never enter the public repository.
+# Credentials live outside the module; this is a second fence.
+*.pgpass
+config/*.local
+# FUL slice data is private-ZIP only (contract v1.0). These paths hold the slice
+# or copies of its rows: the slice itself is ignored by fixtures/ful_slice/.gitignore,
+# the evidence holds exports of every published row, and the expected lookups
+# quote published FUL rates.
+evidence/
+fixtures/expected/lookups.csv
+fixtures/FIXTURES_SHA256.txt
+__pycache__/

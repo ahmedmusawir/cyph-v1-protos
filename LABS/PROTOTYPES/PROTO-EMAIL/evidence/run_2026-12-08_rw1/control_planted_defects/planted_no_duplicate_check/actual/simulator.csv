@@ -1,0 +1,9 @@
+check,result,sim_calls,sim_dropped,sim_messages
+S01,second_call=accepted same_message_id=yes,2,0,1
+S02,second_call=conflict,2,0,1
+S03.1,at_86399s same_message_id=yes,2,0,1
+S03.2,at_86400s second_call=accepted same_message_id=no,3,0,2
+S04,expired_key_ref found=True count=2 unknown_ref found=False,3,0,2
+S05.1,never_received sender_sees=no_reply,0,1,0
+S05.2,accepted_response_lost sender_sees=no_reply,1,1,1
+S06,first=rejected:temporary second=accepted,2,0,1

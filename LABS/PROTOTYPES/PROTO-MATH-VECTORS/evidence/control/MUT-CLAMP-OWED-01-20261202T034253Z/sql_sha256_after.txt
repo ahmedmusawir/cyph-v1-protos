@@ -1,0 +1,2 @@
+f89db9c3c8fb4bd199a7c3dcfa9bc7c6f6dc60d9960b12e933e5de26f1a4f38b  sql/20_calc_row.sql
+db6e8559a9801f9a6baaae88aec085396cfad28c8124d8fc2b6246daf37bd012  sql/30_calc_set.sql

@@ -1,0 +1,51 @@
+=== CONTROL 2: duplicate checking removed (planted in the database) ===
+    \set ON_ERROR_STOP on
+    ALTER TABLE email.send DROP CONSTRAINT send_pair_key, DROP CONSTRAINT send_idem_key, DROP CONSTRAINT send_provider_message_key;
+    CREATE OR REPLACE FUNCTION email._find_send(p_report text, p_content_sha256 text, p_recipient_norm text) RETURNS bigint
+    LANGUAGE sql STABLE SET search_path = pg_catalog, pg_temp AS $$ SELECT NULL::bigint $$;
+
+EXPECTATIONS: 253 passed, 26 failed
+suite exit status: 1 (must not be 0)
+named cases, each of which must fail on the provider-side count:
+  scenarios.csv A02.2        CAUGHT  sim_calls: simulator shows 3, expected 1
+  scenarios.csv A03.4        CAUGHT  sim_calls: simulator shows 2, expected 1
+  scenarios.csv R01.2        CAUGHT  sim_messages: simulator shows 1, expected 0
+  scenarios.csv T01.1        CAUGHT  sim_calls: simulator shows 2, expected 1
+  scenarios.csv T03.1        CAUGHT  sim_messages: simulator shows 1, expected 0
+  scenarios.csv T08          CAUGHT  sim_messages: simulator shows 2, expected 1
+  scenarios.csv K01.3        CAUGHT  sim_calls: simulator shows 2, expected 1
+  scenarios.csv E02          CAUGHT  sim_calls: simulator shows 2, expected 1
+  concurrency.csv C01        CAUGHT  exactly_one_provider_call: simulator shows 0, expected 200
+other failing checks (17), listed for the record: histories.csv A02; histories.csv A03v2; histories.csv E02; histories.csv K01; histories.csv R01; histories.csv T01; histories.csv T03; histories.csv T08; scenarios.csv K01.4; scenarios.csv T01.2; scenarios.csv T03.2; totals.csv Z01 simulator totals; totals.csv Z02 most messages the simulator holds for any one ledger key; totals.csv Z03 ledger records with a provider identifier that match exactly one held message; totals.csv Z05 ledger records for which the simulator holds no message; totals.csv Z06 ledger records by state; totals.csv Z07 provider calls the ledger says it started vs calls the simulator saw or dropped for ledger keys
+
+=== CONTROL 3: a timeout treated as a clean failure and sent again (planted in the sender) ===
+    --- scripts/pem/classify.py (real)
+    +++ planted
+    @@ -6 +6 @@
+    -        return "UNRESOLVED", None, "TIMEOUT"
+    +        return "REJECTED_TEMPORARY", None, "timeout treated as a failure (PLANTED DEFECT)"
+
+EXPECTATIONS: 238 passed, 41 failed
+suite exit status: 1 (must not be 0)
+named cases, each of which must fail on the provider-side count:
+  scenarios.csv T01.1        CAUGHT  sim_calls: simulator shows 2, expected 1
+  scenarios.csv T02.1        CAUGHT  sim_calls: simulator shows 2, expected 1
+  scenarios.csv T03.1        CAUGHT  sim_messages: simulator shows 1, expected 0
+  scenarios.csv T04.1        CAUGHT  sim_messages: simulator shows 1, expected 0
+  scenarios.csv T05.1        CAUGHT  sim_messages: simulator shows 2, expected 1
+  scenarios.csv T06.1        NOT CAUGHT on sim_messages
+  scenarios.csv T09          CAUGHT  sim_messages: simulator shows 1, expected 0
+other failing checks (34), listed for the record: events.csv E08.1; events.csv E08.2; events.csv E09; events.csv E10; histories.csv E08; histories.csv E09; histories.csv T01; histories.csv T02; histories.csv T03; histories.csv T04; histories.csv T05; histories.csv T06; histories.csv T07; histories.csv T09; refusals.csv E11; refusals.csv H.auto; scenarios.csv E08; scenarios.csv T01.2; scenarios.csv T02.2; scenarios.csv T03.2; scenarios.csv T04.2; scenarios.csv T04.3; scenarios.csv T05.2; scenarios.csv T06.2; scenarios.csv T07.1; scenarios.csv T07.2; scenarios.csv T08; totals.csv Z01 simulator totals; totals.csv Z02 most messages the simulator holds for any one ledger key; totals.csv Z03 ledger records with a provider identifier that match exactly one held message; totals.csv Z05 ledger records for which the simulator holds no message; totals.csv Z06 ledger records by state; totals.csv Z07 provider calls the ledger says it started vs calls the simulator saw or dropped for ledger keys; transitions.csv ACCEPTED-by-human->DELIVERED[no provider identifier]
+
+=== The real implementation, restored and checked ===
+database cyph_proto_email emptied: 0 user relations remain
+schema installed: 2 pharmacies, 4 listed recipients, 244 reports, 0 sends, 0 history rows, 0 provider events
+uniqueness constraints on the ledger: 3 of 3; the duplicate lookup reads the ledger again: yes
+real files unchanged by the controls: yes
+  1a8c10abc63d133fff60645be1c32da634472edeb0e1239c23a0c1201105a842  scripts/pem/classify.py
+  d5db747125e83004e49e2b779b04bdfca5f0f370ae66df159bb4fd87db5acbcb  sql/10_schema.sql
+  f0df658b2dfab46c4712a94d66f55a6ab73a036e7b7de256fa53efc82bec99d7  sql/20_functions.sql
+
+CONTROL-PLANTED-NO-DUPLICATE-CHECK: CAUGHT on every named case, by the provider-side count
+CONTROL-PLANTED-TIMEOUT-AS-FAILURE: NOT SATISFIED
+REAL IMPLEMENTATION RESTORED: yes (the normal suite is run again as campaign 2)

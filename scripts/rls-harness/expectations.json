@@ -1,0 +1,220 @@
+{
+  "_comment": "APBM A01 approved delta: all direct claim access denied; audit viewer requires audited RPC. Other certified cells unchanged. See E2 EXPECTED_MATRIX_DELTA.json. APBM007A RA-3 intentional delta: customer UPDATE on businesses denied (policy business_update_admin dropped); subscriptions SELECT is owner-only, so staffA and multiStore are denied.",
+  "phase": "APBM-003",
+  "identities": [
+    "anon",
+    "ownerA",
+    "staffA",
+    "ownerB",
+    "multiStore"
+  ],
+  "tables": [
+    "accounts",
+    "businesses",
+    "user_roles",
+    "profiles",
+    "user_businesses",
+    "pending_registrations",
+    "subscriptions",
+    "apa_memberships",
+    "user_data",
+    "report_files",
+    "aac_reference",
+    "wac_reference",
+    "ful_reference",
+    "pbm_info",
+    "audit_logs",
+    "reference_dataset_versions"
+  ],
+  "operations": [
+    "select",
+    "insert",
+    "update",
+    "delete"
+  ],
+  "default": "DENY",
+  "overrides": {
+    "ownerA": {
+      "user_roles": {
+        "select": "ALLOW"
+      },
+      "profiles": {
+        "select": "ALLOW",
+        "update": "ALLOW"
+      },
+      "user_businesses": {
+        "select": "ALLOW"
+      },
+      "accounts": {
+        "select": "ALLOW"
+      },
+      "businesses": {
+        "select": "ALLOW",
+        "update": "DENY"
+      },
+      "subscriptions": {
+        "select": "ALLOW"
+      },
+      "user_data": {
+        "select": "DENY",
+        "insert": "DENY",
+        "update": "DENY",
+        "delete": "DENY"
+      },
+      "report_files": {
+        "select": "ALLOW"
+      },
+      "aac_reference": {
+        "select": "ALLOW"
+      },
+      "wac_reference": {
+        "select": "ALLOW"
+      },
+      "ful_reference": {
+        "select": "ALLOW"
+      },
+      "pbm_info": {
+        "select": "ALLOW"
+      },
+      "reference_dataset_versions": {
+        "select": "ALLOW"
+      },
+      "audit_logs": {
+        "select": "DENY"
+      }
+    },
+    "staffA": {
+      "user_roles": {
+        "select": "ALLOW"
+      },
+      "profiles": {
+        "select": "ALLOW",
+        "update": "ALLOW"
+      },
+      "user_businesses": {
+        "select": "ALLOW"
+      },
+      "accounts": {
+        "select": "ALLOW"
+      },
+      "businesses": {
+        "select": "ALLOW"
+      },
+      "subscriptions": {
+        "select": "DENY"
+      },
+      "user_data": {
+        "select": "DENY",
+        "insert": "DENY",
+        "update": "DENY"
+      },
+      "report_files": {
+        "select": "ALLOW"
+      },
+      "aac_reference": {
+        "select": "ALLOW"
+      },
+      "wac_reference": {
+        "select": "ALLOW"
+      },
+      "ful_reference": {
+        "select": "ALLOW"
+      },
+      "pbm_info": {
+        "select": "ALLOW"
+      },
+      "reference_dataset_versions": {
+        "select": "ALLOW"
+      }
+    },
+    "ownerB": {
+      "user_roles": {
+        "select": "ALLOW"
+      },
+      "profiles": {
+        "select": "ALLOW",
+        "update": "ALLOW"
+      },
+      "user_businesses": {
+        "select": "ALLOW"
+      },
+      "accounts": {
+        "select": "ALLOW"
+      },
+      "businesses": {
+        "select": "ALLOW"
+      },
+      "subscriptions": {
+        "select": "ALLOW"
+      },
+      "user_data": {
+        "select": "DENY"
+      },
+      "report_files": {
+        "select": "ALLOW"
+      },
+      "aac_reference": {
+        "select": "ALLOW"
+      },
+      "wac_reference": {
+        "select": "ALLOW"
+      },
+      "ful_reference": {
+        "select": "ALLOW"
+      },
+      "pbm_info": {
+        "select": "ALLOW"
+      },
+      "reference_dataset_versions": {
+        "select": "ALLOW"
+      },
+      "audit_logs": {
+        "select": "DENY"
+      }
+    },
+    "multiStore": {
+      "user_roles": {
+        "select": "ALLOW"
+      },
+      "profiles": {
+        "select": "ALLOW",
+        "update": "ALLOW"
+      },
+      "user_businesses": {
+        "select": "ALLOW"
+      },
+      "accounts": {
+        "select": "ALLOW"
+      },
+      "businesses": {
+        "select": "ALLOW"
+      },
+      "subscriptions": {
+        "select": "DENY"
+      },
+      "user_data": {
+        "select": "DENY",
+        "insert": "DENY",
+        "update": "DENY"
+      },
+      "report_files": {
+        "select": "ALLOW"
+      },
+      "aac_reference": {
+        "select": "ALLOW"
+      },
+      "wac_reference": {
+        "select": "ALLOW"
+      },
+      "ful_reference": {
+        "select": "ALLOW"
+      },
+      "pbm_info": {
+        "select": "ALLOW"
+      },
+      "reference_dataset_versions": {
+        "select": "ALLOW"
+      }
+    }
+  }
+}

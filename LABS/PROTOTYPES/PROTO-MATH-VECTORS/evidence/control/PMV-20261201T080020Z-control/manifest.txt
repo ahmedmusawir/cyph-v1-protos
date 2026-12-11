@@ -1,0 +1,19 @@
+run_id: PMV-20261201T080020Z-control
+mode: control
+started_local: 2026-12-01T14:00:20+0600 (+06; system timezone Asia/Dhaka)
+started_utc: 2026-12-01T08:00:20Z
+hostname: moose-VMware-Ubuntu-1
+os: Ubuntu 24.04.5 LTS; kernel 7.0.0-43-generic; arch x86_64; virtualization vmware
+repo_path: /home/moose/NEXTJS/CYBER_PHARMA/cyph-v1-protos
+repo_origin: https://github.com/ahmedmusawir/cyph-v1-protos.git
+repo_branch: setup/owedbook-import
+repo_commit: 39acaab1e9700729ac3cb87033d5a5e31f8be94e
+repo_dirty_state: 26 untracked/modified top-level entries; module LABS/ is untracked (nothing in this module is committed; Director retains git authority)
+module_path: LABS/PROTOTYPES/PROTO-MATH-VECTORS
+psql_client: psql (PostgreSQL) 19.0 (Ubuntu 19.0-2.pgdg24.04+1)
+database_endpoint: 127.0.0.1:5432 database=cyph_proto_math_vectors role=cyph_pmv_runtime (password not recorded)
+dev_postgresql_version: DEV version not confirmed
+control: HARNESS-FAIL-CONTROL-01 overrides V-11.expected canonical 118.64 -> wrong 118.65 (grading session only; canonical fixtures untouched)
+finished_utc: 2026-12-01T08:00:20Z
+result: ASSERTION FAIL (2 failing checks)
+exit_code: 1

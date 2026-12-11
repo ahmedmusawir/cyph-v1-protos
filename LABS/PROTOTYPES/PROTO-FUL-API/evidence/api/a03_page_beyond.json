@@ -1,0 +1,1 @@
+{"results":[],"count":19728,"query":{"limit":25,"offset":19728,"schema":false,"rowIds":true,"conditions":[{"property":"year","value":"2026","operator":"="},{"property":"month","value":"4","operator":"="}],"sorts":[{"property":"ndc","order":"asc"}],"resources":[{"id":"cf99d589-628d-50e9-af73-f02a8a451dd9","alias":"t"}],"count":true,"results":true,"keys":true,"format":"json"}}

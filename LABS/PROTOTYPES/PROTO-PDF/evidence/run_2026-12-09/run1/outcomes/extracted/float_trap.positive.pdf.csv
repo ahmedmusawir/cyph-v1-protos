@@ -1,0 +1,5 @@
+cards,$0.60,$0.90,+$0.30,pages=1,tagged=no
+1,FT-0001,"Jun 01, 2026",$0.10,$0.20,+$0.10
+1,FT-0002,"Jun 02, 2026",$0.50,$0.70,+$0.20
+font,PNPWLW+LiberationSans,CID,TrueType,Identity-H,yes,yes,yes,5,0
+font,FUREWN+LiberationSans-Bold,CID,TrueType,Identity-H,yes,yes,yes,10,0

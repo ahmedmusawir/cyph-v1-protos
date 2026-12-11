@@ -1,0 +1,86 @@
+
+=== connection guard self-test ===
+Case 1 — hostile inherited environment is discarded
+cyph_proto_math_vectors cyph_pmv_runtime 127.0.0.1 5432
+leftover: none none none
+  -> PASS
+Case 2 — the constants cannot be overridden (read-only variables)
+_: line 1: PMV_DB: readonly variable
+  -> PASS
+Case 3 — identity check refuses a different database on the same server
+psql: error: connection to server at "127.0.0.1", port 5432 failed: fe_sendauth: no password ***
+GUARD REFUSAL: cannot connect to the prototype database
+exit status 3
+  -> PASS
+Case 4 — static scan: no .env loading and no gcloud command in this module's code (comments excluded)
+none found  -> PASS
+guard self-test exit: 0
+
+=== reset 1 ===
+NOTICE:  drop cascades to 10 other objects
+DETAIL:  drop cascades to table pmv.fixture_case
+drop cascades to table pmv.fixture_expect
+drop cascades to table pmv.half_even_control
+drop cascades to table pmv.pbm_probe_ref
+drop cascades to type pmv.calc_result
+drop cascades to function pmv.half_even(numeric,integer)
+drop cascades to function pmv.calc_row(pmv.fixture_case)
+drop cascades to view pmv.calc_row_all
+drop cascades to view pmv.calc_set
+drop cascades to view pmv.calc_float8
+Schema pmv rebuilt and fixtures loaded in cyph_proto_math_vectors on 127.0.0.1:5432.
+reset exit: 0
+
+=== normal run 1 ===
+[PMV-20261201T080019Z-normal] completed; all settled assertions passed on both paths; 36 open observations recorded
+[PMV-20261201T080019Z-normal] graded row-wise 65/65, set-based 65/65; evidence: evidence/PMV-20261201T080019Z-normal
+normal run 1 exit: 0
+
+=== HARNESS-FAIL-CONTROL-01 (deliberate failure; non-zero exit expected) ===
+[PMV-20261201T080020Z-control] ASSERTION FAIL (2 failing checks)
+[PMV-20261201T080020Z-control] graded row-wise 64/65, set-based 64/65; evidence: evidence/control/PMV-20261201T080020Z-control
+control run exit: 1
+
+=== canonical fixture hashes after the control ===
+fixtures/cases.csv: OK
+fixtures/expect.csv: OK
+fixtures/half_even_controls.csv: OK
+fixtures/pbm_probe_ref.csv: OK
+
+=== reset 2 ===
+NOTICE:  drop cascades to 10 other objects
+DETAIL:  drop cascades to table pmv.fixture_case
+drop cascades to table pmv.fixture_expect
+drop cascades to table pmv.half_even_control
+drop cascades to table pmv.pbm_probe_ref
+drop cascades to type pmv.calc_result
+drop cascades to function pmv.half_even(numeric,integer)
+drop cascades to function pmv.calc_row(pmv.fixture_case)
+drop cascades to view pmv.calc_row_all
+drop cascades to view pmv.calc_set
+drop cascades to view pmv.calc_float8
+Schema pmv rebuilt and fixtures loaded in cyph_proto_math_vectors on 127.0.0.1:5432.
+reset exit: 0
+
+=== normal run 2 ===
+[PMV-20261201T080022Z-normal] completed; all settled assertions passed on both paths; 36 open observations recorded
+[PMV-20261201T080022Z-normal] graded row-wise 65/65, set-based 65/65; evidence: evidence/PMV-20261201T080022Z-normal
+normal run 2 exit: 0
+
+=== reproducibility: evidence/PMV-20261201T080019Z-normal vs evidence/PMV-20261201T080022Z-normal ===
+IDENTICAL  results_fields.csv  355f6765fe29d78c
+IDENTICAL  results_vectors.csv  58943df55a56c05d
+IDENTICAL  agreement.csv  f8ddf30d13bb2159
+IDENTICAL  helper_controls.csv  8a60964bbfe035e6
+IDENTICAL  wac_boundary.csv  581d376ab2f747e5
+IDENTICAL  integrity.csv  c22e4ce9d3fb5f40
+IDENTICAL  counts.csv  ada30841a418ee2b
+IDENTICAL  float8_differences.csv  337c7c69db8bbadc
+IDENTICAL  db_fixture_digest.txt  e64ceeacb60127d5
+IDENTICAL  summary.txt  6437e1c4cf8ca697
+IDENTICAL  fixture file hashes
+compare exit: 0
+
+=== campaign summary ===
+normal run 1 exit 0 | control exit 1 | fixture hashes after control 0 | normal run 2 exit 0 | reproducibility 0
+CAMPAIGN: engineering proof complete

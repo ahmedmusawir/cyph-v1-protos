@@ -1,0 +1,4 @@
+first part (unchanged):  checks: 804   passed: 804   failed: 0   values compared: 57197
+rework part (new):       checks: 288   passed: 288   failed: 0   values compared: 9148
+checks: 1092   passed: 1092   failed: 0   values compared: 66345
+CHECK-EXPECTATIONS: PASS

@@ -1,0 +1,2 @@
+seq,time_utc,step,method,path_template,status,bytes,rows,duration_ms
+1,2026-12-09T11:09:44Z,S1,GET,<liberty-host>/claims,URLError,0,-1,22065

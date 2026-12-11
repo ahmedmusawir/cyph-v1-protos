@@ -1,0 +1,1038 @@
+
+{
+    "aaData": [
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=1&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2017&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "January",
+            "Year": "2017",
+            "Date": "2017-01-30"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=1&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2018&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "January",
+            "Year": "2018",
+            "Date": "2018-01-25"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=1&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2019&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "January",
+            "Year": "2019",
+            "Date": "2019-01-31"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=1&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2020&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "January",
+            "Year": "2020",
+            "Date": "2020-01-31"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=1&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2021&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "January",
+            "Year": "2021",
+            "Date": "2021-02-02"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=2&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2017&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "February",
+            "Year": "2017",
+            "Date": "2017-02-28"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=2&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2018&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "February",
+            "Year": "2018",
+            "Date": "2018-02-27"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=2&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2019&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "February",
+            "Year": "2019",
+            "Date": "2019-02-27"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=2&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2020&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "February",
+            "Year": "2020",
+            "Date": "2020-02-28"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=2&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2021&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "February",
+            "Year": "2021",
+            "Date": "2021-03-01"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=3&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2016&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "March",
+            "Year": "2016",
+            "Date": "2016-03-01"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=3&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2017&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "March",
+            "Year": "2017",
+            "Date": "2017-03-29"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=3&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2018&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "March",
+            "Year": "2018",
+            "Date": "2018-03-29"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=3&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2019&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "March",
+            "Year": "2019",
+            "Date": "2019-03-29"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=3&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2020&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "March",
+            "Year": "2020",
+            "Date": "2020-03-30"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=3&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2021&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "March",
+            "Year": "2021",
+            "Date": "2021-03-29"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=4&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2016&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "April",
+            "Year": "2016",
+            "Date": "2016-04-27"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=4&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2017&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "April",
+            "Year": "2017",
+            "Date": "2017-04-28"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=4&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2018&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "April",
+            "Year": "2018",
+            "Date": "2018-04-27"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=4&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2019&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "April",
+            "Year": "2019",
+            "Date": "2019-04-30"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=4&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2020&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "April",
+            "Year": "2020",
+            "Date": "2020-04-30"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=4&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2021&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "April",
+            "Year": "2021",
+            "Date": "2021-05-05"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=5&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2016&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "May",
+            "Year": "2016",
+            "Date": "2016-05-27"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=5&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2017&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "May",
+            "Year": "2017",
+            "Date": "2017-05-26"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=5&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2018&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "May",
+            "Year": "2018",
+            "Date": "2018-05-29"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=5&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2019&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "May",
+            "Year": "2019",
+            "Date": "2019-05-30"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=5&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2020&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "May",
+            "Year": "2020",
+            "Date": "2020-05-29"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=5&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2021&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "May",
+            "Year": "2021",
+            "Date": "2021-05-26"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=6&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2016&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "June",
+            "Year": "2016",
+            "Date": "2016-06-29"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=6&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2017&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "June",
+            "Year": "2017",
+            "Date": "2017-06-29"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=6&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2018&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "June",
+            "Year": "2018",
+            "Date": "2018-06-28"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=6&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2019&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "June",
+            "Year": "2019",
+            "Date": "2019-06-27"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=6&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2020&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "June",
+            "Year": "2020",
+            "Date": "2020-06-30"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=6&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2021&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "June",
+            "Year": "2021",
+            "Date": "2021-06-30"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=7&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2016&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "July",
+            "Year": "2016",
+            "Date": "2016-07-28"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=7&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2017&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "July",
+            "Year": "2017",
+            "Date": "2017-07-28"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=7&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2018&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "July",
+            "Year": "2018",
+            "Date": "2018-07-31"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=7&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2019&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "July",
+            "Year": "2019",
+            "Date": "2019-07-31"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=7&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2020&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "July",
+            "Year": "2020",
+            "Date": "2020-07-31"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=7&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2021&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "July",
+            "Year": "2021",
+            "Date": "2021-07-29"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=8&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2016&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "August",
+            "Year": "2016",
+            "Date": "2016-08-26"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=8&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2017&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "August",
+            "Year": "2017",
+            "Date": "2017-08-30"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=8&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2018&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "August",
+            "Year": "2018",
+            "Date": "2018-08-30"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=8&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2019&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "August",
+            "Year": "2019",
+            "Date": "2019-08-31"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=8&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2020&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "August",
+            "Year": "2020",
+            "Date": "2020-08-28"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=9&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2016&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "September",
+            "Year": "2016",
+            "Date": "2016-09-29"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=9&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2017&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "September",
+            "Year": "2017",
+            "Date": "2017-09-28"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=9&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2018&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "September",
+            "Year": "2018",
+            "Date": "2018-09-28"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=9&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2019&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "September",
+            "Year": "2019",
+            "Date": "2019-09-30"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=9&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2020&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "September",
+            "Year": "2020",
+            "Date": "2020-09-30"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=10&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2016&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "October",
+            "Year": "2016",
+            "Date": "2016-10-28"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=10&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2017&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "October",
+            "Year": "2017",
+            "Date": "2017-10-30"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=10&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2018&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "October",
+            "Year": "2018",
+            "Date": "2018-10-31"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=10&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2019&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "October",
+            "Year": "2019",
+            "Date": "2019-10-30"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=10&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2020&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "October",
+            "Year": "2020",
+            "Date": "2020-10-27"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=11&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2016&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "November",
+            "Year": "2016",
+            "Date": "2016-11-30"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=11&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2017&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "November",
+            "Year": "2017",
+            "Date": "2017-11-30"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=11&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2018&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "November",
+            "Year": "2018",
+            "Date": "2018-11-29"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=11&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2019&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "November",
+            "Year": "2019",
+            "Date": "2019-11-27"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=11&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2020&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "November",
+            "Year": "2020",
+            "Date": "2020-12-01"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=12&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2016&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "December",
+            "Year": "2016",
+            "Date": "2016-12-28"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=12&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2017&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "December",
+            "Year": "2017",
+            "Date": "2017-12-28"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=12&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2018&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "December",
+            "Year": "2018",
+            "Date": "2018-12-28"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=12&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2019&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "December",
+            "Year": "2019",
+            "Date": "2019-12-30"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][resource]=t&conditions[0][property]=month&conditions[0][value]=12&conditions[0][operator]==&conditions[1][resource]=t&conditions[1][property]=year&conditions[1][value]=2020&conditions[1][operator]==",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "December",
+            "Year": "2020",
+            "Date": "2020-12-31"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=month&conditions[0][value]=8&conditions[0][operator]=%3D&conditions[1][property]=year&conditions[1][value]=2021&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "August",
+            "Year": "2021",
+            "Date": "2021-08-31"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=month&conditions[0][value]=9&conditions[0][operator]=%3D&conditions[1][property]=year&conditions[1][value]=2021&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "September",
+            "Year": "2021",
+            "Date": "2021-09-29"
+        },
+            {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=month&conditions[0][value]=10&conditions[0][operator]=%3D&conditions[1][property]=year&conditions[1][value]=2021&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "October",
+            "Year": "2021",
+            "Date": "2021-11-01"
+        },
+            {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2021&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=11&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "November",
+            "Year": "2021",
+            "Date": "2021-12-01"
+        },
+            {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2021&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=12&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "December",
+            "Year": "2021",
+            "Date": "2022-01-04"
+        },
+            {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2022&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=1&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "January",
+            "Year": "2022",
+            "Date": "2022-01-31"
+        },
+        {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2022&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=2&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "February",
+            "Year": "2022",
+            "Date": "2022-02-28"
+        },
+            {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2022&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=3&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "March",
+            "Year": "2022",
+            "Date": "2022-03-31"
+        },
+            {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2022&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=4&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "April",
+            "Year": "2022",
+            "Date": "2022-04-29"
+        },
+            {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2022&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=5&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "May",
+            "Year": "2022",
+            "Date": "2022-05-31"
+        },
+            {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2022&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=6&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "June",
+            "Year": "2022",
+            "Date": "2022-06-29"
+        },
+            {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2022&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=7&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "July",
+            "Year": "2022",
+            "Date": "2022-07-27"
+        },
+            {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2022&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=8&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "August",
+            "Year": "2022",
+            "Date": "2022-08-31"
+        },
+            {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2022&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=9&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "September",
+            "Year": "2022",
+            "Date": "2022-10-03"
+        },
+            {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2022&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=10&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "October",
+            "Year": "2022",
+            "Date": "2022-10-31"
+        },
+            {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2022&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=11&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "November",
+            "Year": "2022",
+            "Date": "2022-11-30"
+        },
+            {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2022&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=12&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "December",
+            "Year": "2022",
+            "Date": "2022-12-29"
+        },
+            {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2023&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=1&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "January",
+            "Year": "2023",
+            "Date": "2023-01-31"
+        },
+            {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2023&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=2&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "February",
+            "Year": "2023",
+            "Date": "2023-02-28"
+        },
+            {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2023&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=3&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "March",
+            "Year": "2023",
+            "Date": "2023-03-31"
+        },
+            {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2023&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=4&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "April",
+            "Year": "2023",
+            "Date": "2023-04-28"
+        },
+    {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2023&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=5&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "May",
+            "Year": "2023",
+            "Date": "2023-06-01"
+        },
+    {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2023&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=6&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "June",
+            "Year": "2023",
+            "Date": "2023-06-30"
+        },
+    {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2023&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=7&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "July",
+            "Year": "2023",
+            "Date": "2023-07-31"
+        },
+    {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2023&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=8&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "August",
+            "Year": "2023",
+            "Date": "2023-08-31"
+        },
+    {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2023&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=9&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "September",
+            "Year": "2023",
+            "Date": "2023-09-29"
+        },
+    {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2023&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=10&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "October",
+            "Year": "2023",
+            "Date": "2023-10-31"
+        },
+    {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2023&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=11&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "November",
+            "Year": "2023",
+            "Date": "2023-11-30"
+        },
+    {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2023&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=12&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "December",
+            "Year": "2023",
+            "Date": "2023-12-29"
+        },
+   {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2024&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=1&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "January",
+            "Year": "2024",
+            "Date": "2024-02-01"
+        },
+   {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2024&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=2&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "February",
+            "Year": "2024",
+            "Date": "2024-02-29"
+        },
+   {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2024&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=3&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "March",
+            "Year": "2024",
+            "Date": "2024-03-27"
+        },
+   {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2024&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=4&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "April",
+            "Year": "2024",
+            "Date": "2024-04-29"
+        },
+   {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2024&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=5&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "May",
+            "Year": "2024",
+            "Date": "2024-05-31"
+        },
+   {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2024&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=6&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "June",
+            "Year": "2024",
+            "Date": "2024-06-27"
+        },
+   {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2024&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=7&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "July",
+            "Year": "2024",
+            "Date": "2024-07-31"
+        },
+   {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2024&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=8&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "August",
+            "Year": "2024",
+            "Date": "2024-08-30"
+        },
+   {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2024&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=9&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "September",
+            "Year": "2024",
+            "Date": "2024-09-27"
+        },
+   {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2024&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=10&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "October",
+            "Year": "2024",
+            "Date": "2024-10-30"
+        },
+   {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2024&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=11&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "November",
+            "Year": "2024",
+            "Date": "2024-11-27"
+        },
+   {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2024&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=12&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "December",
+            "Year": "2024",
+            "Date": "2024-12-26"
+        },
+   {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2025&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=1&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "January",
+            "Year": "2025",
+            "Date": "2025-02-05"
+        },
+   {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2025&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=2&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "February",
+            "Year": "2025",
+            "Date": "2025-02-25"
+        },
+   {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2025&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=3&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "March",
+            "Year": "2025",
+            "Date": "2025-03-28"
+        },
+   {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2025&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=4&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "April",
+            "Year": "2025",
+            "Date": "2025-04-28"
+        },
+   {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2025&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=5&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "May",
+            "Year": "2025",
+            "Date": "2025-05-28"
+        },
+   {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2025&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=6&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "June",
+            "Year": "2025",
+            "Date": "2025-06-27"
+        },
+   {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2025&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=7&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "July",
+            "Year": "2025",
+            "Date": "2025-07-30"
+        },
+   {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2025&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=8&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "August",
+            "Year": "2025",
+            "Date": "2025-08-28"
+        },
+   {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2025&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=9&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "September",
+            "Year": "2025",
+            "Date": "2025-09-26"
+        },
+   {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2025&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=10&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "October",
+            "Year": "2025",
+            "Date": "2025-10-30"
+        },
+   {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2025&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=11&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "November",
+            "Year": "2025",
+            "Date": "2025-11-25"
+        },
+   {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2025&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=12&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "December",
+            "Year": "2025",
+            "Date": "2025-12-23"
+        },
+   {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2026&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=1&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "January",
+            "Year": "2026",
+            "Date": "2026-01-27"
+        },
+   {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2026&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=2&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "February",
+            "Year": "2026",
+            "Date": "2026-02-25"
+        },
+   {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2026&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=3&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "March",
+            "Year": "2026",
+            "Date": "2026-03-30"
+        },
+   {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2026&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=4&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "April",
+            "Year": "2026",
+            "Date": "2026-04-28"
+        },      
+   {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2026&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=5&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "May",
+            "Year": "2026",
+            "Date": "2026-05-31"
+        },  
+    {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2026&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=6&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "June",
+            "Year": "2026",
+            "Date": "2026-06-30"
+        },  
+    {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2026&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=7&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "July",
+            "Year": "2026",
+            "Date": "2026-07-29"
+        }, 
+    {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2026&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=8&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "August",
+            "Year": "2026",
+            "Date": "2026-08-27"
+        },        
+    {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2026&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=9&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "September",
+            "Year": "2026",
+            "Date": "2026-09-28"
+        },
+    {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2026&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=10&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "ce4cf49b-a21b-5a53-bbc3-509414940847",
+            "Month": "October",
+            "Year": "2026",
+            "Date": "2026-10-28"
+        },     
+    {
+            "Link": "https://data.medicaid.gov/dataset/ce4cf49b-a21b-5a53-bbc3-509414940847/data?conditions[0][property]=year&conditions[0][value]=2026&conditions[0][operator]=%3D&conditions[1][property]=month&conditions[1][value]=11&conditions[1][operator]=%3D",
+            "Type": "Federal Upper Limit",
+            "ID": "d07eb137-19f1-58ae-a55e-a10e5970c68e",
+            "Month": "November",
+            "Year": "2026",
+            "Date": "2026-11-24"
+        }  
+
+    ]
+}

@@ -1,0 +1,10 @@
+raw,expected_normalized,expected_method,expected_outcome,why
+00009-0003-01,00009000301,HYPHEN_5_4_2_STRIP,OK,leading zeros kept; hyphens removed; 11 digits
+99999-0001-01,99999000101,HYPHEN_5_4_2_STRIP,OK,5-4-2 token as the FUL source supplies it
+00009000301,00009000301,ALREADY_11_DIGITS,OK,already canonical
+0009000301,,NONE,AMBIGUOUS_NDC,ten digits without segments: never padded
+9000301,,NONE,INVALID_NDC,looks like an integer that lost its zeros
+9999-0001-01,,NONE,INVALID_NDC,4-4-2 token: FUL source does not supply it and no mapping is documented for it here
+3057,,NONE,INVALID_NDC,a product group number is not an NDC
+,,NONE,MISSING_NDC,empty token
+00009-0003-0A,,NONE,INVALID_NDC,non-digit

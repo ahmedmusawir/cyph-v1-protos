@@ -1,0 +1,4 @@
+scripts/run.sh --control fixtures/control/HARNESS-FAIL-CONTROL-01.csv
+psql -X -w -q -v ON_ERROR_STOP=1 -h 127.0.0.1 -p 5432 -U cyph_pmv_runtime -d cyph_proto_math_vectors -v outdir=evidence/control/PMV-20261201T080020Z-control -v is_control=true -v ctl_id=HARNESS-FAIL-CONTROL-01 -v ctl_case=V-11 -v ctl_field=expected -v ctl_value=118.65 -f sql/60_grade.sql
+python3 -I scripts/render_report.py evidence/control/PMV-20261201T080020Z-control
+python3 -I sources/PROTO-MATH-VECTORS_HANDOFF/VERIFY/recompute_vectors_binary64.py   (historical reference output only)

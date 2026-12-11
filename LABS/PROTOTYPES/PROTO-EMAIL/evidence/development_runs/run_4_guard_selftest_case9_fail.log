@@ -1,0 +1,62 @@
+Case 1 - hostile inherited environment never reaches psql; the guard still reaches only the dedicated database
+connected to: cyph_proto_email as cyph_pem_runtime; hostile variables passed to psql: none
+  -> PASS
+Case 2 - connect() takes no database, host or port argument; the names are constants of the guard
+connect('role_class', 'appname'); database=cyph_proto_email forbidden=['cyph_proto_math_vectors', 'cyph_proto_refdata']
+  -> PASS
+Case 3 - the #1 and #4 databases as target: refused by name BEFORE any connection (process launch is replaced by a counter and must not be called)
+cyph_proto_math_vectors: exit 3; GUARD REFUSAL: refusing cyph_proto_math_vectors by name; processes launched: 0
+  -> PASS
+cyph_proto_refdata: exit 3; GUARD REFUSAL: refusing cyph_proto_refdata by name; processes launched: 0
+  -> PASS
+Case 4 - identity comparison (pure function, fed identity strings)
+correct identity:                    ACCEPTED
+  -> PASS
+math database identity:              GUARD REFUSAL: refusing cyph_proto_math_vectors by name (server identity: cyph_proto_math_vectors|cyph_pem_runtime|cyph_pem_runtime|f|127.0.0.1|54340)
+  -> PASS
+reference-data database identity:    GUARD REFUSAL: refusing cyph_proto_refdata by name (server identity: cyph_proto_refdata|cyph_pem_runtime|cyph_pem_runtime|f|127.0.0.1|54340)
+  -> PASS
+other database:                      GUARD REFUSAL: unexpected server identity: postgres|cyph_pem_runtime|cyph_pem_runtime|f|127.0.0.1|54340
+  -> PASS
+superuser session:                   GUARD REFUSAL: unexpected server identity: cyph_proto_email|cyph_pem_runtime|cyph_pem_runtime|t|127.0.0.1|54340
+  -> PASS
+owner role where runtime expected:   GUARD REFUSAL: unexpected server identity: cyph_proto_email|cyph_pem_owner|cyph_pem_owner|f|127.0.0.1|54340
+  -> PASS
+non-local server address:            GUARD REFUSAL: unexpected server identity: cyph_proto_email|cyph_pem_runtime|cyph_pem_runtime|f|10.0.0.5|54340
+  -> PASS
+Case 5 - endpoint file values that are not local are refused before connecting
+host=db.example.invalid: exit 3; GUARD REFUSAL: endpoint host 'db.example.invalid' is neither a loopback address nor a local socket directory
+  -> PASS
+host=0.0.0.0: exit 3; GUARD REFUSAL: endpoint host '0.0.0.0' is neither a loopback address nor a local socket directory
+  -> PASS
+host=192.168.1.10: exit 3; GUARD REFUSAL: endpoint host '192.168.1.10' is neither a loopback address nor a local socket directory
+  -> PASS
+host=localhost: exit 3; GUARD REFUSAL: endpoint host 'localhost' is neither a loopback address nor a local socket directory
+  -> PASS
+host=(empty): exit 3; GUARD REFUSAL: endpoint host '' is neither a loopback address nor a local socket directory
+  -> PASS
+port=5432;drop: exit 3; GUARD REFUSAL: endpoint port '5432;drop' is not a number
+  -> PASS
+config directory inside the module: exit 3; GUARD REFUSAL: config directory must be outside the module
+  -> PASS
+Case 6 - a different database on the same server cannot be logged in to with the normal passfile
+exit 3; GUARD REFUSAL: cannot connect to the prototype database (connection to server at "127.0.0.1", port 54340 failed: fe_sendauth: no password ***
+  -> PASS
+Case 6b - loopback TCP endpoint: every listener on the port is a loopback address (read from /proc/net/tcp*)
+listeners on port 54340: ['0100007F']
+  -> PASS
+Case 7 - static scan: no .env loading and no gcloud command in this module's code (comments excluded)
+none found
+  -> PASS
+Case 8 - static scan: psql is launched only by scripts/pem/db.py (the guard) and scripts/setup_admin.sh (the documented bootstrap)
+none found
+  -> PASS
+Case 9 - static scan: sockets only in the transport and the simulator; no network client library is imported anywhere
+scripts/campaign.py:25: import socket
+  -> FAIL
+Case 10 - static scan: the only environment variables this code reads are PATH, EMAIL_CONFIG_DIR and XDG_RUNTIME_DIR (no provider key is consulted)
+variables read: ['EMAIL_CONFIG_DIR', 'PATH', 'XDG_RUNTIME_DIR']
+  -> PASS
+Case 11 - static scan: no code waits on the wall clock (E-21); time in the suite is the simulated clock file
+none found (campaign.py reads the wall clock only to stamp environment.txt, which is not an outcome file)
+  -> PASS

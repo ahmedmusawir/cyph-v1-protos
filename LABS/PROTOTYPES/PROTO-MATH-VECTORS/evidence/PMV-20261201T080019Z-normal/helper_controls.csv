@@ -1,0 +1,11 @@
+control_id,kind,input,expected,half_even_result,verdict,builtin_round_result,builtin_round_note,source_ref
+HE-ABOVE-NEG,negative above tie,-0.1234451,-0.12345,-0.12345,PASS,-0.12345,same,hand: magnitude fraction 0.51
+HE-ABOVE-POS,ordinary above tie,0.1234451,0.12345,0.12345,PASS,0.12345,same,C5.3 (above tie); hand: fraction 0.51
+HE-BELOW-NEG,negative below tie,-0.1234449,-0.12344,-0.12344,PASS,-0.12344,same,hand: magnitude fraction 0.49
+HE-BELOW-POS,ordinary below tie,0.1234449,0.12344,0.12344,PASS,0.12344,same,C5.3 (below tie); hand: fraction 0.49
+HE-EXACT-5DP,already five decimals,4.15230,4.15230,4.15230,PASS,4.15230,same,hand: no fractional part
+HE-TIE-EVEN-NEG,negative tie; even neighbour kept,-0.123445,-0.12344,-0.12344,PASS,-0.12345,DIFFERS (built-in round is not half-to-even),C5.3
+HE-TIE-EVEN-POS,tie; even neighbour kept,0.123445,0.12344,0.12344,PASS,0.12345,DIFFERS (built-in round is not half-to-even),C5.3
+HE-TIE-ODD-NEG,negative tie; odd neighbour steps to even,-0.123455,-0.12346,-0.12346,PASS,-0.12346,same,C5.3
+HE-TIE-ODD-POS,tie; odd neighbour steps to even,0.123455,0.12346,0.12346,PASS,0.12346,same,C5.3
+HE-ZERO,zero,0,0.00000,0.00000,PASS,0.00000,same,C5.3 (zero); hand

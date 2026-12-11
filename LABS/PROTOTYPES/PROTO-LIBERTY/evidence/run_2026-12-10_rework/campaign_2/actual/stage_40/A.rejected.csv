@@ -1,0 +1,28 @@
+run_id,page_no,row_no,claim_id,reason,field_name,raw_text
+11,2,2,rx77-00,"same last-changed marker, different content",last_changed,2025-01-10T09:00:00Z
+15,1,2,,missing claim identifier,claim_id,
+15,1,3,5500004-00,paid amount is not a number,paid,"12,50"
+15,2,1,5500005-00,negative quantity,quantity,-3
+15,2,2,5500006-00,negative paid amount,paid,-4.00
+15,2,3,5500007-00,missing last-changed marker,last_changed,
+15,3,1,5500008-00,last-changed marker is not a UTC time,last_changed,2025-03-16 09:00:00
+15,3,2,5500009-00,paid amount has more than two decimals,paid,1.234
+15,3,3,5500010-00,missing drug code,drug_code,
+15,4,3,5500013-00,quantity is not a number,quantity,ten
+15,5,1,5500003-00,impossible fill date,fill_date,2025-04-31
+16,1,2,,missing claim identifier,claim_id,
+16,1,3,5500004-00,paid amount is not a number,paid,"12,50"
+16,2,1,5500005-00,negative quantity,quantity,-3
+16,2,2,5500006-00,negative paid amount,paid,-4.00
+16,2,3,5500007-00,missing last-changed marker,last_changed,
+16,3,1,5500008-00,last-changed marker is not a UTC time,last_changed,2025-03-16 09:00:00
+16,3,2,5500009-00,paid amount has more than two decimals,paid,1.234
+16,3,3,5500010-00,missing drug code,drug_code,
+16,4,3,5500013-00,quantity is not a number,quantity,ten
+16,5,1,5500003-00,impossible fill date,fill_date,2025-04-31
+38,2,1,,page refused: a row names another location or none,,
+38,2,2,,page refused: a row names another location or none,,
+38,2,3,,page refused: a row names another location or none,,
+39,2,1,,page refused: a row names another location or none,,
+39,2,2,,page refused: a row names another location or none,,
+39,2,3,,page refused: a row names another location or none,,

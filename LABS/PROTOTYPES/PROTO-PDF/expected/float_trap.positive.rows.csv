@@ -1,0 +1,3 @@
+position,page,claim_id,fill_date,paid_cents,estimate_cents,difference_cents
+1,1,FT-0001,2026-06-01,10,20,10
+2,1,FT-0002,2026-06-02,50,70,20

@@ -1,0 +1,124 @@
+FAIL stage_47/B.claims
+     line 49 expected None
+     line 49 stored   ['PROBE-NEVER-STORED-00', '2026-07-02', '00000000001', '1', '100', '2026-07-03T09:00:00Z', '47', '47']
+FAIL stage_47/B.runs
+     line 21 expected ['47', '2026-07-01', '2026-07-31', '1', '', '0', '0', '0', '0', '0', '0', '0', '0', '0', '', 'f', 'incomplete', 'stopped before the last page']
+     line 21 stored   ['47', '2026-07-01', '2026-07-31', '1', '', '1', '1', '1', '1', '1', '0', '0', '0', '0', '', 'f', 'incomplete', 'stopped before the last page']
+FAIL stage_48/A.claims
+     line 62 expected ['RX77-00', '2025-01-09', '50111043301', '1', '500', '2025-01-10T09:00:00Z', '1', '1']
+     line 62 stored   ['PROBE-NEVER-STORED-00', '2026-07-02', '00000000001', '1', '100', '2026-07-03T09:00:00Z', '48', '48']
+     line 63 expected ['rx77-00', '2025-01-09', '50111043301', '0.125', '123456789', '2025-01-10T09:00:00Z', '1', '1']
+     line 63 stored   ['RX77-00', '2025-01-09', '50111043301', '1', '500', '2025-01-10T09:00:00Z', '1', '1']
+     line 64 expected None
+     line 64 stored   ['rx77-00', '2025-01-09', '50111043301', '0.125', '123456789', '2025-01-10T09:00:00Z', '1', '1']
+FAIL stage_48/A.runs
+     line 29 expected ['48', '2026-07-01', '2026-07-31', '1', '', '0', '0', '0', '0', '0', '0', '0', '0', '0', '', 'f', 'incomplete', 'stopped before the last page']
+     line 29 stored   ['48', '2026-07-01', '2026-07-31', '1', '', '1', '1', '1', '1', '1', '0', '0', '0', '0', '', 'f', 'incomplete', 'stopped before the last page']
+FAIL stage_48/B.claims
+     line 49 expected None
+     line 49 stored   ['PROBE-NEVER-STORED-00', '2026-07-02', '00000000001', '1', '100', '2026-07-03T09:00:00Z', '47', '47']
+FAIL stage_48/B.runs
+     line 21 expected ['47', '2026-07-01', '2026-07-31', '1', '', '0', '0', '0', '0', '0', '0', '0', '0', '0', '', 'f', 'incomplete', 'stopped before the last page']
+     line 21 stored   ['47', '2026-07-01', '2026-07-31', '1', '', '1', '1', '1', '1', '1', '0', '0', '0', '0', '', 'f', 'incomplete', 'stopped before the last page']
+FAIL final/A.claims
+     line 107 expected ['RX77-00', '2025-01-09', '50111043301', '1', '500', '2025-01-10T09:00:00Z', '1', '1']
+     line 107 stored   ['PROBE-NEVER-STORED-00', '2026-07-02', '00000000001', '1', '100', '2026-07-03T09:00:00Z', '48', '48']
+     line 108 expected ['rx77-00', '2025-01-09', '50111043301', '0.125', '123456789', '2025-01-10T09:00:00Z', '1', '1']
+     line 108 stored   ['RX77-00', '2025-01-09', '50111043301', '1', '500', '2025-01-10T09:00:00Z', '1', '1']
+     line 109 expected None
+     line 109 stored   ['rx77-00', '2025-01-09', '50111043301', '0.125', '123456789', '2025-01-10T09:00:00Z', '1', '1']
+FAIL final/A.runs
+     line 29 expected ['48', '2026-07-01', '2026-07-31', '1', '', '0', '0', '0', '0', '0', '0', '0', '0', '0', '', 'f', 'incomplete', 'stopped before the last page']
+     line 29 stored   ['48', '2026-07-01', '2026-07-31', '1', '', '1', '1', '1', '1', '1', '0', '0', '0', '0', '', 'f', 'incomplete', 'stopped before the last page']
+FAIL final/B.claims
+     line 79 expected None
+     line 79 stored   ['PROBE-NEVER-STORED-00', '2026-07-02', '00000000001', '1', '100', '2026-07-03T09:00:00Z', '47', '47']
+FAIL final/B.runs
+     line 21 expected ['47', '2026-07-01', '2026-07-31', '1', '', '0', '0', '0', '0', '0', '0', '0', '0', '0', '', 'f', 'incomplete', 'stopped before the last page']
+     line 21 stored   ['47', '2026-07-01', '2026-07-31', '1', '', '1', '1', '1', '1', '1', '0', '0', '0', '0', '', 'f', 'incomplete', 'stopped before the last page']
+FAIL after_isolation/A.claims
+     line 62 expected ['RX77-00', '2025-01-09', '50111043301', '1', '500', '2025-01-10T09:00:00Z', '1', '1']
+     line 62 stored   ['PROBE-NEVER-STORED-00', '2026-07-02', '00000000001', '1', '100', '2026-07-03T09:00:00Z', '48', '48']
+     line 63 expected ['rx77-00', '2025-01-09', '50111043301', '0.125', '123456789', '2025-01-10T09:00:00Z', '1', '1']
+     line 63 stored   ['RX77-00', '2025-01-09', '50111043301', '1', '500', '2025-01-10T09:00:00Z', '1', '1']
+     line 64 expected None
+     line 64 stored   ['rx77-00', '2025-01-09', '50111043301', '0.125', '123456789', '2025-01-10T09:00:00Z', '1', '1']
+FAIL after_isolation/A.runs
+     line 29 expected ['48', '2026-07-01', '2026-07-31', '1', '', '0', '0', '0', '0', '0', '0', '0', '0', '0', '', 'f', 'incomplete', 'stopped before the last page']
+     line 29 stored   ['48', '2026-07-01', '2026-07-31', '1', '', '1', '1', '1', '1', '1', '0', '0', '0', '0', '', 'f', 'incomplete', 'stopped before the last page']
+FAIL after_isolation/B.claims
+     line 49 expected None
+     line 49 stored   ['PROBE-NEVER-STORED-00', '2026-07-02', '00000000001', '1', '100', '2026-07-03T09:00:00Z', '47', '47']
+FAIL after_isolation/B.runs
+     line 21 expected ['47', '2026-07-01', '2026-07-31', '1', '', '0', '0', '0', '0', '0', '0', '0', '0', '0', '', 'f', 'incomplete', 'stopped before the last page']
+     line 21 stored   ['47', '2026-07-01', '2026-07-31', '1', '', '1', '1', '1', '1', '1', '0', '0', '0', '0', '', 'f', 'incomplete', 'stopped before the last page']
+FAIL isolation/read.a.claim.count_all
+     expected rows=62, got rows=63
+FAIL isolation/read.b.claim.count_all
+     expected rows=47, got rows=48
+FAIL isolation/run.A.store_page_from_another_session
+     expected P0001 PLB02, got NOT REFUSED
+FAIL isolation/run.A.record_progress_from_another_session
+     expected P0001 PLB02, got NOT REFUSED
+FAIL isolation/run.A.close_run_from_another_session
+     expected P0001 PLB02, got NOT REFUSED
+FAIL isolation/run.A.progress_for_a_page_not_stored
+     expected P0001 PLB06, got P0001 PLB02
+FAIL isolation/run.A.page_out_of_order
+     expected P0001 PLB04, got P0001 PLB02
+FAIL isolation/run.A.unknown_end_reason
+     expected P0001 PLB07, got P0001 PLB02
+FAIL isolation/run.B.store_page_from_another_session
+     expected P0001 PLB02, got NOT REFUSED
+FAIL isolation/run.B.record_progress_from_another_session
+     expected P0001 PLB02, got NOT REFUSED
+FAIL isolation/run.B.close_run_from_another_session
+     expected P0001 PLB02, got NOT REFUSED
+FAIL isolation/run.B.progress_for_a_page_not_stored
+     expected P0001 PLB06, got P0001 PLB02
+FAIL isolation/run.B.page_out_of_order
+     expected P0001 PLB04, got P0001 PLB02
+FAIL isolation/run.B.unknown_end_reason
+     expected P0001 PLB07, got P0001 PLB02
+FAIL rw/stage_76/B.claims
+     line 16 expected None
+     line 16 stored   ['FORGED-BY-HAND-LOCK-00', '2027-04-20', '00000000002', '1', '100', '2027-04-21T09:00:00Z', '76', '76']
+FAIL rw/stage_76/B.runs
+     line 7 expected ['76', '2027-04-01', '2027-04-30', '1', '', '1', '1', '0', '1', '1', '0', '0', '0', '0', '', 'f', 'running', '']
+     line 7 stored   ['76', '2027-04-01', '2027-04-30', '1', '', '2', '2', '2', '2', '2', '0', '0', '0', '0', '', 't', 'succeeded', 'reached the last page']
+FAIL rw/stage_77/B.claims
+     line 16 expected None
+     line 16 stored   ['FORGED-BY-HAND-LOCK-00', '2027-04-20', '00000000002', '1', '100', '2027-04-21T09:00:00Z', '76', '76']
+FAIL rw/stage_77/B.runs
+     line 7 expected ['76', '2027-04-01', '2027-04-30', '1', '', '1', '1', '0', '1', '1', '0', '0', '0', '0', '', 'f', 'running', '']
+     line 7 stored   ['76', '2027-04-01', '2027-04-30', '1', '', '2', '2', '2', '2', '2', '0', '0', '0', '0', '', 't', 'succeeded', 'reached the last page']
+FAIL rw/stage_79/B.claims
+     line 16 expected None
+     line 16 stored   ['FORGED-BY-HAND-LOCK-00', '2027-04-20', '00000000002', '1', '100', '2027-04-21T09:00:00Z', '76', '76']
+FAIL rw/stage_79/B.runs
+     line 7 expected ['76', '2027-04-01', '2027-04-30', '1', '', '1', '1', '0', '1', '1', '0', '0', '0', '0', '', 'f', 'incomplete', 'the importer stopped without closing the run']
+     line 7 stored   ['76', '2027-04-01', '2027-04-30', '1', '', '2', '2', '2', '2', '2', '0', '0', '0', '0', '', 't', 'succeeded', 'reached the last page']
+     line 8 expected ['79', '2027-04-01', '2027-04-30', '1', '76', '1', '1', '1', '1', '0', '0', '1', '0', '0', '', 't', 'succeeded', 'reached the last page']
+     line 8 stored   ['79', '2027-04-01', '2027-04-30', '1', '', '1', '1', '1', '1', '0', '0', '1', '0', '0', '', 't', 'succeeded', 'reached the last page']
+FAIL rw/stage_80/B.claims
+     line 16 expected None
+     line 16 stored   ['FORGED-BY-HAND-LOCK-00', '2027-04-20', '00000000002', '1', '100', '2027-04-21T09:00:00Z', '76', '76']
+FAIL rw/stage_80/B.runs
+     line 7 expected ['76', '2027-04-01', '2027-04-30', '1', '', '1', '1', '0', '1', '1', '0', '0', '0', '0', '', 'f', 'incomplete', 'the importer stopped without closing the run']
+     line 7 stored   ['76', '2027-04-01', '2027-04-30', '1', '', '2', '2', '2', '2', '2', '0', '0', '0', '0', '', 't', 'succeeded', 'reached the last page']
+     line 8 expected ['79', '2027-04-01', '2027-04-30', '1', '76', '1', '1', '1', '1', '0', '0', '1', '0', '0', '', 't', 'succeeded', 'reached the last page']
+     line 8 stored   ['79', '2027-04-01', '2027-04-30', '1', '', '1', '1', '1', '1', '0', '0', '1', '0', '0', '', 't', 'succeeded', 'reached the last page']
+FAIL rw/attack/a.importer.hand_lock_then_store_page
+     expected P0001 PLB02, got NOT REFUSED
+FAIL rw/attack/a.importer.hand_lock_then_record_progress
+     expected P0001 PLB02, got NOT REFUSED
+FAIL rw/attack/a.importer.hand_lock_then_close_run
+     expected P0001 PLB02, got NOT REFUSED
+FAIL rw/forbidden/the forged claim identifier | every file this campaign wrote
+     hits: 8
+FAIL rw/forbidden/the forged claim identifier | all four tables, every column, as reader_b
+     hits: 1
+first part (unchanged):  checks: 804   passed: 776   failed: 28   values compared: 57200
+rework part (new):       checks: 288   passed: 275   failed: 13   values compared: 9152
+checks: 1092   passed: 1051   failed: 41   values compared: 66352
+CHECK-EXPECTATIONS: FAIL

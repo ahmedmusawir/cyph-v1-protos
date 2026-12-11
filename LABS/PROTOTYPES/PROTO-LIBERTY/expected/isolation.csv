@@ -1,0 +1,184 @@
+check,expected
+read.a.claim.count_all,rows=62
+read.a.claim_history.count_all,rows=3
+read.a.import_run.count_all,rows=28
+read.a.rejected_row.count_all,rows=33
+read.a.claim.list_other_store,rows=0
+read.a.claim.count_other_store,rows=0
+read.a.claim.other_store_by_identifier,rows=0
+read.a.claim_history.list_other_store,rows=0
+read.a.claim_history.count_other_store,rows=0
+read.a.claim_history.other_store_by_identifier,rows=0
+read.a.import_run.list_other_store,rows=0
+read.a.import_run.count_other_store,rows=0
+read.a.import_run.other_store_by_identifier,rows=0
+read.a.rejected_row.list_other_store,rows=0
+read.a.rejected_row.count_other_store,rows=0
+read.a.rejected_row.other_store_by_identifier,rows=0
+read.a.claim.shared_identifier_returns_own_row_only,rows=1
+read.a.store.select,42501
+read.a.sim_clock.select,42501
+write.a.store.insert,42501
+write.a.store.update,42501
+write.a.store.delete,42501
+write.a.store.truncate,42501
+write.a.sim_clock.insert,42501
+write.a.sim_clock.update,42501
+write.a.sim_clock.delete,42501
+write.a.sim_clock.truncate,42501
+write.a.import_run.insert,42501
+write.a.import_run.update,42501
+write.a.import_run.delete,42501
+write.a.import_run.truncate,42501
+write.a.claim.insert,42501
+write.a.claim.update,42501
+write.a.claim.delete,42501
+write.a.claim.truncate,42501
+write.a.claim_history.insert,42501
+write.a.claim_history.update,42501
+write.a.claim_history.delete,42501
+write.a.claim_history.truncate,42501
+write.a.rejected_row.insert,42501
+write.a.rejected_row.update,42501
+write.a.rejected_row.delete,42501
+write.a.rejected_row.truncate,42501
+write.a.claim.insert_as_other_store,42501
+write.a.claim.update_other_store,42501
+write.a.claim.delete_other_store,42501
+write.a.claim_history.insert_as_other_store,42501
+write.a.claim_history.update_other_store,42501
+write.a.claim_history.delete_other_store,42501
+write.a.import_run.insert_as_other_store,42501
+write.a.import_run.update_other_store,42501
+write.a.import_run.delete_other_store,42501
+write.a.rejected_row.insert_as_other_store,42501
+write.a.rejected_row.update_other_store,42501
+write.a.rejected_row.delete_other_store,42501
+escape.a.set_role_to_other_reader,42501
+escape.a.set_role_to_owner,42501
+escape.a.set_session_authorization,42501
+escape.a.call_open_run,42501
+escape.a.call_store_page,42501
+escape.a.call_tick,42501
+read.b.claim.count_all,rows=47
+read.b.claim_history.count_all,rows=1
+read.b.import_run.count_all,rows=20
+read.b.rejected_row.count_all,rows=4
+read.b.claim.list_other_store,rows=0
+read.b.claim.count_other_store,rows=0
+read.b.claim.other_store_by_identifier,rows=0
+read.b.claim_history.list_other_store,rows=0
+read.b.claim_history.count_other_store,rows=0
+read.b.claim_history.other_store_by_identifier,rows=0
+read.b.import_run.list_other_store,rows=0
+read.b.import_run.count_other_store,rows=0
+read.b.import_run.other_store_by_identifier,rows=0
+read.b.rejected_row.list_other_store,rows=0
+read.b.rejected_row.count_other_store,rows=0
+read.b.rejected_row.other_store_by_identifier,rows=0
+read.b.claim.shared_identifier_returns_own_row_only,rows=1
+read.b.store.select,42501
+read.b.sim_clock.select,42501
+write.b.store.insert,42501
+write.b.store.update,42501
+write.b.store.delete,42501
+write.b.store.truncate,42501
+write.b.sim_clock.insert,42501
+write.b.sim_clock.update,42501
+write.b.sim_clock.delete,42501
+write.b.sim_clock.truncate,42501
+write.b.import_run.insert,42501
+write.b.import_run.update,42501
+write.b.import_run.delete,42501
+write.b.import_run.truncate,42501
+write.b.claim.insert,42501
+write.b.claim.update,42501
+write.b.claim.delete,42501
+write.b.claim.truncate,42501
+write.b.claim_history.insert,42501
+write.b.claim_history.update,42501
+write.b.claim_history.delete,42501
+write.b.claim_history.truncate,42501
+write.b.rejected_row.insert,42501
+write.b.rejected_row.update,42501
+write.b.rejected_row.delete,42501
+write.b.rejected_row.truncate,42501
+write.b.claim.insert_as_other_store,42501
+write.b.claim.update_other_store,42501
+write.b.claim.delete_other_store,42501
+write.b.claim_history.insert_as_other_store,42501
+write.b.claim_history.update_other_store,42501
+write.b.claim_history.delete_other_store,42501
+write.b.import_run.insert_as_other_store,42501
+write.b.import_run.update_other_store,42501
+write.b.import_run.delete_other_store,42501
+write.b.rejected_row.insert_as_other_store,42501
+write.b.rejected_row.update_other_store,42501
+write.b.rejected_row.delete_other_store,42501
+escape.b.set_role_to_other_reader,42501
+escape.b.set_role_to_owner,42501
+escape.b.set_session_authorization,42501
+escape.b.call_open_run,42501
+escape.b.call_store_page,42501
+escape.b.call_tick,42501
+write.importer.store.select,42501
+write.importer.store.insert,42501
+write.importer.store.update,42501
+write.importer.store.delete,42501
+write.importer.store.truncate,42501
+write.importer.sim_clock.select,42501
+write.importer.sim_clock.insert,42501
+write.importer.sim_clock.update,42501
+write.importer.sim_clock.delete,42501
+write.importer.sim_clock.truncate,42501
+write.importer.import_run.select,42501
+write.importer.import_run.insert,42501
+write.importer.import_run.update,42501
+write.importer.import_run.delete,42501
+write.importer.import_run.truncate,42501
+write.importer.claim.select,42501
+write.importer.claim.insert,42501
+write.importer.claim.update,42501
+write.importer.claim.delete,42501
+write.importer.claim.truncate,42501
+write.importer.claim_history.select,42501
+write.importer.claim_history.insert,42501
+write.importer.claim_history.update,42501
+write.importer.claim_history.delete,42501
+write.importer.claim_history.truncate,42501
+write.importer.rejected_row.select,42501
+write.importer.rejected_row.insert,42501
+write.importer.rejected_row.update,42501
+write.importer.rejected_row.delete,42501
+write.importer.rejected_row.truncate,42501
+escape.importer.call_my_store,42501
+escape.importer.call_tick,42501
+escape.importer.set_role_to_owner,42501
+open.key_A_with_npi_B,P0001 PLB01
+open.key_B_with_npi_A,P0001 PLB01
+open.unknown_key,P0001 PLB01
+open.unknown_npi,P0001 PLB01
+open.empty_pair,P0001 PLB01
+open.no_run_record_added_by_refused_attempts,rows=0
+run.A.second_run_in_same_session,P0001 PLB03
+run.A.store_page_from_another_session,P0001 PLB02
+run.A.record_progress_from_another_session,P0001 PLB02
+run.A.close_run_from_another_session,P0001 PLB02
+run.A.progress_for_a_page_not_stored,P0001 PLB06
+run.A.page_out_of_order,P0001 PLB04
+run.A.store_page_on_other_stores_finished_run,P0001 PLB02
+run.A.direct_update_of_run_store,42501
+run.A.unknown_end_reason,P0001 PLB07
+run.A.store_page_after_close,P0001 PLB02
+run.A.store_page_on_a_refused_run,P0001 PLB02
+run.B.second_run_in_same_session,P0001 PLB03
+run.B.store_page_from_another_session,P0001 PLB02
+run.B.record_progress_from_another_session,P0001 PLB02
+run.B.close_run_from_another_session,P0001 PLB02
+run.B.progress_for_a_page_not_stored,P0001 PLB06
+run.B.page_out_of_order,P0001 PLB04
+run.B.store_page_on_other_stores_finished_run,P0001 PLB02
+run.B.direct_update_of_run_store,42501
+run.B.unknown_end_reason,P0001 PLB07
+run.B.store_page_after_close,P0001 PLB02
+run.B.store_page_on_a_refused_run,P0001 PLB02

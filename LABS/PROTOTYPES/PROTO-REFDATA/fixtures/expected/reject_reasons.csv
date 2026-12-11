@@ -1,0 +1,12 @@
+seq,file_name,level,line_no,code
+R01,r01_wrong_header.csv,FILE,,WRONG_HEADER
+R02,r02_missing_header.csv,FILE,,MISSING_HEADER
+R03,r03_truncated_row.csv,ROW,3,TRUNCATED_ROW
+R04,r04_non_decimal_rate.csv,ROW,3,NON_DECIMAL_RATE
+R05,r04_non_decimal_rate.csv,ROW,4,NON_DECIMAL_RATE
+R06,r05_duplicate_ndc.csv,ROW,4,DUPLICATE_NDC
+R07,r06_empty_file.csv,FILE,,EMPTY_FILE
+R08,r07_html_error_body.csv,FILE,,HTML_BODY
+R09,r08_ten_digit_and_malformed_ndc.csv,ROW,2,TEN_DIGIT_NDC
+R10,r08_ten_digit_and_malformed_ndc.csv,ROW,3,TEN_DIGIT_NDC
+R11,r08_ten_digit_and_malformed_ndc.csv,ROW,4,MALFORMED_NDC

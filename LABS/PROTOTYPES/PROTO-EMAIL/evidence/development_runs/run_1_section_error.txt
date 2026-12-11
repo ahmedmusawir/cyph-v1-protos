@@ -1,0 +1,15 @@
+405:SECTION ERROR in section_totals:
+406-Traceback (most recent call last):
+407-  File "<module>/scripts/campaign.py", line 862, in run
+408-    section()
+409-  File "<module>/scripts/campaign.py", line 777, in section_totals
+410-    dump = self.rt.one("select coalesce(string_agg(t::text, ' '), '') from (select s::text t from email.send s union all select h::text from email.send_history h"
+411-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+412-  File "<module>/scripts/pem/db.py", line 195, in one
+413-    rows = self.q(sql, **variables)
+414-           ^^^^^^^^^^^^^^^^^^^^^^^^
+415-  File "<module>/scripts/pem/db.py", line 184, in q
+416-    return list(csv.reader(io.StringIO(p.stdout)))
+417-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+418-_csv.Error: field larger than field limit (131072)
+419-

@@ -1,0 +1,4 @@
+position,page,claim_id,fill_date,paid_cents,estimate_cents,difference_cents
+1,1,ST-0001,2026-06-01,25000000,35000000,10000000
+2,1,ST-0003,2026-06-07,1,123456790,123456789
+3,1,ST-0008,2026-06-29,1250,1300,50

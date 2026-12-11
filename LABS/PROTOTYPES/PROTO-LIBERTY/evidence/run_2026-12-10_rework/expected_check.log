@@ -1,0 +1,6 @@
+fixtures and expected results: unchanged since frozen 2026-12-09T11:21:22Z, before the importer had run against the simulated feed
+rework fixtures and expected results: unchanged since frozen 2026-12-10T05:57:15Z, before the reworked importer or database functions had run against the rework fixtures
+expected results written: 48 stages and the final state
+isolation expectations written: 183 checks
+rework expected results written: 16 stages, 37 attack checks
+expected results rebuilt from the fixtures by shell and awk: 524 files, all identical to the shipped ones

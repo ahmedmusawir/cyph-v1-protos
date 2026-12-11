@@ -1,0 +1,54 @@
+    PHARMACY BOOKS / OWEDBOOK                                                                                DRAFT / FICTIONAL DATA
+
+
+
+
+        LOGO          Pharmacy Reimbursement Review
+       placeholder
+                      Example Community Pharmacy | Store DEMO-01
+
+
+
+    Report period June 1-30, 2026
+    Filter: All Claims
+
+
+
+
+   RECORDED PAID                                      ESTIMATED ALABAMA MINIMUM                 NET DIFFERENCE
+   All claims                                         All claims                                All claims
+
+
+
+   $97.80                                             $90.34                                    -$7.46
+ 2 claims not priced, not included in these totals.
+
+
+
+    Claim detail                                                                                                            6 claims
+
+      Claim ID                 Fill date                             Paid   Estimated Alabama Minimum            Difference vs. Paid
+
+
+      NP-0001                  Jun 02, 2026                        $50.00                     $48.75                        -$1.25
+
+      NP-0002                  Jun 02, 2026                         $7.60                      $7.59                        -$0.01
+
+      NP-0003                  Jun 15, 2026                        $22.00                     $22.00                         $0.00
+
+      NP-0004                  Jun 20, 2026                         $9.90                  Not priced                   Not priced
+
+      NP-0005                  Jun 21, 2026                        $44.10                  Not priced                   Not priced
+
+      NP-0006                  Jun 28, 2026                        $18.20                     $12.00                        -$6.20
+
+
+
+
+    Difference equals the estimated Alabama minimum minus the recorded payment.
+    Positive means paid below the estimate. Negative means paid above it.
+    "Balance" in the filter names is the same number as Difference vs. Paid.
+
+
+Generated 2026-12-09 15:00 UTC | Synthetic prototype output                                                                    Page 1 of 1
+

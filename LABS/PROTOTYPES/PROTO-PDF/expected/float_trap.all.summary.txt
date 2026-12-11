@@ -1,0 +1,9 @@
+fixture=float_trap
+filter=all
+claim_count=5
+priced_in_selection=4
+recorded_paid_cents=939
+estimated_minimum_cents=939
+net_difference_cents=0
+unpriced_in_fixture=1
+pages=1

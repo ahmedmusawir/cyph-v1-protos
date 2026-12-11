@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Pharmacy Reimbursement Review</title>
+<style>
+@font-face{font-family:'Report Sans';src:url('../../../assets/fonts/LiberationSans-Regular.ttf');font-weight:400}
+@font-face{font-family:'Report Sans';src:url('../../../assets/fonts/LiberationSans-Bold.ttf');font-weight:700}
+body{margin:0;padding:22px;background:#154474;font-family:'Report Sans',Arial,sans-serif;color:#393b38}
+.sheet{max-width:816px;margin:0 auto;background:#ffffff;border-radius:16px;padding:20px}
+.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px;font-size:13px}
+.bar a{padding:6px 12px;border:1px solid #dbe7f2;border-radius:16px;color:#154474;text-decoration:none}
+.bar a[aria-current]{background:#154474;color:#ffffff;font-weight:700}
+.bar .export{margin-left:auto;background:#eaf3fa}
+.head{background:linear-gradient(110deg,#154372,#102e4b);color:#ffffff;border-radius:18px;padding:22px 24px}
+.top{display:flex;justify-content:space-between;font-size:11px;font-weight:700}
+.id{display:flex;gap:18px;align-items:center;margin:18px 0}
+.logo{flex:none;width:72px;height:72px;border-radius:12px;background:#ffffff;color:#154474;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;font-size:13px}
+.logo small{font-weight:400;font-size:9px;color:#515151}
+h1{margin:0 0 6px;font-size:29px}
+.who{font-size:14px;overflow-wrap:anywhere}
+.meta{font-size:13px;margin-top:4px}
+.cards{display:flex;gap:16px;margin:16px 0 8px}
+.card{flex:1;min-width:0;border:1px solid #dbe7f2;border-radius:12px;padding:16px 18px}
+.card-label{font-size:10px;font-weight:700;color:#515151}
+.card-scope{font-size:10px;color:#515151;margin-top:3px}
+.card-value{font-size:26px;font-weight:700;color:#154474;margin-top:10px;overflow-wrap:anywhere}
+#unpriced-line{font-size:12px;color:#515151;margin:0 4px 10px;min-height:14px}
+.detail{border:1px solid #dbe7f2;border-radius:12px;padding:18px 22px}
+.dh{display:flex;justify-content:space-between;align-items:baseline}
+h2{margin:0;font-size:19px;color:#154474}
+#claim-count{font-size:13px;color:#515151}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:13px}
+th{background:#eaf3fa;color:#154474;font-size:11px;padding:8px 10px;text-align:left}
+td{padding:8px 10px;border-bottom:1px solid #dbe7f2}
+.r{text-align:right}
+td.diff{font-weight:700}
+td.np{font-weight:400;color:#515151}
+#empty-message{font-weight:700;margin:22px 0}
+.note{font-size:11px;margin:4px 0}
+.note:first-of-type{font-weight:700;margin-top:16px}
+.foot{font-size:11px;color:#515151;margin-top:14px}
+</style></head><body><div class="sheet">
+<div class="bar"><span id="preview-banner">Local preview. Choose a filter, then export.</span>
+<a class="filter-link" href="../all/preview.html">All Claims</a>
+<a class="filter-link" href="../positive/preview.html">Positive Balances</a>
+<a class="filter-link" href="../negative/preview.html" aria-current="page">Negative Balances</a>
+<a class="export" id="export-link" href="report.pdf">Export PDF (this filter)</a></div>
+<div class="head"><div class="top"><span id="brand-line">PHARMACY BOOKS / OWEDBOOK</span><span id="draft-marker">DRAFT / FICTIONAL DATA</span></div>
+<div class="id"><div class="logo"><span>LOGO</span><small>placeholder</small></div><div>
+<h1 id="report-title">Pharmacy Reimbursement Review</h1>
+<div class="who"><span id="pharmacy-name">Example Community Pharmacy and Compounding Center of the Greater Fictional River Valley at the Old Invented Mill Crossing Shopping Plaza (Synthetic Test Name, Not a Real Business)</span> | <span id="store-label">Store DEMO-LONG-NAME-02</span></div></div></div>
+<div class="meta"><b>Report period</b> <span id="report-period">June 1-30, 2026</span></div>
+<div class="meta"><b id="active-filter">Filter: Negative Balances</b> <span id="filter-scope">Figures cover claims with a negative balance only.</span></div></div>
+<div class="cards">
+<div class="card" data-card="paid"><div class="card-label">RECORDED PAID</div><div class="card-scope">Negative balances only</div><div class="card-value">$2,337,654.33</div></div>
+<div class="card" data-card="estimate"><div class="card-label">ESTIMATED ALABAMA MINIMUM</div><div class="card-scope">Negative balances only</div><div class="card-value">$250,000.01</div></div>
+<div class="card" data-card="net"><div class="card-label">NET DIFFERENCE</div><div class="card-scope">Negative balances only</div><div class="card-value" style="color:#a3352b">-$2,087,654.32</div></div>
+</div><div id="unpriced-line">1 claim not priced, not included in these totals.</div>
+<div class="detail"><div class="dh"><h2 id="detail-title">Claim detail</h2><span id="claim-count">3 claims</span></div>
+<table id="claims"><thead><tr>
+<th>Claim ID</th>
+<th>Fill date</th>
+<th class="r">Paid</th>
+<th class="r">Estimated Alabama Minimum</th>
+<th class="r">Difference vs. Paid</th>
+</tr></thead><tbody>
+<tr><td>ST-0002</td><td>Jun 03, 2026</td><td class="r">$350,000.00</td><td class="r">$250,000.00</td><td class="r diff">-$100,000.00</td></tr>
+<tr><td>ST-0004</td><td>Jun 10, 2026</td><td class="r">$987,654.32</td><td class="r">$0.00</td><td class="r diff">-$987,654.32</td></tr>
+<tr><td>ST-0006</td><td>Jun 14, 2026</td><td class="r">$1,000,000.01</td><td class="r">$0.01</td><td class="r diff">-$1,000,000.00</td></tr>
+</tbody></table>
+<p class="note">Difference equals the estimated Alabama minimum minus the recorded payment.</p>
+<p class="note">Positive means paid below the estimate. Negative means paid above it.</p>
+<p class="note">&quot;Balance&quot; in the filter names is the same number as Difference vs. Paid.</p>
+</div><div class="foot"><span id="generated-on">Generated 2026-12-09 15:00 UTC</span> | <span id="footer-notice">Synthetic prototype output</span></div>
+</div></body></html>

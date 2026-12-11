@@ -1,0 +1,24 @@
+demo 751291-02 rate 0.02978 expected 13.32
+demo 751291-02 rate 0.02977 expected 13.31
+demo 751291-02 rate 0.02979 expected 13.32
+demo 751291-02 rate 0.0298 expected 13.32
+U&C synthetic: ladder expected 40.64 U&C=35.00 -> no-fee reading min( 40.64 ,35.00)= 35.0  fee-on-U&C reading min( 40.64 , 45.64 )= 40.64
+V-01 AAC brand {'rate': 4.1523, 'expected': 135.2, 'owed': 17.2}
+V-02 AAC generic FUL higher {'rate': 0.2845, 'expected': 36.24, 'base': 25.604999999999997}
+V-03 FUL wins {'expected': 27.92, 'owed': 2.92}
+V-04 tie FUL==AAC {'expected': 25.64}
+V-05 GWAC {'rate': 1.485, 'expected': 55.19, 'owed': 5.19}
+V-06 BWAC {'perunit': 29.74466, 'rate': 28.55487, 'base': 856.6461, 'expected': 867.28, 'owed': 67.28}
+V-06alt BWAC if rounded not truncated {'perunit': 29.74467, 'rate': 28.55488, 'expected': 867.28}
+V-07 FUL vs GWAC {'expected': 29.14, 'owed': 3.14}
+V-08 tie FUL==GWAC {'expected': 35.54}
+V-09 brand FUL excluded {'rate': 7.2, 'expected': 442.64, 'if_ful': 310.64}
+V-10 blank indicator {'gwac': 70.64, 'bwac': 68.23}
+V-11 qty skip {'all_paths': 118.64, 'pathE': 11.84, 'owed_all': 18.64, 'pathE_diff': 88.16}
+V-12 two fees {'import_A': 36.24, 'edit_C': 37.45, 'owedA': 14.14, 'owedC': 15.35}
+V-13 owed sign {'new_paid': 27.1, 'A_diff': -9.14, 'A_owed': 0, 'B_diff': -14.14, 'B_owed': 9.14}
+V-13b overpaid {'A_owed': 3.76, 'B_owed': -3.76}
+V-14 neg qty {'base': -25.604999999999997, 'expected': -14.97, 'diff': -7.13, 'owed': 7.13}
+V-16 5dp first {'code': 24.33, 'naive': 24.34, 'c2': 21.72, 'n2': 21.73, 'c3': 18.46, 'n3': 18.45}
+V-17 float boundary {'prod': 0.21000000000000002, 'expected': 10.85}
+V-21 generic source {'B': 36.24, 'A': 27.92, 'owedB': 11.24, 'owedA': 2.92}

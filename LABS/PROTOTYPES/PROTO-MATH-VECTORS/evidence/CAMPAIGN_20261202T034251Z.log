@@ -1,0 +1,191 @@
+
+=== connection guard self-test ===
+Case 1 — hostile inherited environment is discarded
+cyph_proto_math_vectors cyph_pmv_runtime 127.0.0.1 5432
+leftover: none none none
+  -> PASS
+Case 2 — the constants cannot be overridden (read-only variables)
+_: line 1: PMV_DB: readonly variable
+  -> PASS
+Case 3 — identity check refuses a different database on the same server
+psql: error: connection to server at "127.0.0.1", port 5432 failed: fe_sendauth: no password ***
+GUARD REFUSAL: cannot connect to the prototype database
+exit status 3
+  -> PASS
+Case 4 — static scan: no .env loading and no gcloud command in this module's code (comments excluded)
+none found  -> PASS
+guard self-test exit: 0
+
+=== GUARD-IDENTITY-CONTROL-01 (successful wrong-database login, then identity refusal) ===
+control: GUARD-IDENTITY-CONTROL-01   started_utc: 2026-12-02T03:42:51Z
+temporary passfile: mode 600, owner moose, 1 line(s), wildcard database field: 1 (contents not shown)
+
+Step A — baseline: with the NORMAL passfile the wrong database cannot even be logged in to (existing fail-closed check)
+psql: error: connection to server at "127.0.0.1", port 5432 failed: fe_sendauth: no password supplied
+GUARD REFUSAL: cannot connect to the prototype database
+exit status: 3
+  -> as expected (connection failure, exit 3)
+
+Step B — proof of SUCCESSFUL authentication to the wrong database (read-only session, temporary passfile)
+authenticated session: database=postgres session_user=cyph_pmv_runtime server=127.0.0.1:5432 backend_pid=65401 transaction_read_only=on
+pg_stat_activity (own backend): datname=postgres usename=cyph_pmv_runtime state=active backend_start=2026-12-02 03:42:51.736157+00
+psql exit status: 0
+  -> login SUCCEEDED on database 'postgres' as cyph_pmv_runtime
+
+Step C — the unmodified pmv_guard_post on that same successful connection
+GUARD REFUSAL: unexpected server identity: postgres|cyph_pmv_runtime|cyph_pmv_runtime|f|127.0.0.1|5432|17
+exit status: 3
+  -> assert exit code 3: PASS
+  -> assert output contains "unexpected server identity": PASS
+  -> the rejected identity was read from the server after login (database=postgres): PASS
+
+Step D — the normal guard is unchanged and still accepts only the prototype database
+pmv_guard on the fixed target: accepted (exit 0)
+guard.sh sha256: 3746300a64998c1df89d67477b111c1f47ccdb8b2a598ff809c141bc40786bb1
+temporary passfile removed: yes
+finished_utc: 2026-12-02T03:42:51Z
+GUARD-IDENTITY-CONTROL-01: PASS — successful login, then identity refusal with exit 3
+leak check: credential not present in this log
+guard identity control exit: 0
+
+=== reset 1 ===
+NOTICE:  drop cascades to 10 other objects
+DETAIL:  drop cascades to table pmv.fixture_case
+drop cascades to table pmv.fixture_expect
+drop cascades to table pmv.half_even_control
+drop cascades to table pmv.pbm_probe_ref
+drop cascades to type pmv.calc_result
+drop cascades to function pmv.half_even(numeric,integer)
+drop cascades to function pmv.calc_row(pmv.fixture_case)
+drop cascades to view pmv.calc_row_all
+drop cascades to view pmv.calc_set
+drop cascades to view pmv.calc_float8
+Schema pmv rebuilt and fixtures loaded in cyph_proto_math_vectors on 127.0.0.1:5432.
+reset exit: 0
+
+=== normal run 1 ===
+[PMV-20261202T034252Z-normal] completed; all settled assertions passed on both paths; 36 open observations recorded
+[PMV-20261202T034252Z-normal] graded row-wise 69/69, set-based 69/69; evidence: evidence/PMV-20261202T034252Z-normal
+normal run 1 exit: 0
+
+=== HARNESS-FAIL-CONTROL-01 (deliberate failure; non-zero exit expected) ===
+[PMV-20261202T034252Z-control] ASSERTION FAIL (2 failing checks)
+[PMV-20261202T034252Z-control] graded row-wise 68/69, set-based 68/69; evidence: evidence/control/PMV-20261202T034252Z-control
+control run exit: 1
+
+=== MUT-CLAMP-OWED-01 (clamp-to-zero planted in both priced paths; failure expected; code restored) ===
+control: MUT-CLAMP-OWED-01   started_utc: 2026-12-02T03:42:53Z
+--- canonical code before the mutation ---
+f89db9c3c8fb4bd199a7c3dcfa9bc7c6f6dc60d9960b12e933e5de26f1a4f38b  sql/20_calc_row.sql
+db6e8559a9801f9a6baaae88aec085396cfad28c8124d8fc2b6246daf37bd012  sql/30_calc_set.sql
+NOTICE:  drop cascades to 10 other objects
+DETAIL:  drop cascades to table pmv.fixture_case
+drop cascades to table pmv.fixture_expect
+drop cascades to table pmv.half_even_control
+drop cascades to table pmv.pbm_probe_ref
+drop cascades to type pmv.calc_result
+drop cascades to function pmv.half_even(numeric,integer)
+drop cascades to function pmv.calc_row(pmv.fixture_case)
+drop cascades to view pmv.calc_row_all
+drop cascades to view pmv.calc_set
+drop cascades to view pmv.calc_float8
+Schema pmv rebuilt and fixtures loaded in cyph_proto_math_vectors on 127.0.0.1:5432.
+calc_row bb750405e9651e91acce9cf8ddb7ad6c
+calc_row_all f55e3292f0974513abaa75702fad7f50
+calc_set a23f24743789f9921ffcce7f06c6105b
+half_even 3ec3dd81fee0a61835f3fc0415ceb487
+--- generating mutated copies (evidence directory only) ---
+147c147
+<     r.owed := r.expected - c.paid_operand;                   -- step 8, signed, never clamped
+---
+>     r.owed := GREATEST(r.expected - c.paid_operand, 0); /* MUTATION MUT-CLAMP-OWED-01 */                  -- step 8, signed, never clamped
+89c89
+<          e.expected - p.paid_operand AS owed
+---
+>          GREATEST(e.expected - p.paid_operand, 0) /* MUTATION MUT-CLAMP-OWED-01 */ AS owed
+--- planting the mutation in cyph_proto_math_vectors (schema pmv only) ---
+calc_row de47201b4ab20626cc1a9151fd45298f
+calc_row_all f55e3292f0974513abaa75702fad7f50
+calc_set 9b80e8ee5364c6bbe2d61e72e0674c83
+half_even 3ec3dd81fee0a61835f3fc0415ceb487
+--- grading the mutated code with the normal runner and canonical expectations ---
+[PMV-20261202T034254Z-mutation] ASSERTION FAIL (3 failing checks)
+[PMV-20261202T034254Z-mutation] graded row-wise 68/69, set-based 68/69; evidence: evidence/control/PMV-20261202T034254Z-mutation
+mutated run exit: 1
+mutated run evidence: evidence/control/PMV-20261202T034254Z-mutation
+failing assertions under the mutation:
+case_id,vector_id,origin,field,grade_mode,expected_value,row_value,set_value,row_verdict,set_verdict,observed_vs_reference,open_dependency,source_ref
+V-13b#priced-path,V-13b,original,owed,GRADED,-3.76,0,0,FAIL,FAIL,,,L4 V-13b; QA RW-1: 36.24 - 40.00 with the supplied operand; signed and never clamped
+V-13b#priced-path owed: expected -3.76; row-wise 0 FAIL; set-based 0 FAIL
+V-13b owed: row-wise -3.76 PASS; set-based -3.76 PASS
+V-13#priced-path owed: row-wise 9.14 PASS; set-based 9.14 PASS
+note: subtraction-only V-13b still PASSES under the mutation, which is why it could not protect the priced path
+--- restoring correct code from canonical sql/ (reset) ---
+NOTICE:  drop cascades to 10 other objects
+DETAIL:  drop cascades to table pmv.fixture_case
+drop cascades to table pmv.fixture_expect
+drop cascades to table pmv.half_even_control
+drop cascades to table pmv.pbm_probe_ref
+drop cascades to type pmv.calc_result
+drop cascades to function pmv.half_even(numeric,integer)
+drop cascades to view pmv.calc_float8
+drop cascades to function pmv.calc_row(pmv.fixture_case)
+drop cascades to view pmv.calc_row_all
+drop cascades to view pmv.calc_set
+Schema pmv rebuilt and fixtures loaded in cyph_proto_math_vectors on 127.0.0.1:5432.
+--- verifying the restoration ---
+canonical sql/ files: unchanged
+installed code digests: identical to before the mutation
+mutated digests differed from canonical (mutation really was installed)
+GREATEST tokens in installed priced paths after restore: 0
+fixtures/cases.csv: OK
+fixtures/expect.csv: OK
+fixtures/half_even_controls.csv: OK
+fixtures/pbm_probe_ref.csv: OK
+finished_utc: 2026-12-02T03:42:55Z
+MUT-CLAMP-OWED-01: mutation CAUGHT on both paths; correct code restored and verified
+mutation control exit: 0 (0 = mutation caught on both paths and correct code restored)
+
+=== canonical fixture hashes after the controls ===
+fixtures/cases.csv: OK
+fixtures/expect.csv: OK
+fixtures/half_even_controls.csv: OK
+fixtures/pbm_probe_ref.csv: OK
+
+=== reset 2 ===
+NOTICE:  drop cascades to 10 other objects
+DETAIL:  drop cascades to table pmv.fixture_case
+drop cascades to table pmv.fixture_expect
+drop cascades to table pmv.half_even_control
+drop cascades to table pmv.pbm_probe_ref
+drop cascades to type pmv.calc_result
+drop cascades to function pmv.half_even(numeric,integer)
+drop cascades to function pmv.calc_row(pmv.fixture_case)
+drop cascades to view pmv.calc_row_all
+drop cascades to view pmv.calc_set
+drop cascades to view pmv.calc_float8
+Schema pmv rebuilt and fixtures loaded in cyph_proto_math_vectors on 127.0.0.1:5432.
+reset exit: 0
+
+=== normal run 2 ===
+[PMV-20261202T034255Z-normal] completed; all settled assertions passed on both paths; 36 open observations recorded
+[PMV-20261202T034255Z-normal] graded row-wise 69/69, set-based 69/69; evidence: evidence/PMV-20261202T034255Z-normal
+normal run 2 exit: 0
+
+=== reproducibility: evidence/PMV-20261202T034252Z-normal vs evidence/PMV-20261202T034255Z-normal ===
+IDENTICAL  results_fields.csv  d2839f543e7b49cb
+IDENTICAL  results_vectors.csv  a3badf128115b1a7
+IDENTICAL  agreement.csv  5c66684ba32e29e0
+IDENTICAL  helper_controls.csv  8a60964bbfe035e6
+IDENTICAL  wac_boundary.csv  581d376ab2f747e5
+IDENTICAL  integrity.csv  814d28ebee50ad2c
+IDENTICAL  counts.csv  3012a429fcc8bdb8
+IDENTICAL  float8_differences.csv  337c7c69db8bbadc
+IDENTICAL  db_fixture_digest.txt  425e3b38c8f76cba
+IDENTICAL  summary.txt  67456b3ddc4db0dc
+IDENTICAL  fixture file hashes
+compare exit: 0
+
+=== campaign summary ===
+guard identity control 0 | normal run 1 exit 0 | wrong-expectation control exit 1 | mutation control 0 | fixture hashes after controls 0 | normal run 2 exit 0 | reproducibility 0
+CAMPAIGN: engineering proof complete

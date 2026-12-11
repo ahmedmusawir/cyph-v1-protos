@@ -1,0 +1,4 @@
+scripts/run.sh 
+psql -X -w -q -v ON_ERROR_STOP=1 -h 127.0.0.1 -p 5432 -U cyph_pmv_runtime -d cyph_proto_math_vectors -v outdir=evidence/PMV-20261202T034327Z-normal -v is_control=false -f sql/60_grade.sql
+python3 -I scripts/render_report.py evidence/PMV-20261202T034327Z-normal
+python3 -I sources/PROTO-MATH-VECTORS_HANDOFF/VERIFY/recompute_vectors_binary64.py   (historical reference output only)

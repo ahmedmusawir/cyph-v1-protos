@@ -1,0 +1,20 @@
+step,source,calc_period,file,decision,rows,reasons
+L01,FUL,2026-04,r01_wrong_header.csv,REJECTED,0,WRONG_HEADER
+L02,FUL,2026-04,r02_missing_header.csv,REJECTED,0,MISSING_HEADER
+L03,FUL,2026-04,r03_truncated_row.csv,REJECTED,0,TRUNCATED_ROW
+L04,FUL,2026-04,r04_non_decimal_rate.csv,REJECTED,0,NON_DECIMAL_RATE
+L05,FUL,2026-04,r05_duplicate_ndc.csv,REJECTED,0,DUPLICATE_NDC
+L06,FUL,2026-04,r06_empty_file.csv,REJECTED,0,EMPTY_FILE
+L07,FUL,2026-04,r07_html_error_body.csv,REJECTED,0,HTML_BODY
+L08,FUL,2026-04,r08_ten_digit_and_malformed_ndc.csv,REJECTED,0,MALFORMED_NDC TEN_DIGIT_NDC
+L09,FUL,2026-04,ful_slice_2026_04.csv,STAGE_NEW,29,
+L10,FUL,2026-05,ful_slice_2026_05.csv,STAGE_NEW,29,
+L11,FUL,2026-06,ful_slice_2026_06.csv,STAGE_NEW,29,
+L12,FUL,2026-04,ful_slice_2026_04.csv,REPLAY_NO_CHANGE,29,
+L13,FUL,2026-05,ful_slice_2026_05_TAMPERED.csv,HELD_FOR_REVIEW,29,
+L14,AAC,2026-04,aac_synthetic_2026_04.csv,STAGE_NEW,5,
+L15,AAC,2026-05,aac_synthetic_2026_05.csv,STAGE_NEW,5,
+L16,AAC,2026-06,aac_synthetic_2026_06.csv,STAGE_NEW,6,
+L17,WAC,2026-05,wac_synthetic_2026_05.csv,STAGE_NEW,3,
+L18,WAC,2026-06,wac_synthetic_2026_06.csv,STAGE_NEW,4,
+L19,WAC,2026-07,wac_synthetic_2026_07.csv,STAGE_NEW,4,

@@ -1,0 +1,3 @@
+claim_id,fill_date,drug_code,quantity,paid_cents,last_changed,first_run,last_run
+8900001-00,2027-01-02,00591040501,7,2100,2027-01-02T12:00:00Z,65,65
+8900003-00,2027-01-04,00591040501,7,2100,2027-01-04T12:00:00Z,65,65

@@ -1,0 +1,7 @@
+FAIL rw/stage_72/A.claims
+     line 8 expected ['8500007-00', '2027-02-20', '00093015001', '36', '1601', '2027-02-20T12:00:00Z', '72', '72']
+     line 8 stored   ['8500007-00', '2027-02-20', '00093015001', '36', '1600', '2027-02-20T12:00:00Z', '72', '72']
+first part (unchanged):  checks: 804   passed: 804   failed: 0   values compared: 57197
+rework part (new):       checks: 288   passed: 287   failed: 1   values compared: 9148
+checks: 1092   passed: 1091   failed: 1   values compared: 66345
+CHECK-EXPECTATIONS: FAIL

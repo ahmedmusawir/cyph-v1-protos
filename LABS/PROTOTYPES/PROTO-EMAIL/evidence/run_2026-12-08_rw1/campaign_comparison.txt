@@ -1,0 +1,22 @@
+campaign 1: /home/moose/NEXTJS/CYBER_PHARMA/cyph-v1-protos/LABS/PROTOTYPES/PROTO-EMAIL/evidence/run_2026-12-08_rw1/campaign_1 (2026-12-08T07:50:17Z to 2026-12-08T07:52:43Z)
+campaign 2: /home/moose/NEXTJS/CYBER_PHARMA/cyph-v1-protos/LABS/PROTOTYPES/PROTO-EMAIL/evidence/run_2026-12-08_rw1/campaign_2 (2026-12-08T07:59:59Z to 2026-12-08T08:02:21Z)
+concurrency.csv          rows=1    34fd94f21e9b829b04f10284bb310065f8119dcb4ab1e1b24758948915bbd5bb SAME
+concurrency_lock.csv     rows=1    556d00f540ee36afc77591c16039f129b248474f89c69e554dfe2cea981bc279 SAME
+events.csv               rows=16   36090832f30147f177da1bc2cd954c3d180d83f5c5c31c9b64acd2e833f66de0 SAME
+histories.csv            rows=50   e5db2757189aa5fe61cf7add9aa27f8fcf04cbb6f22805e864e4a7ec9a1b667c SAME
+ledger_history.csv       rows=282  bc3edf4bf429cdcfccd111f5908f48016e5d735511ed5076f69c77e47304e350 SAME
+ledger_sends.csv         rows=250  87d8039088e6189b95e9d5ac8a85b1c4307b36ac389981344e30afcaf059cb78 SAME
+prepared.csv             rows=3    23e93d77ba2fa811ac7fe041565eecf61854f9e0586fb5d01160de79e42d9fb7 SAME
+provider_events.csv      rows=18   e161156bfe202b0875d00567d8d38ef6238f519ec64f87ddf2e7bef20acdbe55 SAME
+provider_messages.csv    rows=249  faa6e334108142db8d243194dcc52484818eb4551db07b8bb3a9b00c8b1c952f SAME
+refusals.csv             rows=24   ac2de8aa1e1c61eff7cb6e825836556f56546d7e3d3bbd81c41a73fd5df2725a SAME
+scenarios.csv            rows=53   bb7a5e67f877b99b1b9abc9e84c1f7810a55c829339c2aebb9ed2e37a1a7c33f SAME
+simulator.csv            rows=8    9d19c1700ebb0e754e8079b19410e0385d2ff9123b89e9d081ec5ee786c4261a SAME
+simulator_status.csv     rows=4    ac2af10c6d92ec557f09ed84205ca40a14552f21f325e590fe4e5d00a8756e1b SAME
+status_faults.csv        rows=31   a80b7b8fd297826b390a7860bf4924d33880a6753e772c5b83e84713c663a62f SAME
+totals.csv               rows=13   011556082d6dff24665cbb8c8ecbabf5d30f5c7c9f201cfc58c969bc1df1a3db SAME
+totals_rw1.csv           rows=6    888052a38b99e8a27a156fdb4fbf8d54da287f3d3a34e89d64d2e1c928ee5cab SAME
+transitions.csv          rows=70   ad23426c77341d399d0689b3ef8892520a2c2dcd1e1491b629d3e91f724009b8 SAME
+versions.csv             rows=2    c6fadbd921deacf1d9ea9ebdedb42645217bb63c3e9b2af5184ab1b34296c16b SAME
+writes.csv               rows=45   3db296ea02c2a7d831183e5834938cbe12f23e8ef1e1311408ba24d9ec9a4152 SAME
+CAMPAIGNS COMPARE: IDENTICAL (19 outcome files)

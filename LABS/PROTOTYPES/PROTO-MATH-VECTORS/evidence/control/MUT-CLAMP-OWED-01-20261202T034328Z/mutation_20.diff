@@ -1,0 +1,4 @@
+147c147
+<     r.owed := r.expected - c.paid_operand;                   -- step 8, signed, never clamped
+---
+>     r.owed := CASE WHEN r.expected - c.paid_operand < 0 THEN 0 ELSE r.expected - c.paid_operand END; /* MUTATION MUT-CLAMP-OWED-01 */                  -- step 8, signed, never clamped

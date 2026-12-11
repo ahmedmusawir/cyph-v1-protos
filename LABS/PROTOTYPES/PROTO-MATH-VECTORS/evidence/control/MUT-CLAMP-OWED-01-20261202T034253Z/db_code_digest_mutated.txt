@@ -1,0 +1,4 @@
+calc_row de47201b4ab20626cc1a9151fd45298f
+calc_row_all f55e3292f0974513abaa75702fad7f50
+calc_set 9b80e8ee5364c6bbe2d61e72e0674c83
+half_even 3ec3dd81fee0a61835f3fc0415ceb487

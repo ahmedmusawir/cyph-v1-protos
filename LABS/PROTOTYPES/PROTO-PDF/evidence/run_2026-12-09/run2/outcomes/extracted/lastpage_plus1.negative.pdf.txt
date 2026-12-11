@@ -1,0 +1,98 @@
+    PHARMACY BOOKS / OWEDBOOK                                                                               DRAFT / FICTIONAL DATA
+
+
+
+
+       LOGO            Pharmacy Reimbursement Review
+       placeholder
+                       Example Community Pharmacy | Store DEMO-01
+
+
+
+    Report period June 1-30, 2026
+    Filter: Negative Balances Figures cover claims with a negative balance only.
+
+
+
+
+   RECORDED PAID                                     ESTIMATED ALABAMA MINIMUM                    NET DIFFERENCE
+   Negative balances only                            Negative balances only                       Negative balances only
+
+
+
+   $2,635.21                                         $2,285.16                                    -$350.05
+ 1 claim not priced, not included in these totals.
+
+
+
+    Claim detail                                                                                                           20 claims
+
+      Claim ID                 Fill date                          Paid        Estimated Alabama Minimum          Difference vs. Paid
+
+
+      LP-0021                  Jun 01, 2026                 $165.79                            $145.99                     -$19.80
+
+      LP-0024                  Jun 01, 2026                   $73.72                            $66.20                      -$7.52
+
+      LP-0026                  Jun 01, 2026                 $177.26                            $163.78                     -$13.48
+
+      LP-0028                  Jun 01, 2026                 $163.67                            $154.02                      -$9.65
+
+      LP-0027                  Jun 04, 2026                 $208.64                            $206.57                      -$2.07
+
+      LP-0016                  Jun 07, 2026                 $216.83                            $192.90                     -$23.93
+
+      LP-0018                  Jun 10, 2026                 $149.58                            $110.56                     -$39.02
+
+      LP-0031                  Jun 10, 2026                 $181.65                            $176.87                      -$4.78
+
+      LP-0029                  Jun 19, 2026                   $59.46                            $34.51                     -$24.95
+
+      LP-0015                  Jun 22, 2026                 $209.43                            $187.90                     -$21.53
+
+      LP-0019                  Jun 22, 2026                 $161.29                            $122.32                     -$38.97
+
+      LP-0023                  Jun 22, 2026                   $37.49                            $22.57                     -$14.92
+
+    Difference equals the estimated Alabama minimum minus the recorded payment.
+    Positive means paid below the estimate. Negative means paid above it.
+    "Balance" in the filter names is the same number as Difference vs. Paid.
+
+
+Generated 2026-12-09 15:00 UTC | Synthetic prototype output                                                                    Page 1 of 2
+    Pharmacy Reimbursement Review                                                                                 DRAFT / FICTIONAL DATA
+    Example Community Pharmacy | Store DEMO-01
+    Filter: Negative Balances Figures cover claims with a negative balance only.                               Report period June 1-30, 2026
+
+
+
+    Claim detail (continued)                                                                                                     20 claims
+
+      Claim ID                    Fill date                          Paid          Estimated Alabama Minimum          Difference vs. Paid
+
+      LP-0030                     Jun 22, 2026                   $94.00                              $86.16                       -$7.84
+
+      LP-0017                     Jun 25, 2026                  $122.21                              $91.40                      -$30.81
+
+      LP-0022                     Jun 25, 2026                   $39.48                              $16.23                      -$23.25
+
+      LP-0032                     Jun 25, 2026                   $21.88                               $0.01                      -$21.87
+
+      LP-0013                     Jun 28, 2026                  $100.31                              $98.55                       -$1.76
+
+      LP-0014                     Jun 28, 2026                  $244.00                             $237.96                       -$6.04
+
+      LP-0020                     Jun 28, 2026                  $159.66                             $125.93                      -$33.73
+
+      LP-0025                     Jun 28, 2026                   $48.86                              $44.73                       -$4.13
+
+
+
+
+    Difference equals the estimated Alabama minimum minus the recorded payment.
+    Positive means paid below the estimate. Negative means paid above it.
+    "Balance" in the filter names is the same number as Difference vs. Paid.
+
+
+Generated 2026-12-09 15:00 UTC | Synthetic prototype output                                                                          Page 2 of 2
+

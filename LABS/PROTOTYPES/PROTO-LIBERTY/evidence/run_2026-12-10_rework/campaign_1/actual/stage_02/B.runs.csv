@@ -1,0 +1,2 @@
+run_id,window_start,window_end,start_page,resumed_run,pages_stored,last_stored_page,progress_page,received,inserted,updated,unchanged,rejected,stale,unknown_fields,reached_last_page,status,end_reason
+2,2025-01-01,2025-01-31,1,,2,2,2,4,4,0,0,0,0,,t,succeeded,reached the last page

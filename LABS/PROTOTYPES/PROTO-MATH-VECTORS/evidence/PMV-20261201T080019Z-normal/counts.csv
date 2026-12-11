@@ -1,0 +1,10 @@
+category,path,total,pass,fail
+settled field assertions (GRADED),row-wise NUMERIC,65,65,0
+settled field assertions (GRADED),set-based NUMERIC,65,65,0
+half-to-even helper controls,shared primitive,10,10,0
+integrity and structural checks,both,13,13,0
+path agreement comparisons (case x field),row-wise vs set-based,360,360,0
+"open observations (OBSERVED, not graded)",both,36,,
+not applicable fields,both,22,,
+fixture scenario rows,both,40,,
+distinct vectors,both,28,,

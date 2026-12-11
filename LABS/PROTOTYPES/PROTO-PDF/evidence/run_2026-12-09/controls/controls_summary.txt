@@ -1,0 +1,3 @@
+controls=5
+all_caught=yes
+real_module_unchanged=yes

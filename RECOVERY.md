@@ -1,0 +1,7 @@
+# Recovery State
+
+Last action: PROTO-LIBERTY (#7) rework (RW-1, RW-2, RW-3 from the QA Lead's verdict of 2026-12-10) delivered to ~/Downloads as PROTO_LIBERTY_HANDOFF_FINAL_v1_0.zip (sha256 5420d296…a1b6), with sidecar, clean-extraction transcript and change list. Part A: 1,092 of 1,092 checks twice, 10 controls caught. Parts B and C still BLOCKED before sign-in.
+Pending: the QA Lead's independent rerun and Part A closure decision. Director decisions OD-1 (route to Liberty), OD-2, OD-4 in LABS/PROTOTYPES/PROTO-LIBERTY/OPEN_DECISIONS.md; readings OD-22 to OD-29 for the QA Lead.
+Next step: none until the verdict. Any re-issue of a ZIP needs a new name. If Liberty becomes reachable and the Director says go, resume Part B with the commands in LIBERTY_LIVE_FINDINGS.md (39 requests remain).
+Rules in force: no git writes; never open ~/.config/cyph-liberty/liberty.env, the live folder ~/.cache/cyph-protos/liberty-live/, or any raw response; live script output only through scripts/live/gate.sh.
+Session bounce 2026-12-11 10:46: nothing in progress. FINAL zip hash re-checked OK. Only the private server on 127.0.0.1:54350 is running. New session: read this file, then the last three entries of agent_docs/SESSIONS/session_2026-12-09.md, then LABS/PROTOTYPES/PROTO-LIBERTY/00_START_HERE.md and CHANGES_SINCE_CANDIDATE.md. Do not overwrite the delivered FINAL zip; do not run scripts/live_cleanup.sh.

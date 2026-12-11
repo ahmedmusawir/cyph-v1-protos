@@ -1,0 +1,216 @@
+--- samples/float_trap/all/report.pdf
+Tagged:          no
+Pages:           1
+Page size:       612 x 792 pts (letter)
+PDF version:     1.4
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+ZVLDLS+LiberationSans                CID TrueType      Identity-H       yes yes yes      5  0
+XRULDE+LiberationSans-Bold           CID TrueType      Identity-H       yes yes yes     10  0
+--- samples/float_trap/negative/report.pdf
+Tagged:          no
+Pages:           1
+Page size:       612 x 792 pts (letter)
+PDF version:     1.4
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+OYQBSW+LiberationSans                CID TrueType      Identity-H       yes yes yes      5  0
+PHJKFJ+LiberationSans-Bold           CID TrueType      Identity-H       yes yes yes     10  0
+--- samples/float_trap/positive/report.pdf
+Tagged:          no
+Pages:           1
+Page size:       612 x 792 pts (letter)
+PDF version:     1.4
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+PNPWLW+LiberationSans                CID TrueType      Identity-H       yes yes yes      5  0
+FUREWN+LiberationSans-Bold           CID TrueType      Identity-H       yes yes yes     10  0
+--- samples/lastpage_full/all/report.pdf
+Tagged:          no
+Pages:           2
+Page size:       612 x 792 pts (letter)
+PDF version:     1.4
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+SEBGYM+LiberationSans                CID TrueType      Identity-H       yes yes yes      5  0
+OTHSBC+LiberationSans-Bold           CID TrueType      Identity-H       yes yes yes     10  0
+--- samples/lastpage_full/negative/report.pdf
+Tagged:          no
+Pages:           2
+Page size:       612 x 792 pts (letter)
+PDF version:     1.4
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+ZAOGZD+LiberationSans                CID TrueType      Identity-H       yes yes yes      5  0
+TLQLEC+LiberationSans-Bold           CID TrueType      Identity-H       yes yes yes     10  0
+--- samples/lastpage_full/positive/report.pdf
+Tagged:          no
+Pages:           1
+Page size:       612 x 792 pts (letter)
+PDF version:     1.4
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+GYYGRK+LiberationSans                CID TrueType      Identity-H       yes yes yes      5  0
+DRLRTY+LiberationSans-Bold           CID TrueType      Identity-H       yes yes yes     10  0
+--- samples/lastpage_plus1/all/report.pdf
+Tagged:          no
+Pages:           3
+Page size:       612 x 792 pts (letter)
+PDF version:     1.4
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+ZFERXG+LiberationSans                CID TrueType      Identity-H       yes yes yes      5  0
+OTHSBC+LiberationSans-Bold           CID TrueType      Identity-H       yes yes yes     10  0
+--- samples/lastpage_plus1/negative/report.pdf
+Tagged:          no
+Pages:           2
+Page size:       612 x 792 pts (letter)
+PDF version:     1.4
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+ZAOGZD+LiberationSans                CID TrueType      Identity-H       yes yes yes      5  0
+TLQLEC+LiberationSans-Bold           CID TrueType      Identity-H       yes yes yes     10  0
+--- samples/lastpage_plus1/positive/report.pdf
+Tagged:          no
+Pages:           2
+Page size:       612 x 792 pts (letter)
+PDF version:     1.4
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+ZAOGZD+LiberationSans                CID TrueType      Identity-H       yes yes yes      5  0
+SVZAHW+LiberationSans-Bold           CID TrueType      Identity-H       yes yes yes     10  0
+--- samples/mixed/all/report.pdf
+Tagged:          no
+Pages:           1
+Page size:       612 x 792 pts (letter)
+PDF version:     1.4
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+XMSQVK+LiberationSans                CID TrueType      Identity-H       yes yes yes      5  0
+KURIMW+LiberationSans-Bold           CID TrueType      Identity-H       yes yes yes     10  0
+--- samples/mixed/negative/report.pdf
+Tagged:          no
+Pages:           1
+Page size:       612 x 792 pts (letter)
+PDF version:     1.4
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+QUSOZX+LiberationSans                CID TrueType      Identity-H       yes yes yes      5  0
+EFJPVM+LiberationSans-Bold           CID TrueType      Identity-H       yes yes yes     10  0
+--- samples/mixed/positive/report.pdf
+Tagged:          no
+Pages:           1
+Page size:       612 x 792 pts (letter)
+PDF version:     1.4
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+ZFXSCS+LiberationSans                CID TrueType      Identity-H       yes yes yes      5  0
+IYGKUZ+LiberationSans-Bold           CID TrueType      Identity-H       yes yes yes     10  0
+--- samples/no_claims/all/report.pdf
+Tagged:          no
+Pages:           1
+Page size:       612 x 792 pts (letter)
+PDF version:     1.4
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+DWXHSE+LiberationSans                CID TrueType      Identity-H       yes yes yes      5  0
+WXHNQZ+LiberationSans-Bold           CID TrueType      Identity-H       yes yes yes     10  0
+--- samples/no_claims/negative/report.pdf
+Tagged:          no
+Pages:           1
+Page size:       612 x 792 pts (letter)
+PDF version:     1.4
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+KMTGIJ+LiberationSans                CID TrueType      Identity-H       yes yes yes      5  0
+ZKAUMW+LiberationSans-Bold           CID TrueType      Identity-H       yes yes yes     10  0
+--- samples/no_claims/positive/report.pdf
+Tagged:          no
+Pages:           1
+Page size:       612 x 792 pts (letter)
+PDF version:     1.4
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+KMTGIJ+LiberationSans                CID TrueType      Identity-H       yes yes yes      5  0
+WXHNQZ+LiberationSans-Bold           CID TrueType      Identity-H       yes yes yes     10  0
+--- samples/none_positive/all/report.pdf
+Tagged:          no
+Pages:           1
+Page size:       612 x 792 pts (letter)
+PDF version:     1.4
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+BMMYWP+LiberationSans                CID TrueType      Identity-H       yes yes yes      5  0
+OIQFDN+LiberationSans-Bold           CID TrueType      Identity-H       yes yes yes     10  0
+--- samples/none_positive/negative/report.pdf
+Tagged:          no
+Pages:           1
+Page size:       612 x 792 pts (letter)
+PDF version:     1.4
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+ABDEIK+LiberationSans                CID TrueType      Identity-H       yes yes yes      5  0
+MTGJMN+LiberationSans-Bold           CID TrueType      Identity-H       yes yes yes     10  0
+--- samples/none_positive/positive/report.pdf
+Tagged:          no
+Pages:           1
+Page size:       612 x 792 pts (letter)
+PDF version:     1.4
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+KMTGIJ+LiberationSans                CID TrueType      Identity-H       yes yes yes      5  0
+WXHNQZ+LiberationSans-Bold           CID TrueType      Identity-H       yes yes yes     10  0
+--- samples/pages3/all/report.pdf
+Tagged:          no
+Pages:           3
+Page size:       612 x 792 pts (letter)
+PDF version:     1.4
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+UOWRFU+LiberationSans                CID TrueType      Identity-H       yes yes yes      5  0
+OTHSBC+LiberationSans-Bold           CID TrueType      Identity-H       yes yes yes     10  0
+--- samples/pages3/negative/report.pdf
+Tagged:          no
+Pages:           2
+Page size:       612 x 792 pts (letter)
+PDF version:     1.4
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+YAKTHA+LiberationSans                CID TrueType      Identity-H       yes yes yes      5  0
+TLQLEC+LiberationSans-Bold           CID TrueType      Identity-H       yes yes yes     10  0
+--- samples/pages3/positive/report.pdf
+Tagged:          no
+Pages:           2
+Page size:       612 x 792 pts (letter)
+PDF version:     1.4
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+YAKTHA+LiberationSans                CID TrueType      Identity-H       yes yes yes      5  0
+SVZAHW+LiberationSans-Bold           CID TrueType      Identity-H       yes yes yes     10  0
+--- samples/stress/all/report.pdf
+Tagged:          no
+Pages:           1
+Page size:       612 x 792 pts (letter)
+PDF version:     1.4
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+DFIYSX+LiberationSans                CID TrueType      Identity-H       yes yes yes      5  0
+BISFYM+LiberationSans-Bold           CID TrueType      Identity-H       yes yes yes     10  0
+--- samples/stress/negative/report.pdf
+Tagged:          no
+Pages:           1
+Page size:       612 x 792 pts (letter)
+PDF version:     1.4
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+DFIYSX+LiberationSans                CID TrueType      Identity-H       yes yes yes      5  0
+ZRVUVO+LiberationSans-Bold           CID TrueType      Identity-H       yes yes yes     10  0
+--- samples/stress/positive/report.pdf
+Tagged:          no
+Pages:           1
+Page size:       612 x 792 pts (letter)
+PDF version:     1.4
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+DFIYSX+LiberationSans                CID TrueType      Identity-H       yes yes yes      5  0
+DRLRTY+LiberationSans-Bold           CID TrueType      Identity-H       yes yes yes     10  0

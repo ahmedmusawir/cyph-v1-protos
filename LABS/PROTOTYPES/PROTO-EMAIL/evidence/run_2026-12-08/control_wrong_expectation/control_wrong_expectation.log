@@ -1,0 +1,14 @@
+changed line in the temporary copy:
+  < T01.2,retry=RESOLVED,ACCEPTED,SAME_KEY_RETRY,,1,2,2,0,1
+  > T01.2,retry=RESOLVED,ACCEPTED,SAME_KEY_RETRY,,1,2,2,0,2
+
+checker against the WRONG expectation:
+FAIL  scenarios.csv T01.2: sim_messages: got '1' want '2'
+EXPECTATIONS: 278 passed, 1 failed
+exit status: 1
+
+checker against the UNTOUCHED expectation (control removed):
+EXPECTATIONS: 279 passed, 0 failed
+exit status: 0
+real expected file unchanged: yes (bb7a5e67f877b99b1b9abc9e84c1f7810a55c829339c2aebb9ed2e37a1a7c33f)
+CONTROL-WRONG-EXPECTATION: CAUGHT (exit 1, exactly one failure, check T01.2 on the simulator's message count); normal suite passes with the control removed

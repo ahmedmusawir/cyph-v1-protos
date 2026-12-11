@@ -1,0 +1,52 @@
+    PHARMACY BOOKS / OWEDBOOK                                                                                DRAFT / FICTIONAL DATA
+
+
+
+
+       LOGO             Pharmacy Reimbursement Review
+       placeholder
+                        Example Community Pharmacy | Store DEMO-01
+
+
+
+    Report period June 1-30, 2026
+    Filter: Positive Balances Figures cover claims with a positive balance only.
+
+
+
+
+   RECORDED PAID                                      ESTIMATED ALABAMA MINIMUM                    NET DIFFERENCE
+   Positive balances only                             Positive balances only                       Positive balances only
+
+
+
+   $606.25                                            $652.41                                      +$46.16
+ 2 claims not priced, not included in these totals.
+
+
+
+    Claim detail                                                                                                              5 claims
+
+      Claim ID                 Fill date                           Paid        Estimated Alabama Minimum           Difference vs. Paid
+
+
+      MX-0001                  Jun 04, 2026                   $100.00                           $112.15                     +$12.15
+
+      MX-0002                  Jun 04, 2026                     $24.50                           $30.00                       +$5.50
+
+      MX-0003                  Jun 05, 2026                     $31.60                           $40.10                       +$8.50
+
+      MX-0006                  Jun 11, 2026                      $0.15                           $20.15                     +$20.00
+
+      MX-0008                  Jun 12, 2026                   $450.00                           $450.01                       +$0.01
+
+
+
+
+    Difference equals the estimated Alabama minimum minus the recorded payment.
+    Positive means paid below the estimate. Negative means paid above it.
+    "Balance" in the filter names is the same number as Difference vs. Paid.
+
+
+Generated 2026-12-09 15:00 UTC | Synthetic prototype output                                                                      Page 1 of 1
+

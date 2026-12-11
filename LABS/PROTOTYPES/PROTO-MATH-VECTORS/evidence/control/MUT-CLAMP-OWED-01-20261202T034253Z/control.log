@@ -1,0 +1,70 @@
+control: MUT-CLAMP-OWED-01   started_utc: 2026-12-02T03:42:53Z
+--- canonical code before the mutation ---
+f89db9c3c8fb4bd199a7c3dcfa9bc7c6f6dc60d9960b12e933e5de26f1a4f38b  sql/20_calc_row.sql
+db6e8559a9801f9a6baaae88aec085396cfad28c8124d8fc2b6246daf37bd012  sql/30_calc_set.sql
+NOTICE:  drop cascades to 10 other objects
+DETAIL:  drop cascades to table pmv.fixture_case
+drop cascades to table pmv.fixture_expect
+drop cascades to table pmv.half_even_control
+drop cascades to table pmv.pbm_probe_ref
+drop cascades to type pmv.calc_result
+drop cascades to function pmv.half_even(numeric,integer)
+drop cascades to function pmv.calc_row(pmv.fixture_case)
+drop cascades to view pmv.calc_row_all
+drop cascades to view pmv.calc_set
+drop cascades to view pmv.calc_float8
+Schema pmv rebuilt and fixtures loaded in cyph_proto_math_vectors on 127.0.0.1:5432.
+calc_row bb750405e9651e91acce9cf8ddb7ad6c
+calc_row_all f55e3292f0974513abaa75702fad7f50
+calc_set a23f24743789f9921ffcce7f06c6105b
+half_even 3ec3dd81fee0a61835f3fc0415ceb487
+--- generating mutated copies (evidence directory only) ---
+147c147
+<     r.owed := r.expected - c.paid_operand;                   -- step 8, signed, never clamped
+---
+>     r.owed := GREATEST(r.expected - c.paid_operand, 0); /* MUTATION MUT-CLAMP-OWED-01 */                  -- step 8, signed, never clamped
+89c89
+<          e.expected - p.paid_operand AS owed
+---
+>          GREATEST(e.expected - p.paid_operand, 0) /* MUTATION MUT-CLAMP-OWED-01 */ AS owed
+--- planting the mutation in cyph_proto_math_vectors (schema pmv only) ---
+calc_row de47201b4ab20626cc1a9151fd45298f
+calc_row_all f55e3292f0974513abaa75702fad7f50
+calc_set 9b80e8ee5364c6bbe2d61e72e0674c83
+half_even 3ec3dd81fee0a61835f3fc0415ceb487
+--- grading the mutated code with the normal runner and canonical expectations ---
+[PMV-20261202T034254Z-mutation] ASSERTION FAIL (3 failing checks)
+[PMV-20261202T034254Z-mutation] graded row-wise 68/69, set-based 68/69; evidence: evidence/control/PMV-20261202T034254Z-mutation
+mutated run exit: 1
+mutated run evidence: evidence/control/PMV-20261202T034254Z-mutation
+failing assertions under the mutation:
+case_id,vector_id,origin,field,grade_mode,expected_value,row_value,set_value,row_verdict,set_verdict,observed_vs_reference,open_dependency,source_ref
+V-13b#priced-path,V-13b,original,owed,GRADED,-3.76,0,0,FAIL,FAIL,,,L4 V-13b; QA RW-1: 36.24 - 40.00 with the supplied operand; signed and never clamped
+V-13b#priced-path owed: expected -3.76; row-wise 0 FAIL; set-based 0 FAIL
+V-13b owed: row-wise -3.76 PASS; set-based -3.76 PASS
+V-13#priced-path owed: row-wise 9.14 PASS; set-based 9.14 PASS
+note: subtraction-only V-13b still PASSES under the mutation, which is why it could not protect the priced path
+--- restoring correct code from canonical sql/ (reset) ---
+NOTICE:  drop cascades to 10 other objects
+DETAIL:  drop cascades to table pmv.fixture_case
+drop cascades to table pmv.fixture_expect
+drop cascades to table pmv.half_even_control
+drop cascades to table pmv.pbm_probe_ref
+drop cascades to type pmv.calc_result
+drop cascades to function pmv.half_even(numeric,integer)
+drop cascades to view pmv.calc_float8
+drop cascades to function pmv.calc_row(pmv.fixture_case)
+drop cascades to view pmv.calc_row_all
+drop cascades to view pmv.calc_set
+Schema pmv rebuilt and fixtures loaded in cyph_proto_math_vectors on 127.0.0.1:5432.
+--- verifying the restoration ---
+canonical sql/ files: unchanged
+installed code digests: identical to before the mutation
+mutated digests differed from canonical (mutation really was installed)
+GREATEST tokens in installed priced paths after restore: 0
+fixtures/cases.csv: OK
+fixtures/expect.csv: OK
+fixtures/half_even_controls.csv: OK
+fixtures/pbm_probe_ref.csv: OK
+finished_utc: 2026-12-02T03:42:55Z
+MUT-CLAMP-OWED-01: mutation CAUGHT on both paths; correct code restored and verified

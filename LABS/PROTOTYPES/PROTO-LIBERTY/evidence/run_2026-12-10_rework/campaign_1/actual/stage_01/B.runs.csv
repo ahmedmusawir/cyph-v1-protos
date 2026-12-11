@@ -1,0 +1,1 @@
+run_id,window_start,window_end,start_page,resumed_run,pages_stored,last_stored_page,progress_page,received,inserted,updated,unchanged,rejected,stale,unknown_fields,reached_last_page,status,end_reason

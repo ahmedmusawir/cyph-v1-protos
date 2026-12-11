@@ -1,0 +1,14 @@
+check_id,verdict,detail
+COVERAGE-ROW,PASS,fixture cases 42; row-wise rows 42; missing 0; extra 0
+COVERAGE-SET,PASS,fixture cases 42; set-based rows 42; missing 0; extra 0
+EXPECTATION-COVERAGE,PASS,cases with no expectation row 0; priced/owed cases lacking an expected or owed row 0
+NONEMPTY,PASS,42 fixture cases loaded
+PATH-AGREEMENT,FAIL,378 case-field comparisons; 16 disagreements (NULL-safe)
+REQUIRED-VECTORS,PASS,all required vector IDs present
+STRUCT-NO-FLOAT-IN-GRADED-CODE,PASS,"0 float/double/real tokens in pmv.half_even, pmv.calc_row, pmv.calc_row_all, pmv.calc_set"
+STRUCT-NUMERIC-OUTPUTS,PASS,14 numeric output columns checked on both paths; 0 not of type numeric
+STRUCT-SET-INDEPENDENT,PASS,pmv.calc_set definition does not reference pmv.calc_row or pmv.calc_row_all
+STRUCT-V20,PASS,0 references to payer/contract/Medicare/Tricare in either graded calculation; fixture table has no payer-type column. Limitation: this shows the arithmetic has no payer input; it does not test Medicare classification
+UNIQUE-IDS,PASS,duplicate IDs: row-wise 0; set-based 0 (fixture IDs are a primary key)
+V-16-SUBCASES,PASS,3 V-16 sub-cases
+WAC-BOUNDARY,PASS,8 WAC cases: q*d <= wac*100000 < (q+1)*d holds and both paths equal q/100000

@@ -1,0 +1,52 @@
+{
+  "_about": "Every label, note and message the report prints. DRAFT wording, pending Frank's review. Change the text here; no code edit is needed.",
+  "brand_line": "PHARMACY BOOKS / OWEDBOOK",
+  "draft_marker": "DRAFT / FICTIONAL DATA",
+  "report_title": "Pharmacy Reimbursement Review",
+  "logo_placeholder_top": "LOGO",
+  "logo_placeholder_bottom": "placeholder",
+  "report_period_label": "Report period",
+  "filter_label": "Filter:",
+  "filters": {
+    "all": {
+      "name": "All Claims",
+      "header_scope": "",
+      "card_scope": "All claims"
+    },
+    "positive": {
+      "name": "Positive Balances",
+      "header_scope": "Figures cover claims with a positive balance only.",
+      "card_scope": "Positive balances only"
+    },
+    "negative": {
+      "name": "Negative Balances",
+      "header_scope": "Figures cover claims with a negative balance only.",
+      "card_scope": "Negative balances only"
+    }
+  },
+  "card_recorded_paid": "RECORDED PAID",
+  "card_estimated_minimum": "ESTIMATED ALABAMA MINIMUM",
+  "card_net_difference": "NET DIFFERENCE",
+  "unpriced_line_one": "1 claim not priced, not included in these totals.",
+  "unpriced_line_many": "{n} claims not priced, not included in these totals.",
+  "detail_title": "Claim detail",
+  "detail_title_continued": "Claim detail (continued)",
+  "count_one": "1 claim",
+  "count_many": "{n} claims",
+  "column_claim_id": "Claim ID",
+  "column_fill_date": "Fill date",
+  "column_paid": "Paid",
+  "column_estimate": "Estimated Alabama Minimum",
+  "column_difference": "Difference vs. Paid",
+  "not_priced": "Not priced",
+  "empty_message": "No claims match this filter.",
+  "note_definition": "Difference equals the estimated Alabama minimum minus the recorded payment.",
+  "note_direction": "Positive means paid below the estimate. Negative means paid above it.",
+  "note_balance": "\"Balance\" in the filter names is the same number as Difference vs. Paid.",
+  "footer_generated": "Generated {when}",
+  "footer_notice": "Synthetic prototype output",
+  "footer_page": "Page {page} of {pages}",
+  "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+  "preview_banner": "Local preview. Choose a filter, then export.",
+  "preview_export_link": "Export PDF (this filter)"
+}

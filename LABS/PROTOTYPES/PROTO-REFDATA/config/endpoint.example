@@ -1,0 +1,7 @@
+# Example only. The real file is refdata.endpoint in the config directory
+# OUTSIDE the module (default ~/.config/cyph-protos), written by
+# scripts/setup_admin.sh. It is parsed, never sourced. Two lines:
+#   host=  127.0.0.1, ::1, or the absolute path of a local socket directory
+#   port=  the server's port
+host=127.0.0.1
+port=54329

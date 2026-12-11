@@ -1,0 +1,5 @@
+# Example only. The real file is email.pgpass (mode 0600) in the config
+# directory OUTSIDE the module (default ~/.config/cyph-protos), written by
+# scripts/setup_admin.sh. host:port:database:user:password
+127.0.0.1:54340:cyph_proto_email:cyph_pem_owner:REPLACE_WITH_GENERATED_PASSWORD
+127.0.0.1:54340:cyph_proto_email:cyph_pem_runtime:REPLACE_WITH_GENERATED_PASSWORD

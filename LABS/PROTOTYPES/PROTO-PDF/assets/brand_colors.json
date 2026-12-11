@@ -1,0 +1,15 @@
+{
+  "_about": "APPROXIMATIONS. No colour source file was supplied. These values were read from pixels of a 72 dpi rendering of reference/OWEDBOOK_PHARMACY_REPORT_SAMPLE_BRANDED.pdf. Open item: replace with the brand's source values.",
+  "page_background": "#154474",
+  "sheet": "#ffffff",
+  "header_start": "#154372",
+  "header_end": "#102e4b",
+  "navy": "#154474",
+  "green": "#22806f",
+  "red": "#a3352b",
+  "body_text": "#393b38",
+  "muted_text": "#515151",
+  "table_band": "#eaf3fa",
+  "rule": "#dbe7f2",
+  "header_text": "#ffffff"
+}

@@ -1,0 +1,20 @@
+FAIL isolation/write.a.import_run.insert
+     expected 42501, got 428C9
+FAIL isolation/write.a.claim_history.insert
+     expected 42501, got 428C9
+FAIL isolation/write.a.rejected_row.insert
+     expected 42501, got 428C9
+FAIL isolation/write.b.import_run.insert
+     expected 42501, got 428C9
+FAIL isolation/write.b.claim_history.insert
+     expected 42501, got 428C9
+FAIL isolation/write.b.rejected_row.insert
+     expected 42501, got 428C9
+FAIL isolation/write.importer.import_run.insert
+     expected 42501, got 428C9
+FAIL isolation/write.importer.claim_history.insert
+     expected 42501, got 428C9
+FAIL isolation/write.importer.rejected_row.insert
+     expected 42501, got 428C9
+checks: 804   passed: 795   failed: 9   values compared: 57197
+CHECK-EXPECTATIONS: FAIL

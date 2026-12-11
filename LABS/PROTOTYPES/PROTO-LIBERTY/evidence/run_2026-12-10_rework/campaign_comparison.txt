@@ -1,0 +1,2 @@
+outcome files: 667 and 667; identical: 667; different or missing: 0
+CAMPAIGNS-COMPARED: IDENTICAL

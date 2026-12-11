@@ -1,0 +1,2 @@
+control_id,case_id,field,canonical_value,wrong_value,purpose
+HARNESS-FAIL-CONTROL-01,V-11,expected,118.64,118.65,deliberately wrong expected value; proves the runner reports FAIL and exits non-zero (CONTRACT 7.1)

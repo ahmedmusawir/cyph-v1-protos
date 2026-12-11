@@ -1,0 +1,3 @@
+store_id,label,customer_key,npi,reader_role
+1,Invented Pharmacy A (store A),INVENTED-KEY-A-7F3K9Q,9000000011,cyph_plb_reader_a
+2,Invented Pharmacy B (store B),INVENTED-KEY-B-2M8X4T,9000000029,cyph_plb_reader_b

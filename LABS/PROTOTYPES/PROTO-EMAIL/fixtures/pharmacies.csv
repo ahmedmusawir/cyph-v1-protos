@@ -1,0 +1,3 @@
+pharmacy_id,name,from_address,reply_to
+PH-A,Synthetic Pharmacy Alpha,reports@send.cyph-proto.test,billing@alpha-pharmacy.example
+PH-B,Synthetic Pharmacy Bravo,reports@send.cyph-proto.test,billing@bravo-pharmacy.example

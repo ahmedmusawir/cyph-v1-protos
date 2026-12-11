@@ -1,0 +1,6 @@
+checks=1039
+passed=1039
+failed=0
+value_comparisons_inside_checks=12033
+cases=24
+generated_on=2026-12-09 15:00 UTC

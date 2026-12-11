@@ -1,0 +1,3 @@
+# Note to QA Lead
+
+The Architect incorporated A-1–A-6, F-1–F-5 and B-1 and issued the two v1.0 READMEs under your no-second-round disposition. AAC remains on HOLD for D-1; the Director sent the permission questions to Frank and Coach and no reply is recorded. FUL-only execution is released under the Director’s continuation instruction. No source-capability result is claimed. The Engineer will return a portable review-candidate handoff and evidence, including separate API/file statuses and all four required effective-month publications or explicit gaps. Actual QA closure is added only after your outcome review.

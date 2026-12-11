@@ -1,0 +1,9 @@
+# fixture files (sha256), verified before grading
+fixtures/cases.csv: OK
+fixtures/expect.csv: OK
+fixtures/half_even_controls.csv: OK
+fixtures/pbm_probe_ref.csv: OK
+a6ade0e7766807cadec164cbab63b48673a9477b78bdd1313391e4c18a0a0634  fixtures/cases.csv
+43cbff7e6cb7a05319d90a0f5d77054f87e34e4d3829d0669432ce9c9e5549cd  fixtures/expect.csv
+bd6b6a45b2068e50a096d9ae97922ff6619277d5dd694b7cbdc12fd4d26a1231  fixtures/half_even_controls.csv
+8e59adaf7b3cc961e88eefdf16b087b696bc4a3c5d876c615fef4842f32eeea8  fixtures/pbm_probe_ref.csv

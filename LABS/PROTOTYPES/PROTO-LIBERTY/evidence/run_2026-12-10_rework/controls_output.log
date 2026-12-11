@@ -1,0 +1,81 @@
+
+CONTROL 0: a wrong expectation (corrected paid amount expected as 11 cents, not 10)
+  suite exit code 1; checks: 1092   passed: 1091   failed: 1   values compared: 66345
+  named check stage_07/A.claims                                    FAILED: line 4 expected ['2112702-00', '2025-01-05', '00378395105', '2.5', '11', '2025-01-10T08:00:00Z', '1', '7']
+CONTROL-0: CAUGHT
+
+CONTROL 0R: a wrong expectation in the rework part (the claim found by the next full run expected as 1601 cents, not 1600)
+  suite exit code 1; checks: 1092   passed: 1091   failed: 1   values compared: 66345
+  named check rw/stage_72/A.claims                                 FAILED: line 8 expected ['8500007-00', '2027-02-20', '00093015001', '36', '1601', '2027-02-20T12:00:00Z', '72', '72']
+CONTROL-0R: CAUGHT
+
+CONTROL 1: the claim key loses the store (campaign exit code 0)
+  suite exit code 1; checks: 1092   passed: 842   failed: 250   values compared: 66244
+  named check stage_02/A.claims                                    FAILED: line 2 expected ['0012345-00', '2025-01-02', '00093015001', '30', '1234', '2025-01-03T09:00:00Z', '1', '1']
+  named check stage_02/B.claims                                    FAILED: line 2 expected ['0012345-00', '2025-01-06', '00591040501', '5', '300', '2025-01-07T10:00:00Z', '2', '2']
+CONTROL-1: CAUGHT
+
+CONTROL 2: progress is recorded before the page is stored (campaign exit code 0)
+  suite exit code 1; checks: 1092   passed: 903   failed: 189   values compared: 66197
+  named check stage_23/A.claims                                    FAILED: line 32 expected ['6300004-01', '2025-08-11', '00093015001', '33', '1321', '2025-08-11T12:00:00Z', '23', '23']
+  named check stage_31/B.claims                                    FAILED: line 26 expected ['7300004-01', '2025-08-11', '00591040501', '33', '1321', '2025-08-11T12:00:00Z', '31', '31']
+  named check stage_23/A.runs                                      FAILED: line 15 expected ['20', '2025-07-01', '2025-07-31', '1', '', '2', '2', '1', '6', '6', '0', '0', '0', '0', '', 'f', 'incomplete', 'the importer stopped
+CONTROL-2: CAUGHT
+
+CONTROL 3: replay inserts duplicates (campaign exit code 0)
+  suite exit code 1; checks: 1092   passed: 685   failed: 407   values compared: 66345
+  named check stage_03/A.claims                                    FAILED: line 3 expected ['0012345-01', '2025-01-02', '00093015001', '30', '1234', '2025-01-03T09:00:00Z', '1', '1']
+  named check stage_04/B.claims                                    FAILED: line 2 expected ['0012345-00', '2025-01-06', '00591040501', '5', '300', '2025-01-07T10:00:00Z', '2', '2']
+CONTROL-3: CAUGHT
+
+CONTROL 4: the read barrier between stores is removed (campaign exit code 0)
+  suite exit code 1; checks: 1157   passed: 623   failed: 534   values compared: 69263
+  named check isolation/read.a.claim.list_other_store              FAILED: expected rows=0, got rows=47
+  named check isolation/read.b.claim.list_other_store              FAILED: expected rows=0, got rows=62
+  named check isolation/read.a.claim.other_store_by_identifier     FAILED: expected rows=0, got rows=1
+  named check isolation/read.b.import_run.count_other_store        FAILED: expected rows=0, got rows=28
+  named check isolation/read.a.claim_history.count_other_store     FAILED: expected rows=0, got rows=1
+  named check isolation/read.a.rejected_row.count_other_store      FAILED: expected rows=0, got rows=4
+  named check stage_02/A.claims                                    FAILED: line 3 expected ['0012345-01', '2025-01-02', '00093015001', '30', '1234', '2025-01-03T09:00:00Z', '1', '1']
+CONTROL-4: CAUGHT
+
+CONTROL 5: the ownership check is removed (campaign exit code 0)
+  suite exit code 1; checks: 1092   passed: 1051   failed: 41   values compared: 66352
+  named check rw/attack/a.importer.hand_lock_then_store_page       FAILED: expected P0001 PLB02, got NOT REFUSED
+  named check rw/attack/a.importer.hand_lock_then_record_progress  FAILED: expected P0001 PLB02, got NOT REFUSED
+  named check rw/attack/a.importer.hand_lock_then_close_run        FAILED: expected P0001 PLB02, got NOT REFUSED
+  named check rw/stage_77/B.claims                                 FAILED: line 16 expected None
+  named check rw/stage_77/B.runs                                   FAILED: line 7 expected ['76', '2027-04-01', '2027-04-30', '1', '', '1', '1', '0', '1', '1', '0', '0', '0', '0', '', 'f', 'running', '']
+  named check isolation/run.A.store_page_from_another_session      FAILED: expected P0001 PLB02, got NOT REFUSED
+  named check isolation/run.B.close_run_from_another_session       FAILED: expected P0001 PLB02, got NOT REFUSED
+  the campaign ran to its end without crashing: yes
+CONTROL-5: CAUGHT
+
+CONTROL 6: ownership is checked for the session but not for the run (campaign exit code 0)
+  suite exit code 1; checks: 1092   passed: 1081   failed: 11   values compared: 66348
+  named check rw/attack/b.importer_with_own_run_for_A.hand_lock_then_store_page FAILED: expected P0001 PLB02, got NOT REFUSED
+  named check rw/attack/b.importer_with_own_run_for_A.hand_lock_then_close_run FAILED: expected P0001 PLB02, got NOT REFUSED
+  named check rw/stage_77/B.claims                                 FAILED: line 16 expected None
+  named check rw/stage_77/B.runs                                   FAILED: line 7 expected ['76', '2027-04-01', '2027-04-30', '1', '', '1', '1', '0', '1', '1', '0', '0', '0', '0', '', 'f', 'running', '']
+  the campaign ran to its end without crashing: yes
+CONTROL-6: CAUGHT
+
+CONTROL 7: a lock that any caller can take by hand is put back into the import path (campaign exit code 0)
+  suite exit code 1; checks: 1092   passed: 1086   failed: 6   values compared: 66345
+  named check rw/attack/c.importer_holds_locks_and_an_uncommitted_page_for_A.store_B_import FAILED: expected exit 0, got exit HUNG
+  named check rw/attack/c.reader_a_holds_locks.store_B_import      FAILED: expected exit 0, got exit HUNG
+  named check rw/importer_exit/stage_79                            FAILED: expected exit code 0 and 0 traceback lines, got ['HUNG', '0']
+  named check rw/stage_79/B.runs                                   FAILED: line 8 expected ['79', '2027-04-01', '2027-04-30', '1', '76', '1', '1', '1', '1', '0', '0', '1', '0', '0', '', 't', 'succeeded', 'reached the last pag
+  the campaign ran to its end without crashing: yes
+CONTROL-7: CAUGHT
+
+CONTROL 8: the length limit on the paid amount is removed (campaign exit code 0)
+  suite exit code 1; checks: 1092   passed: 1029   failed: 63   values compared: 66361
+  named check rw/stage_64/A.rejected                               FAILED: line 2 expected ['64', '1', '2', '8800002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+  named check rw/stage_64/A.claims                                 FAILED: line 9 expected ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+  named check rw/stage_66/B.rejected                               FAILED: line 2 expected ['65', '1', '2', '8900002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+  the campaign ran to its end without crashing: yes
+CONTROL-8: CAUGHT
+
+REAL FILES UNCHANGED (sql, scripts, fixtures, expected hashed before and after): yes
+CONTROLS: ALL CAUGHT

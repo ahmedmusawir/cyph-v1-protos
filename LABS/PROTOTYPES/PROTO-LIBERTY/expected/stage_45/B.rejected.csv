@@ -1,0 +1,4 @@
+run_id,page_no,row_no,claim_id,reason,field_name,raw_text
+17,1,2,5600002-00,paid amount is not a number,paid,abc
+17,1,3,5600003-00,missing quantity,quantity,
+43,2,1,,page refused: a row names another location or none,,

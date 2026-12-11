@@ -1,0 +1,128 @@
+case_id,vector_id,origin,field,grade_mode,expected_value,row_value,set_value,row_verdict,set_verdict,observed_vs_reference,open_dependency,source_ref
+S-01#uc-fee-on-uc,S-01,original,expected,OBSERVED,40.64,40.64,40.64,OBSERVED,OBSERVED,equals reference,U&C fee leg,L7 S-01 Frank-summary reading
+S-01#uc-fee-on-uc,S-01,original,owed,OBSERVED,10.64,10.64,10.64,OBSERVED,OBSERVED,equals reference,U&C fee leg,L7 S-01 Frank-summary reading
+S-01#uc-statute,S-01,original,expected,OBSERVED,35.00,35,35,OBSERVED,OBSERVED,equals reference,U&C fee leg,L7 S-01 statute reading
+S-01#uc-statute,S-01,original,owed,OBSERVED,5.00,5,5,OBSERVED,OBSERVED,equals reference,U&C fee leg,L7 S-01 statute reading
+S-02,S-02,original,expected,GRADED,26.70,26.7,26.7,PASS,PASS,,,L7 S-02
+S-02,S-02,original,method,GRADED,AAC,AAC,AAC,PASS,PASS,,,L7 S-02
+S-02,S-02,original,owed,GRADED,6.70,6.7,6.7,PASS,PASS,,,L7 S-02
+S-02,S-02,original,rate_rounded,GRADED,0.37800,0.378,0.378,PASS,PASS,,,L7 S-02
+S-03#rate-0.02977,S-03,original,expected,OBSERVED,13.31,13.31,13.31,OBSERVED,OBSERVED,equals reference,display precision,L7 S-03 informational
+S-03#rate-0.02977,S-03,original,owed,OBSERVED,,9.32,9.32,OBSERVED,OBSERVED,,display precision,L7 S-03 gives no owed for this candidate
+S-03#rate-0.02978,S-03,original,expected,OBSERVED,13.32,13.32,13.32,OBSERVED,OBSERVED,equals reference,display precision,L7 S-03 informational
+S-03#rate-0.02978,S-03,original,owed,OBSERVED,9.33,9.33,9.33,OBSERVED,OBSERVED,equals reference,display precision,L7 S-03 demo screen
+S-03#rate-0.02979,S-03,original,expected,OBSERVED,13.32,13.32,13.32,OBSERVED,OBSERVED,equals reference,display precision,L7 S-03 informational
+S-03#rate-0.02979,S-03,original,owed,OBSERVED,9.33,9.33,9.33,OBSERVED,OBSERVED,equals reference,display precision,L7 S-03 demo screen
+S-03#rate-0.0298,S-03,original,expected,OBSERVED,13.32,13.32,13.32,OBSERVED,OBSERVED,equals reference,display precision,L7 S-03 informational
+S-03#rate-0.0298,S-03,original,owed,OBSERVED,9.33,9.33,9.33,OBSERVED,OBSERVED,equals reference,display precision,L7 S-03 demo screen
+SUP-DIVERGENCE-01,SUP-DIVERGENCE-01,supplemental,expected,GRADED,644.67,644.67,644.67,PASS,PASS,,,C5.3: 76 x 8.34250 = 634.03000; + 10.64 = 644.67000
+SUP-DIVERGENCE-01,SUP-DIVERGENCE-01,supplemental,owed,NOT-APPLICABLE,,,0,NOT-APPLICABLE,NOT-APPLICABLE,,,C5.3: no owed assertion without a supplied paid amount
+SUP-MIDPOINT-01,SUP-MIDPOINT-01,supplemental,expected,GRADED,134.08,134.08,134.08,PASS,PASS,,,C5.3: 1000 x 0.12344 = 123.44; + 10.64 = 134.08
+SUP-MIDPOINT-01,SUP-MIDPOINT-01,supplemental,owed,NOT-APPLICABLE,,,0,NOT-APPLICABLE,NOT-APPLICABLE,,,no paid amount supplied
+SUP-MIDPOINT-01,SUP-MIDPOINT-01,supplemental,rate_rounded,GRADED,0.12344,0.12344,0.12344,PASS,PASS,,,C5.3 hand derivation: 12344.5 ties to even 12344
+SUP-ZERO-QTY-01,SUP-ZERO-QTY-01,supplemental,expected,OBSERVED,,,,OBSERVED,OBSERVED,,negative/zero quantity,C6
+SUP-ZERO-QTY-01,SUP-ZERO-QTY-01,supplemental,owed,NOT-APPLICABLE,,,0,NOT-APPLICABLE,NOT-APPLICABLE,,,no paid amount supplied
+SUP-ZERO-QTY-01,SUP-ZERO-QTY-01,supplemental,status,OBSERVED,,OPEN_NONPOSITIVE_QTY,OPEN_NONPOSITIVE_QTY,OBSERVED,OBSERVED,,negative/zero quantity,C6; L6H: whether zero quantity is Take Action is open
+SUP-ZERO-QTY-01#mechanical-formula,SUP-ZERO-QTY-01,supplemental,expected,OBSERVED,10.64,10.64,10.64,OBSERVED,OBSERVED,equals reference,negative/zero quantity,L6H: formula gives expected = fee when rate > 0
+SUP-ZERO-QTY-01#mechanical-formula,SUP-ZERO-QTY-01,supplemental,owed,NOT-APPLICABLE,,,0,NOT-APPLICABLE,NOT-APPLICABLE,,,no paid amount supplied
+V-01,V-01,original,expected,GRADED,135.20,135.2,135.2,PASS,PASS,,,L3 V-01
+V-01,V-01,original,method,GRADED,AAC,AAC,AAC,PASS,PASS,,,L3 V-01
+V-01,V-01,original,owed,GRADED,17.20,17.2,17.2,PASS,PASS,,,L3 V-01
+V-01,V-01,original,rate_rounded,GRADED,4.15230,4.1523,4.1523,PASS,PASS,,,L3 V-01 (rate 4.1523)
+V-02,V-02,original,expected,GRADED,36.24,36.24,36.24,PASS,PASS,,,L3 V-02
+V-02,V-02,original,method,GRADED,AAC,AAC,AAC,PASS,PASS,,,L3 V-02 (row 4: FUL > AAC to AAC)
+V-02,V-02,original,owed,NOT-APPLICABLE,,,0,NOT-APPLICABLE,NOT-APPLICABLE,,definition of paid,ledger row gives no owed figure; total_paid and payment both present
+V-02,V-02,original,rate_rounded,GRADED,0.28450,0.2845,0.2845,PASS,PASS,,,L3 V-02
+V-03,V-03,original,expected,GRADED,27.92,27.92,27.92,PASS,PASS,,,L3 V-03
+V-03,V-03,original,method,GRADED,FUL,FUL,FUL,PASS,PASS,,,L3 V-03
+V-03,V-03,original,owed,GRADED,2.92,2.92,2.92,PASS,PASS,,,L3 V-03
+V-03,V-03,original,rate_rounded,GRADED,0.19200,0.192,0.192,PASS,PASS,,,L3 V-03
+V-04,V-04,original,expected,GRADED,25.64,25.64,25.64,PASS,PASS,,,L3 V-04
+V-04,V-04,original,method,OBSERVED,FUL,TIE(AAC=FUL),TIE(AAC=FUL),OBSERVED,OBSERVED,differs from reference,tie label,L3 V-04 desktop label; proposed FUL on tie; not ruled
+V-04,V-04,original,owed,NOT-APPLICABLE,,,0,NOT-APPLICABLE,NOT-APPLICABLE,,,no paid amount in the ledger row
+V-04,V-04,original,rate_rounded,GRADED,0.25000,0.25,0.25,PASS,PASS,,,L3 V-04
+V-05,V-05,original,expected,GRADED,55.19,55.19,55.19,PASS,PASS,,,L3 V-05
+V-05,V-05,original,method,GRADED,GWAC,GWAC,GWAC,PASS,PASS,,,L3 V-05
+V-05,V-05,original,owed,GRADED,5.19,5.19,5.19,PASS,PASS,,,L3 V-05
+V-05,V-05,original,rate_rounded,GRADED,1.48500,1.485,1.485,PASS,PASS,,,L3 V-05
+V-05,V-05,original,wac_unit_trunc,GRADED,1.48500,1.485,1.485,PASS,PASS,,,L3 V-05 (per-unit trunc5 = 1.485)
+V-06,V-06,original,expected,GRADED,867.28,867.28,867.28,PASS,PASS,,,L3 V-06
+V-06,V-06,original,method,GRADED,BWAC,BWAC,BWAC,PASS,PASS,,,L3 V-06
+V-06,V-06,original,owed,GRADED,67.28,67.28,67.28,PASS,PASS,,,L3 V-06
+V-06,V-06,original,rate_rounded,GRADED,28.55487,28.55487,28.55487,PASS,PASS,,,L3 V-06
+V-06,V-06,original,raw_rate,GRADED,28.5548736,28.5548736,28.5548736,PASS,PASS,,,L3 V-06 (29.74466 x 0.96)
+V-06,V-06,original,wac_unit_trunc,GRADED,29.74466,29.74466,29.74466,PASS,PASS,,,L3 V-06
+V-07,V-07,original,expected,GRADED,29.14,29.14,29.14,PASS,PASS,,,L3 V-07
+V-07,V-07,original,method,GRADED,FUL,FUL,FUL,PASS,PASS,,,L3 V-07
+V-07,V-07,original,owed,GRADED,3.14,3.14,3.14,PASS,PASS,,,L3 V-07
+V-07,V-07,original,rate_rounded,GRADED,0.18500,0.185,0.185,PASS,PASS,,,L3 V-07
+V-07,V-07,original,wac_unit_trunc,GRADED,0.24900,0.249,0.249,PASS,PASS,,,L3 V-07 (24.90/100/1 to 0.249)
+V-08,V-08,original,expected,GRADED,35.54,35.54,35.54,PASS,PASS,,,L3 V-08
+V-08,V-08,original,method,OBSERVED,,TIE(GWAC=FUL),TIE(GWAC=FUL),OBSERVED,OBSERVED,,tie label,L3 V-08: Path A FUL and Path B GWAC; proposed FUL; not ruled
+V-08,V-08,original,owed,NOT-APPLICABLE,,,0,NOT-APPLICABLE,NOT-APPLICABLE,,,no paid amount in the ledger row
+V-08,V-08,original,rate_rounded,GRADED,0.24900,0.249,0.249,PASS,PASS,,,L3 V-08
+V-09,V-09,original,expected,GRADED,442.64,442.64,442.64,PASS,PASS,,,L3 V-09
+V-09,V-09,original,method,GRADED,BWAC,BWAC,BWAC,PASS,PASS,,,L3 V-09
+V-09,V-09,original,owed,OBSERVED,,12.64,12.64,OBSERVED,OBSERVED,,,ledger row supplies total_paid 430.00 but states no owed figure; none invented
+V-09,V-09,original,rate_rounded,GRADED,7.20000,7.2,7.2,PASS,PASS,,,L3 V-09
+V-09,V-09,original,raw_rate,GRADED,7.2,7.2,7.2,PASS,PASS,,,L3 V-09 (7.5 x 0.96)
+V-09,V-09,original,wac_unit_trunc,GRADED,7.50000,7.5,7.5,PASS,PASS,,,L3 V-09 (450/60/1 to 7.5)
+V-10,V-10,original,expected,OBSERVED,,,,OBSERVED,OBSERVED,,blank-indicator fallback,L3 V-10
+V-10,V-10,original,owed,NOT-APPLICABLE,,,0,NOT-APPLICABLE,NOT-APPLICABLE,,,no paid amount in the ledger row
+V-10,V-10,original,status,OBSERVED,,OPEN_BLANK_CLASSIFICATION,OPEN_BLANK_CLASSIFICATION,OBSERVED,OBSERVED,,blank-indicator fallback,L3 V-10; contract 6: nothing graded that depends on the fallback
+V-10#historical-brand-default,V-10,original,expected,OBSERVED,68.24,68.24,68.24,OBSERVED,OBSERVED,equals reference,blank-indicator fallback,MATH_SPEC-07 as written; ledger erratum E-1 gives 68.23 in binary64
+V-10#historical-brand-default,V-10,original,method,OBSERVED,BWAC,BWAC,BWAC,OBSERVED,OBSERVED,equals reference,blank-indicator fallback,L3 V-10 Path D (historical)
+V-10#historical-brand-default,V-10,original,owed,NOT-APPLICABLE,,,0,NOT-APPLICABLE,NOT-APPLICABLE,,,no paid amount in the ledger row
+V-10#historical-brand-default,V-10,original,rate_rounded,OBSERVED,0.57600,0.576,0.576,OBSERVED,OBSERVED,equals reference,blank-indicator fallback,L3 V-10 Path D (historical)
+V-10#proposed-fallback-claim-flag,V-10,original,expected,OBSERVED,70.64,70.64,70.64,OBSERVED,OBSERVED,equals reference,blank-indicator fallback,L4 V-10 proposed corrected expectation; no approval implied
+V-10#proposed-fallback-claim-flag,V-10,original,method,OBSERVED,GWAC,GWAC,GWAC,OBSERVED,OBSERVED,equals reference,blank-indicator fallback,L3 V-10 Path A/B
+V-10#proposed-fallback-claim-flag,V-10,original,owed,NOT-APPLICABLE,,,0,NOT-APPLICABLE,NOT-APPLICABLE,,,no paid amount in the ledger row
+V-10#proposed-fallback-claim-flag,V-10,original,rate_rounded,OBSERVED,0.60000,0.6,0.6,OBSERVED,OBSERVED,equals reference,blank-indicator fallback,L4 V-10
+V-11,V-11,original,expected,GRADED,118.64,118.64,118.64,PASS,PASS,,,L4 V-11
+V-11,V-11,original,owed,GRADED,18.64,18.64,18.64,PASS,PASS,,,L4 V-11
+V-11,V-11,original,rate_rounded,GRADED,1.20000,1.2,1.2,PASS,PASS,,,L4 V-11
+V-12,V-12,original,expected,GRADED,36.24,36.24,36.24,PASS,PASS,,,L4 V-12
+V-12,V-12,original,owed,GRADED,14.14,14.14,14.14,PASS,PASS,,,L4 V-12
+V-12,V-12,original,rate_rounded,GRADED,0.28450,0.2845,0.2845,PASS,PASS,,,L3 V-12
+V-13,V-13,original,expected,NOT-APPLICABLE,,,,NOT-APPLICABLE,NOT-APPLICABLE,,,expected 36.24 is a supplied operand here
+V-13,V-13,original,owed,GRADED,9.14,9.14,9.14,PASS,PASS,,,L4 V-13; contract 6: 36.24 - 27.10
+V-13b,V-13b,original,expected,NOT-APPLICABLE,,,,NOT-APPLICABLE,NOT-APPLICABLE,,,expected 36.24 is a supplied operand here
+V-13b,V-13b,original,owed,GRADED,-3.76,-3.76,-3.76,PASS,PASS,,,L4 V-13b; contract 6: 36.24 - 40.00
+V-13b#priced-path,V-13b,original,expected,GRADED,36.24,36.24,36.24,PASS,PASS,,,L3 V-02 (same pricing inputs); QA RW-1
+V-13b#priced-path,V-13b,original,owed,GRADED,-3.76,0,0,FAIL,FAIL,,,L4 V-13b; QA RW-1: 36.24 - 40.00 with the supplied operand; signed and never clamped
+V-13#priced-path,V-13,original,expected,GRADED,36.24,36.24,36.24,PASS,PASS,,,L3 V-02 (same pricing inputs); QA RW-1
+V-13#priced-path,V-13,original,owed,GRADED,9.14,9.14,9.14,PASS,PASS,,,L4 V-13; QA RW-1: 36.24 - 27.10 with the supplied operand (definition of paid stays open)
+V-14,V-14,original,expected,OBSERVED,,,,OBSERVED,OBSERVED,,negative/zero quantity,L5: no rule; recommendation is not to price
+V-14,V-14,original,owed,OBSERVED,,,0,OBSERVED,OBSERVED,,negative/zero quantity,L3 V-14: must not silently yield +7.13
+V-14,V-14,original,status,OBSERVED,,OPEN_NONPOSITIVE_QTY,OPEN_NONPOSITIVE_QTY,OBSERVED,OBSERVED,,negative/zero quantity,L3 V-14; L5
+V-14#mechanical-formula,V-14,original,expected,OBSERVED,-14.97,-14.97,-14.97,OBSERVED,OBSERVED,equals reference,negative/zero quantity,L3 V-14 extracted desktop result
+V-14#mechanical-formula,V-14,original,owed,OBSERVED,7.13,7.13,7.13,OBSERVED,OBSERVED,equals reference,negative/zero quantity,L3 V-14 extracted desktop result
+V-15,V-15,original,expected,OBSERVED,0.00,,,OBSERVED,OBSERVED,differs from reference,NULL versus 0 representation,L3 V-15 desktop 0.00; proposed NULL with status
+V-15,V-15,original,owed,OBSERVED,0.00,,0,OBSERVED,OBSERVED,differs from reference,NULL versus 0 representation,L3 V-15 desktop 0.00; proposed NULL with status
+V-15,V-15,original,status,GRADED,TAKE_ACTION,TAKE_ACTION,TAKE_ACTION,PASS,PASS,,,L3 V-15; contract 6: explicit unpriceable/Take Action status
+V-16a,V-16,original,expected,GRADED,24.33,24.33,24.33,PASS,PASS,,,L3 V-16
+V-16a,V-16,original,owed,NOT-APPLICABLE,,,0,NOT-APPLICABLE,NOT-APPLICABLE,,,no paid amount in the ledger row
+V-16a,V-16,original,rate_rounded,GRADED,0.15222,0.15222,0.15222,PASS,PASS,,,L3 V-16
+V-16b,V-16,original,expected,GRADED,21.72,21.72,21.72,PASS,PASS,,,L3 V-16
+V-16b,V-16,original,owed,NOT-APPLICABLE,,,0,NOT-APPLICABLE,NOT-APPLICABLE,,,no paid amount in the ledger row
+V-16b,V-16,original,rate_rounded,GRADED,0.12322,0.12322,0.12322,PASS,PASS,,,hand: 0.1232246 x 100000 = 12322.46; fraction below one half; keep 12322
+V-16c,V-16,original,expected,GRADED,18.46,18.46,18.46,PASS,PASS,,,L3 V-16
+V-16c,V-16,original,owed,NOT-APPLICABLE,,,0,NOT-APPLICABLE,NOT-APPLICABLE,,,no paid amount in the ledger row
+V-16c,V-16,original,rate_rounded,GRADED,0.08689,0.08689,0.08689,PASS,PASS,,,hand: 0.086888 x 100000 = 8688.8; fraction above one half; step to 8689
+V-17,V-17,original,expected,GRADED,10.85,10.85,10.85,PASS,PASS,,,L3 V-17
+V-17,V-17,original,owed,NOT-APPLICABLE,,,0,NOT-APPLICABLE,NOT-APPLICABLE,,,no paid amount in the ledger row
+V-17,V-17,original,rate_rounded,GRADED,0.07000,0.07,0.07,PASS,PASS,,,L3 V-17 (rate 0.07)
+V-18,V-18,original,method,OBSERVED,4146,4146,4146,OBSERVED,OBSERVED,equals reference,key format proposal,L3 V-18 extracted lstrip gives 4146; web key representation is proposed
+V-18,V-18,original,status,GRADED,MATCH,MATCH,MATCH,PASS,PASS,,,L3 V-18: 004146 matched on BIN only
+V-18-CONTAM,V-18,original,status,OBSERVED,NO_MATCH,NO_MATCH,NO_MATCH,OBSERVED,OBSERVED,equals reference,apostrophe normalization proposal,L3 V-18 extracted: contaminated value does not match
+V-18-CONTAM#proposed-normalizer,V-18,original,status,OBSERVED,MATCH,MATCH,MATCH,OBSERVED,OBSERVED,equals reference,apostrophe normalization proposal,L4 V-18 proposed normalizer
+V-19,V-19,original,expected,NOT-APPLICABLE,,,,NOT-APPLICABLE,NOT-APPLICABLE,,cash override,no money in this vector
+V-19,V-19,original,owed,NOT-APPLICABLE,,,,NOT-APPLICABLE,NOT-APPLICABLE,,cash override,no money in this vector
+V-19,V-19,original,status,NOT-APPLICABLE,,NOT_APPLICABLE,NOT_APPLICABLE,NOT-APPLICABLE,NOT-APPLICABLE,,cash override,non-arithmetic; both behaviours recorded in the case row
+V-20,V-20,original,expected,NOT-APPLICABLE,,,,NOT-APPLICABLE,NOT-APPLICABLE,,,no money change in this vector
+V-20,V-20,original,owed,NOT-APPLICABLE,,,,NOT-APPLICABLE,NOT-APPLICABLE,,,no money change in this vector
+V-20,V-20,original,status,NOT-APPLICABLE,,NOT_APPLICABLE,NOT_APPLICABLE,NOT-APPLICABLE,NOT-APPLICABLE,,Medicare reference source,non-arithmetic; see integrity check STRUCT-V20
+V-21,V-21,original,expected,GRADED,36.24,36.24,36.24,PASS,PASS,,,L4 V-21
+V-21,V-21,original,method,GRADED,AAC,AAC,AAC,PASS,PASS,,,L4 V-21: reference says brand; ladder row 2
+V-21,V-21,original,owed,GRADED,11.24,11.24,11.24,PASS,PASS,,,L4 V-21
+V-21,V-21,original,rate_rounded,GRADED,0.28450,0.2845,0.2845,PASS,PASS,,,L4 V-21

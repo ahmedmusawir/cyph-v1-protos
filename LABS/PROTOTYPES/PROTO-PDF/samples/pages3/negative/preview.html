@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Pharmacy Reimbursement Review</title>
+<style>
+@font-face{font-family:'Report Sans';src:url('../../../assets/fonts/LiberationSans-Regular.ttf');font-weight:400}
+@font-face{font-family:'Report Sans';src:url('../../../assets/fonts/LiberationSans-Bold.ttf');font-weight:700}
+body{margin:0;padding:22px;background:#154474;font-family:'Report Sans',Arial,sans-serif;color:#393b38}
+.sheet{max-width:816px;margin:0 auto;background:#ffffff;border-radius:16px;padding:20px}
+.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px;font-size:13px}
+.bar a{padding:6px 12px;border:1px solid #dbe7f2;border-radius:16px;color:#154474;text-decoration:none}
+.bar a[aria-current]{background:#154474;color:#ffffff;font-weight:700}
+.bar .export{margin-left:auto;background:#eaf3fa}
+.head{background:linear-gradient(110deg,#154372,#102e4b);color:#ffffff;border-radius:18px;padding:22px 24px}
+.top{display:flex;justify-content:space-between;font-size:11px;font-weight:700}
+.id{display:flex;gap:18px;align-items:center;margin:18px 0}
+.logo{flex:none;width:72px;height:72px;border-radius:12px;background:#ffffff;color:#154474;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;font-size:13px}
+.logo small{font-weight:400;font-size:9px;color:#515151}
+h1{margin:0 0 6px;font-size:29px}
+.who{font-size:14px;overflow-wrap:anywhere}
+.meta{font-size:13px;margin-top:4px}
+.cards{display:flex;gap:16px;margin:16px 0 8px}
+.card{flex:1;min-width:0;border:1px solid #dbe7f2;border-radius:12px;padding:16px 18px}
+.card-label{font-size:10px;font-weight:700;color:#515151}
+.card-scope{font-size:10px;color:#515151;margin-top:3px}
+.card-value{font-size:26px;font-weight:700;color:#154474;margin-top:10px;overflow-wrap:anywhere}
+#unpriced-line{font-size:12px;color:#515151;margin:0 4px 10px;min-height:14px}
+.detail{border:1px solid #dbe7f2;border-radius:12px;padding:18px 22px}
+.dh{display:flex;justify-content:space-between;align-items:baseline}
+h2{margin:0;font-size:19px;color:#154474}
+#claim-count{font-size:13px;color:#515151}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:13px}
+th{background:#eaf3fa;color:#154474;font-size:11px;padding:8px 10px;text-align:left}
+td{padding:8px 10px;border-bottom:1px solid #dbe7f2}
+.r{text-align:right}
+td.diff{font-weight:700}
+td.np{font-weight:400;color:#515151}
+#empty-message{font-weight:700;margin:22px 0}
+.note{font-size:11px;margin:4px 0}
+.note:first-of-type{font-weight:700;margin-top:16px}
+.foot{font-size:11px;color:#515151;margin-top:14px}
+</style></head><body><div class="sheet">
+<div class="bar"><span id="preview-banner">Local preview. Choose a filter, then export.</span>
+<a class="filter-link" href="../all/preview.html">All Claims</a>
+<a class="filter-link" href="../positive/preview.html">Positive Balances</a>
+<a class="filter-link" href="../negative/preview.html" aria-current="page">Negative Balances</a>
+<a class="export" id="export-link" href="report.pdf">Export PDF (this filter)</a></div>
+<div class="head"><div class="top"><span id="brand-line">PHARMACY BOOKS / OWEDBOOK</span><span id="draft-marker">DRAFT / FICTIONAL DATA</span></div>
+<div class="id"><div class="logo"><span>LOGO</span><small>placeholder</small></div><div>
+<h1 id="report-title">Pharmacy Reimbursement Review</h1>
+<div class="who"><span id="pharmacy-name">Example Community Pharmacy</span> | <span id="store-label">Store DEMO-01</span></div></div></div>
+<div class="meta"><b>Report period</b> <span id="report-period">December 27, 2025 - January 5, 2026</span></div>
+<div class="meta"><b id="active-filter">Filter: Negative Balances</b> <span id="filter-scope">Figures cover claims with a negative balance only.</span></div></div>
+<div class="cards">
+<div class="card" data-card="paid"><div class="card-label">RECORDED PAID</div><div class="card-scope">Negative balances only</div><div class="card-value">$3,082.75</div></div>
+<div class="card" data-card="estimate"><div class="card-label">ESTIMATED ALABAMA MINIMUM</div><div class="card-scope">Negative balances only</div><div class="card-value">$2,671.69</div></div>
+<div class="card" data-card="net"><div class="card-label">NET DIFFERENCE</div><div class="card-scope">Negative balances only</div><div class="card-value" style="color:#a3352b">-$411.06</div></div>
+</div><div id="unpriced-line">5 claims not priced, not included in these totals.</div>
+<div class="detail"><div class="dh"><h2 id="detail-title">Claim detail</h2><span id="claim-count">20 claims</span></div>
+<table id="claims"><thead><tr>
+<th>Claim ID</th>
+<th>Fill date</th>
+<th class="r">Paid</th>
+<th class="r">Estimated Alabama Minimum</th>
+<th class="r">Difference vs. Paid</th>
+</tr></thead><tbody>
+<tr><td>PG-0024</td><td>Dec 27, 2025</td><td class="r">$175.74</td><td class="r">$155.08</td><td class="r diff">-$20.66</td></tr>
+<tr><td>PG-0033</td><td>Dec 27, 2025</td><td class="r">$301.73</td><td class="r">$279.93</td><td class="r diff">-$21.80</td></tr>
+<tr><td>PG-0022</td><td>Dec 28, 2025</td><td class="r">$41.23</td><td class="r">$24.87</td><td class="r diff">-$16.36</td></tr>
+<tr><td>PG-0026</td><td>Dec 29, 2025</td><td class="r">$249.00</td><td class="r">$243.53</td><td class="r diff">-$5.47</td></tr>
+<tr><td>PG-0034</td><td>Dec 29, 2025</td><td class="r">$138.84</td><td class="r">$103.04</td><td class="r diff">-$35.80</td></tr>
+<tr><td>PG-0038</td><td>Dec 29, 2025</td><td class="r">$205.47</td><td class="r">$181.81</td><td class="r diff">-$23.66</td></tr>
+<tr><td>PG-0031</td><td>Dec 30, 2025</td><td class="r">$186.99</td><td class="r">$179.24</td><td class="r diff">-$7.75</td></tr>
+<tr><td>PG-0036</td><td>Dec 30, 2025</td><td class="r">$256.59</td><td class="r">$218.05</td><td class="r diff">-$38.54</td></tr>
+<tr><td>PG-0041</td><td>Dec 30, 2025</td><td class="r">$110.24</td><td class="r">$77.87</td><td class="r diff">-$32.37</td></tr>
+<tr><td>PG-0027</td><td>Dec 31, 2025</td><td class="r">$125.39</td><td class="r">$85.46</td><td class="r diff">-$39.93</td></tr>
+<tr><td>PG-0030</td><td>Dec 31, 2025</td><td class="r">$50.43</td><td class="r">$28.47</td><td class="r diff">-$21.96</td></tr>
+<tr><td>PG-0039</td><td>Dec 31, 2025</td><td class="r">$29.25</td><td class="r">$0.01</td><td class="r diff">-$29.24</td></tr>
+<tr><td>PG-0032</td><td>Jan 01, 2026</td><td class="r">$139.46</td><td class="r">$101.97</td><td class="r diff">-$37.49</td></tr>
+<tr><td>PG-0028</td><td>Jan 02, 2026</td><td class="r">$206.92</td><td class="r">$198.95</td><td class="r diff">-$7.97</td></tr>
+<tr><td>PG-0035</td><td>Jan 02, 2026</td><td class="r">$182.55</td><td class="r">$182.43</td><td class="r diff">-$0.12</td></tr>
+<tr><td>PG-0040</td><td>Jan 02, 2026</td><td class="r">$119.80</td><td class="r">$101.92</td><td class="r diff">-$17.88</td></tr>
+<tr><td>PG-0037</td><td>Jan 03, 2026</td><td class="r">$247.49</td><td class="r">$233.98</td><td class="r diff">-$13.51</td></tr>
+<tr><td>PG-0029</td><td>Jan 04, 2026</td><td class="r">$42.67</td><td class="r">$22.10</td><td class="r diff">-$20.57</td></tr>
+<tr><td>PG-0023</td><td>Jan 05, 2026</td><td class="r">$245.56</td><td class="r">$228.48</td><td class="r diff">-$17.08</td></tr>
+<tr><td>PG-0025</td><td>Jan 05, 2026</td><td class="r">$27.40</td><td class="r">$24.50</td><td class="r diff">-$2.90</td></tr>
+</tbody></table>
+<p class="note">Difference equals the estimated Alabama minimum minus the recorded payment.</p>
+<p class="note">Positive means paid below the estimate. Negative means paid above it.</p>
+<p class="note">&quot;Balance&quot; in the filter names is the same number as Difference vs. Paid.</p>
+</div><div class="foot"><span id="generated-on">Generated 2026-12-09 15:00 UTC</span> | <span id="footer-notice">Synthetic prototype output</span></div>
+</div></body></html>

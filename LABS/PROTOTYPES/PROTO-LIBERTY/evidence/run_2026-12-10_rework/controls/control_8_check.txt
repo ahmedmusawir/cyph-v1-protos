@@ -1,0 +1,379 @@
+FAIL rw/stage_64/A.claims
+     line 9 expected ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 9 stored   ['8800015-00', '2027-01-16', '00093015001', '30', '1234567890123450', '2027-01-16T12:00:00Z', '64', '64']
+     line 10 expected ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     line 10 stored   ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 11 expected ['8800022-00', '2027-01-23', '00093015001', '30', '1000', '2027-01-23T12:00:00Z', '64', '64']
+     line 11 stored   ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     (5 differing lines)
+FAIL rw/stage_64/A.runs
+     line 2 expected ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '11', '0', '0', '11', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 2 stored   ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '12', '0', '0', '10', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+FAIL rw/stage_64/A.rejected
+     line 2 expected ['64', '1', '2', '8800002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['64', '1', '2', '', 'row could not be stored', '', '']
+     line 3 expected ['64', '2', '1', '8800004-00', 'paid amount is longer than 16 characters', 'paid', '92233720368547758.08']
+     line 3 stored   ['64', '2', '1', '', 'row could not be stored', '', '']
+     line 8 expected ['64', '5', '3', '8800015-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234.50']
+     line 8 stored   ['64', '6', '1', '8800016-00', 'last-changed marker is not a UTC time', 'last_changed', 'NOT-A-TIME-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx']
+     (7 differing lines)
+FAIL rw/stage_65/A.claims
+     line 9 expected ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 9 stored   ['8800015-00', '2027-01-16', '00093015001', '30', '1234567890123450', '2027-01-16T12:00:00Z', '64', '64']
+     line 10 expected ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     line 10 stored   ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 11 expected ['8800022-00', '2027-01-23', '00093015001', '30', '1000', '2027-01-23T12:00:00Z', '64', '64']
+     line 11 stored   ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     (5 differing lines)
+FAIL rw/stage_65/A.runs
+     line 2 expected ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '11', '0', '0', '11', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 2 stored   ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '12', '0', '0', '10', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+FAIL rw/stage_65/A.rejected
+     line 2 expected ['64', '1', '2', '8800002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['64', '1', '2', '', 'row could not be stored', '', '']
+     line 3 expected ['64', '2', '1', '8800004-00', 'paid amount is longer than 16 characters', 'paid', '92233720368547758.08']
+     line 3 stored   ['64', '2', '1', '', 'row could not be stored', '', '']
+     line 8 expected ['64', '5', '3', '8800015-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234.50']
+     line 8 stored   ['64', '6', '1', '8800016-00', 'last-changed marker is not a UTC time', 'last_changed', 'NOT-A-TIME-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx']
+     (7 differing lines)
+FAIL rw/stage_65/B.rejected
+     line 2 expected ['65', '1', '2', '8900002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['65', '1', '2', '', 'row could not be stored', '', '']
+FAIL rw/stage_66/A.claims
+     line 9 expected ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 9 stored   ['8800015-00', '2027-01-16', '00093015001', '30', '1234567890123450', '2027-01-16T12:00:00Z', '64', '64']
+     line 10 expected ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     line 10 stored   ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 11 expected ['8800022-00', '2027-01-23', '00093015001', '30', '1000', '2027-01-23T12:00:00Z', '64', '64']
+     line 11 stored   ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     (5 differing lines)
+FAIL rw/stage_66/A.runs
+     line 2 expected ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '11', '0', '0', '11', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 2 stored   ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '12', '0', '0', '10', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+FAIL rw/stage_66/A.rejected
+     line 2 expected ['64', '1', '2', '8800002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['64', '1', '2', '', 'row could not be stored', '', '']
+     line 3 expected ['64', '2', '1', '8800004-00', 'paid amount is longer than 16 characters', 'paid', '92233720368547758.08']
+     line 3 stored   ['64', '2', '1', '', 'row could not be stored', '', '']
+     line 8 expected ['64', '5', '3', '8800015-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234.50']
+     line 8 stored   ['64', '6', '1', '8800016-00', 'last-changed marker is not a UTC time', 'last_changed', 'NOT-A-TIME-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx']
+     (7 differing lines)
+FAIL rw/stage_66/B.rejected
+     line 2 expected ['65', '1', '2', '8900002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['65', '1', '2', '', 'row could not be stored', '', '']
+FAIL rw/stage_67/A.claims
+     line 9 expected ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 9 stored   ['8800015-00', '2027-01-16', '00093015001', '30', '1234567890123450', '2027-01-16T12:00:00Z', '64', '64']
+     line 10 expected ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     line 10 stored   ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 11 expected ['8800022-00', '2027-01-23', '00093015001', '30', '1000', '2027-01-23T12:00:00Z', '64', '64']
+     line 11 stored   ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     (5 differing lines)
+FAIL rw/stage_67/A.runs
+     line 2 expected ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '11', '0', '0', '11', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 2 stored   ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '12', '0', '0', '10', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 3 expected ['67', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '0', '0', '11', '11', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 3 stored   ['67', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '0', '0', '12', '10', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+FAIL rw/stage_67/A.rejected
+     line 2 expected ['64', '1', '2', '8800002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['64', '1', '2', '', 'row could not be stored', '', '']
+     line 3 expected ['64', '2', '1', '8800004-00', 'paid amount is longer than 16 characters', 'paid', '92233720368547758.08']
+     line 3 stored   ['64', '2', '1', '', 'row could not be stored', '', '']
+     line 8 expected ['64', '5', '3', '8800015-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234.50']
+     line 8 stored   ['64', '6', '1', '8800016-00', 'last-changed marker is not a UTC time', 'last_changed', 'NOT-A-TIME-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx']
+     (18 differing lines)
+FAIL rw/stage_67/B.rejected
+     line 2 expected ['65', '1', '2', '8900002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['65', '1', '2', '', 'row could not be stored', '', '']
+FAIL rw/stage_68/A.claims
+     line 12 expected ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 12 stored   ['8800015-00', '2027-01-16', '00093015001', '30', '1234567890123450', '2027-01-16T12:00:00Z', '64', '64']
+     line 13 expected ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     line 13 stored   ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 14 expected ['8800022-00', '2027-01-23', '00093015001', '30', '1000', '2027-01-23T12:00:00Z', '64', '64']
+     line 14 stored   ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     (5 differing lines)
+FAIL rw/stage_68/A.runs
+     line 2 expected ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '11', '0', '0', '11', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 2 stored   ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '12', '0', '0', '10', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 3 expected ['67', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '0', '0', '11', '11', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 3 stored   ['67', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '0', '0', '12', '10', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+FAIL rw/stage_68/A.rejected
+     line 2 expected ['64', '1', '2', '8800002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['64', '1', '2', '', 'row could not be stored', '', '']
+     line 3 expected ['64', '2', '1', '8800004-00', 'paid amount is longer than 16 characters', 'paid', '92233720368547758.08']
+     line 3 stored   ['64', '2', '1', '', 'row could not be stored', '', '']
+     line 8 expected ['64', '5', '3', '8800015-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234.50']
+     line 8 stored   ['64', '6', '1', '8800016-00', 'last-changed marker is not a UTC time', 'last_changed', 'NOT-A-TIME-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx']
+     (18 differing lines)
+FAIL rw/stage_68/B.rejected
+     line 2 expected ['65', '1', '2', '8900002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['65', '1', '2', '', 'row could not be stored', '', '']
+FAIL rw/stage_69/A.claims
+     line 14 expected ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 14 stored   ['8800015-00', '2027-01-16', '00093015001', '30', '1234567890123450', '2027-01-16T12:00:00Z', '64', '64']
+     line 15 expected ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     line 15 stored   ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 16 expected ['8800022-00', '2027-01-23', '00093015001', '30', '1000', '2027-01-23T12:00:00Z', '64', '64']
+     line 16 stored   ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     (5 differing lines)
+FAIL rw/stage_69/A.runs
+     line 2 expected ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '11', '0', '0', '11', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 2 stored   ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '12', '0', '0', '10', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 3 expected ['67', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '0', '0', '11', '11', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 3 stored   ['67', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '0', '0', '12', '10', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+FAIL rw/stage_69/A.rejected
+     line 2 expected ['64', '1', '2', '8800002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['64', '1', '2', '', 'row could not be stored', '', '']
+     line 3 expected ['64', '2', '1', '8800004-00', 'paid amount is longer than 16 characters', 'paid', '92233720368547758.08']
+     line 3 stored   ['64', '2', '1', '', 'row could not be stored', '', '']
+     line 8 expected ['64', '5', '3', '8800015-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234.50']
+     line 8 stored   ['64', '6', '1', '8800016-00', 'last-changed marker is not a UTC time', 'last_changed', 'NOT-A-TIME-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx']
+     (18 differing lines)
+FAIL rw/stage_69/B.rejected
+     line 2 expected ['65', '1', '2', '8900002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['65', '1', '2', '', 'row could not be stored', '', '']
+FAIL rw/stage_70/A.claims
+     line 20 expected ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 20 stored   ['8800015-00', '2027-01-16', '00093015001', '30', '1234567890123450', '2027-01-16T12:00:00Z', '64', '64']
+     line 21 expected ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     line 21 stored   ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 22 expected ['8800022-00', '2027-01-23', '00093015001', '30', '1000', '2027-01-23T12:00:00Z', '64', '64']
+     line 22 stored   ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     (5 differing lines)
+FAIL rw/stage_70/A.runs
+     line 2 expected ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '11', '0', '0', '11', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 2 stored   ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '12', '0', '0', '10', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 3 expected ['67', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '0', '0', '11', '11', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 3 stored   ['67', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '0', '0', '12', '10', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+FAIL rw/stage_70/A.rejected
+     line 2 expected ['64', '1', '2', '8800002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['64', '1', '2', '', 'row could not be stored', '', '']
+     line 3 expected ['64', '2', '1', '8800004-00', 'paid amount is longer than 16 characters', 'paid', '92233720368547758.08']
+     line 3 stored   ['64', '2', '1', '', 'row could not be stored', '', '']
+     line 8 expected ['64', '5', '3', '8800015-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234.50']
+     line 8 stored   ['64', '6', '1', '8800016-00', 'last-changed marker is not a UTC time', 'last_changed', 'NOT-A-TIME-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx']
+     (18 differing lines)
+FAIL rw/stage_70/B.rejected
+     line 2 expected ['65', '1', '2', '8900002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['65', '1', '2', '', 'row could not be stored', '', '']
+FAIL rw/stage_71/A.claims
+     line 22 expected ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 22 stored   ['8800015-00', '2027-01-16', '00093015001', '30', '1234567890123450', '2027-01-16T12:00:00Z', '64', '64']
+     line 23 expected ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     line 23 stored   ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 24 expected ['8800022-00', '2027-01-23', '00093015001', '30', '1000', '2027-01-23T12:00:00Z', '64', '64']
+     line 24 stored   ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     (5 differing lines)
+FAIL rw/stage_71/A.runs
+     line 2 expected ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '11', '0', '0', '11', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 2 stored   ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '12', '0', '0', '10', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 3 expected ['67', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '0', '0', '11', '11', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 3 stored   ['67', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '0', '0', '12', '10', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+FAIL rw/stage_71/A.rejected
+     line 2 expected ['64', '1', '2', '8800002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['64', '1', '2', '', 'row could not be stored', '', '']
+     line 3 expected ['64', '2', '1', '8800004-00', 'paid amount is longer than 16 characters', 'paid', '92233720368547758.08']
+     line 3 stored   ['64', '2', '1', '', 'row could not be stored', '', '']
+     line 8 expected ['64', '5', '3', '8800015-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234.50']
+     line 8 stored   ['64', '6', '1', '8800016-00', 'last-changed marker is not a UTC time', 'last_changed', 'NOT-A-TIME-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx']
+     (18 differing lines)
+FAIL rw/stage_71/B.rejected
+     line 2 expected ['65', '1', '2', '8900002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['65', '1', '2', '', 'row could not be stored', '', '']
+FAIL rw/stage_72/A.claims
+     line 23 expected ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 23 stored   ['8800015-00', '2027-01-16', '00093015001', '30', '1234567890123450', '2027-01-16T12:00:00Z', '64', '64']
+     line 24 expected ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     line 24 stored   ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 25 expected ['8800022-00', '2027-01-23', '00093015001', '30', '1000', '2027-01-23T12:00:00Z', '64', '64']
+     line 25 stored   ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     (5 differing lines)
+FAIL rw/stage_72/A.runs
+     line 2 expected ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '11', '0', '0', '11', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 2 stored   ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '12', '0', '0', '10', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 3 expected ['67', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '0', '0', '11', '11', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 3 stored   ['67', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '0', '0', '12', '10', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+FAIL rw/stage_72/A.rejected
+     line 2 expected ['64', '1', '2', '8800002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['64', '1', '2', '', 'row could not be stored', '', '']
+     line 3 expected ['64', '2', '1', '8800004-00', 'paid amount is longer than 16 characters', 'paid', '92233720368547758.08']
+     line 3 stored   ['64', '2', '1', '', 'row could not be stored', '', '']
+     line 8 expected ['64', '5', '3', '8800015-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234.50']
+     line 8 stored   ['64', '6', '1', '8800016-00', 'last-changed marker is not a UTC time', 'last_changed', 'NOT-A-TIME-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx']
+     (18 differing lines)
+FAIL rw/stage_72/B.rejected
+     line 2 expected ['65', '1', '2', '8900002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['65', '1', '2', '', 'row could not be stored', '', '']
+FAIL rw/stage_73/A.claims
+     line 23 expected ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 23 stored   ['8800015-00', '2027-01-16', '00093015001', '30', '1234567890123450', '2027-01-16T12:00:00Z', '64', '64']
+     line 24 expected ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     line 24 stored   ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 25 expected ['8800022-00', '2027-01-23', '00093015001', '30', '1000', '2027-01-23T12:00:00Z', '64', '64']
+     line 25 stored   ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     (5 differing lines)
+FAIL rw/stage_73/A.runs
+     line 2 expected ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '11', '0', '0', '11', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 2 stored   ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '12', '0', '0', '10', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 3 expected ['67', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '0', '0', '11', '11', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 3 stored   ['67', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '0', '0', '12', '10', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+FAIL rw/stage_73/A.rejected
+     line 2 expected ['64', '1', '2', '8800002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['64', '1', '2', '', 'row could not be stored', '', '']
+     line 3 expected ['64', '2', '1', '8800004-00', 'paid amount is longer than 16 characters', 'paid', '92233720368547758.08']
+     line 3 stored   ['64', '2', '1', '', 'row could not be stored', '', '']
+     line 8 expected ['64', '5', '3', '8800015-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234.50']
+     line 8 stored   ['64', '6', '1', '8800016-00', 'last-changed marker is not a UTC time', 'last_changed', 'NOT-A-TIME-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx']
+     (18 differing lines)
+FAIL rw/stage_73/B.rejected
+     line 2 expected ['65', '1', '2', '8900002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['65', '1', '2', '', 'row could not be stored', '', '']
+FAIL rw/stage_74/A.claims
+     line 23 expected ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 23 stored   ['8800015-00', '2027-01-16', '00093015001', '30', '1234567890123450', '2027-01-16T12:00:00Z', '64', '64']
+     line 24 expected ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     line 24 stored   ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 25 expected ['8800022-00', '2027-01-23', '00093015001', '30', '1000', '2027-01-23T12:00:00Z', '64', '64']
+     line 25 stored   ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     (5 differing lines)
+FAIL rw/stage_74/A.runs
+     line 2 expected ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '11', '0', '0', '11', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 2 stored   ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '12', '0', '0', '10', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 3 expected ['67', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '0', '0', '11', '11', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 3 stored   ['67', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '0', '0', '12', '10', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+FAIL rw/stage_74/A.rejected
+     line 2 expected ['64', '1', '2', '8800002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['64', '1', '2', '', 'row could not be stored', '', '']
+     line 3 expected ['64', '2', '1', '8800004-00', 'paid amount is longer than 16 characters', 'paid', '92233720368547758.08']
+     line 3 stored   ['64', '2', '1', '', 'row could not be stored', '', '']
+     line 8 expected ['64', '5', '3', '8800015-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234.50']
+     line 8 stored   ['64', '6', '1', '8800016-00', 'last-changed marker is not a UTC time', 'last_changed', 'NOT-A-TIME-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx']
+     (18 differing lines)
+FAIL rw/stage_74/B.rejected
+     line 2 expected ['65', '1', '2', '8900002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['65', '1', '2', '', 'row could not be stored', '', '']
+FAIL rw/stage_75/A.claims
+     line 23 expected ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 23 stored   ['8800015-00', '2027-01-16', '00093015001', '30', '1234567890123450', '2027-01-16T12:00:00Z', '64', '64']
+     line 24 expected ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     line 24 stored   ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 25 expected ['8800022-00', '2027-01-23', '00093015001', '30', '1000', '2027-01-23T12:00:00Z', '64', '64']
+     line 25 stored   ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     (5 differing lines)
+FAIL rw/stage_75/A.runs
+     line 2 expected ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '11', '0', '0', '11', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 2 stored   ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '12', '0', '0', '10', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 3 expected ['67', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '0', '0', '11', '11', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 3 stored   ['67', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '0', '0', '12', '10', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+FAIL rw/stage_75/A.rejected
+     line 2 expected ['64', '1', '2', '8800002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['64', '1', '2', '', 'row could not be stored', '', '']
+     line 3 expected ['64', '2', '1', '8800004-00', 'paid amount is longer than 16 characters', 'paid', '92233720368547758.08']
+     line 3 stored   ['64', '2', '1', '', 'row could not be stored', '', '']
+     line 8 expected ['64', '5', '3', '8800015-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234.50']
+     line 8 stored   ['64', '6', '1', '8800016-00', 'last-changed marker is not a UTC time', 'last_changed', 'NOT-A-TIME-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx']
+     (18 differing lines)
+FAIL rw/stage_75/B.rejected
+     line 2 expected ['65', '1', '2', '8900002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['65', '1', '2', '', 'row could not be stored', '', '']
+FAIL rw/stage_76/A.claims
+     line 23 expected ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 23 stored   ['8800015-00', '2027-01-16', '00093015001', '30', '1234567890123450', '2027-01-16T12:00:00Z', '64', '64']
+     line 24 expected ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     line 24 stored   ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 25 expected ['8800022-00', '2027-01-23', '00093015001', '30', '1000', '2027-01-23T12:00:00Z', '64', '64']
+     line 25 stored   ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     (5 differing lines)
+FAIL rw/stage_76/A.runs
+     line 2 expected ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '11', '0', '0', '11', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 2 stored   ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '12', '0', '0', '10', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 3 expected ['67', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '0', '0', '11', '11', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 3 stored   ['67', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '0', '0', '12', '10', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+FAIL rw/stage_76/A.rejected
+     line 2 expected ['64', '1', '2', '8800002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['64', '1', '2', '', 'row could not be stored', '', '']
+     line 3 expected ['64', '2', '1', '8800004-00', 'paid amount is longer than 16 characters', 'paid', '92233720368547758.08']
+     line 3 stored   ['64', '2', '1', '', 'row could not be stored', '', '']
+     line 8 expected ['64', '5', '3', '8800015-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234.50']
+     line 8 stored   ['64', '6', '1', '8800016-00', 'last-changed marker is not a UTC time', 'last_changed', 'NOT-A-TIME-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx']
+     (18 differing lines)
+FAIL rw/stage_76/B.rejected
+     line 2 expected ['65', '1', '2', '8900002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['65', '1', '2', '', 'row could not be stored', '', '']
+FAIL rw/stage_77/A.claims
+     line 23 expected ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 23 stored   ['8800015-00', '2027-01-16', '00093015001', '30', '1234567890123450', '2027-01-16T12:00:00Z', '64', '64']
+     line 24 expected ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     line 24 stored   ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 25 expected ['8800022-00', '2027-01-23', '00093015001', '30', '1000', '2027-01-23T12:00:00Z', '64', '64']
+     line 25 stored   ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     (5 differing lines)
+FAIL rw/stage_77/A.runs
+     line 2 expected ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '11', '0', '0', '11', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 2 stored   ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '12', '0', '0', '10', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 3 expected ['67', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '0', '0', '11', '11', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 3 stored   ['67', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '0', '0', '12', '10', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+FAIL rw/stage_77/A.rejected
+     line 2 expected ['64', '1', '2', '8800002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['64', '1', '2', '', 'row could not be stored', '', '']
+     line 3 expected ['64', '2', '1', '8800004-00', 'paid amount is longer than 16 characters', 'paid', '92233720368547758.08']
+     line 3 stored   ['64', '2', '1', '', 'row could not be stored', '', '']
+     line 8 expected ['64', '5', '3', '8800015-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234.50']
+     line 8 stored   ['64', '6', '1', '8800016-00', 'last-changed marker is not a UTC time', 'last_changed', 'NOT-A-TIME-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx']
+     (18 differing lines)
+FAIL rw/stage_77/B.rejected
+     line 2 expected ['65', '1', '2', '8900002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['65', '1', '2', '', 'row could not be stored', '', '']
+FAIL rw/stage_79/A.claims
+     line 24 expected ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 24 stored   ['8800015-00', '2027-01-16', '00093015001', '30', '1234567890123450', '2027-01-16T12:00:00Z', '64', '64']
+     line 25 expected ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     line 25 stored   ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 26 expected ['8800022-00', '2027-01-23', '00093015001', '30', '1000', '2027-01-23T12:00:00Z', '64', '64']
+     line 26 stored   ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     (5 differing lines)
+FAIL rw/stage_79/A.runs
+     line 2 expected ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '11', '0', '0', '11', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 2 stored   ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '12', '0', '0', '10', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 3 expected ['67', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '0', '0', '11', '11', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 3 stored   ['67', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '0', '0', '12', '10', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+FAIL rw/stage_79/A.rejected
+     line 2 expected ['64', '1', '2', '8800002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['64', '1', '2', '', 'row could not be stored', '', '']
+     line 3 expected ['64', '2', '1', '8800004-00', 'paid amount is longer than 16 characters', 'paid', '92233720368547758.08']
+     line 3 stored   ['64', '2', '1', '', 'row could not be stored', '', '']
+     line 8 expected ['64', '5', '3', '8800015-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234.50']
+     line 8 stored   ['64', '6', '1', '8800016-00', 'last-changed marker is not a UTC time', 'last_changed', 'NOT-A-TIME-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx']
+     (18 differing lines)
+FAIL rw/stage_79/B.rejected
+     line 2 expected ['65', '1', '2', '8900002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['65', '1', '2', '', 'row could not be stored', '', '']
+FAIL rw/stage_80/A.claims
+     line 24 expected ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 24 stored   ['8800015-00', '2027-01-16', '00093015001', '30', '1234567890123450', '2027-01-16T12:00:00Z', '64', '64']
+     line 25 expected ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     line 25 stored   ['8800019-00', '2027-01-20', '00093015001', '30', '1000', '2027-01-20T12:00:00Z', '64', '64']
+     line 26 expected ['8800022-00', '2027-01-23', '00093015001', '30', '1000', '2027-01-23T12:00:00Z', '64', '64']
+     line 26 stored   ['8800021-00', '2027-01-22', '00093015001', '30', '1000', '2027-01-22T12:00:00Z', '64', '64']
+     (5 differing lines)
+FAIL rw/stage_80/A.runs
+     line 2 expected ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '11', '0', '0', '11', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 2 stored   ['64', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '12', '0', '0', '10', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 3 expected ['67', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '0', '0', '11', '11', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+     line 3 stored   ['67', '2027-01-01', '2027-01-31', '1', '', '8', '8', '8', '22', '0', '0', '12', '10', '0', 'note=1', 't', 'succeeded', 'reached the last page']
+FAIL rw/stage_80/A.rejected
+     line 2 expected ['64', '1', '2', '8800002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['64', '1', '2', '', 'row could not be stored', '', '']
+     line 3 expected ['64', '2', '1', '8800004-00', 'paid amount is longer than 16 characters', 'paid', '92233720368547758.08']
+     line 3 stored   ['64', '2', '1', '', 'row could not be stored', '', '']
+     line 8 expected ['64', '5', '3', '8800015-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234.50']
+     line 8 stored   ['64', '6', '1', '8800016-00', 'last-changed marker is not a UTC time', 'last_changed', 'NOT-A-TIME-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx']
+     (18 differing lines)
+FAIL rw/stage_80/B.rejected
+     line 2 expected ['65', '1', '2', '8900002-00', 'paid amount is longer than 16 characters', 'paid', '12345678901234567890']
+     line 2 stored   ['65', '1', '2', '', 'row could not be stored', '', '']
+first part (unchanged):  checks: 804   passed: 804   failed: 0   values compared: 57197
+rework part (new):       checks: 288   passed: 225   failed: 63   values compared: 9164
+checks: 1092   passed: 1029   failed: 63   values compared: 66361
+CHECK-EXPECTATIONS: FAIL

@@ -1,0 +1,263 @@
+control: dataset g1_v1, faults []
+GET /claims store A dataset g1_v1 page 1: 200, 3 rows
+GET /claims store A dataset g1_v1 page 2: 200, 3 rows
+GET /claims store A dataset g1_v1 page 3: 200, 2 rows
+control: dataset g1_v1, faults []
+GET /claims store B dataset g1_v1 page 1: 200, 3 rows
+GET /claims store B dataset g1_v1 page 2: 200, 1 rows
+control: dataset g1_v1, faults []
+GET /claims store A dataset g1_v1 page 1: 200, 3 rows
+GET /claims store A dataset g1_v1 page 2: 200, 3 rows
+GET /claims store A dataset g1_v1 page 3: 200, 2 rows
+control: dataset g1_v1, faults []
+GET /claims store B dataset g1_v1 page 1: 200, 3 rows
+GET /claims store B dataset g1_v1 page 2: 200, 1 rows
+control: dataset g1_v1, faults []
+GET /claims store A dataset g1_v1 page 1: 200, 3 rows
+GET /claims store A dataset g1_v1 page 2: 200, 1 rows
+control: dataset g1_v1, faults []
+GET /claims store B dataset g1_v1 page 1: 200, 3 rows
+GET /claims store B dataset g1_v1 page 2: 200, 0 rows
+control: dataset g1_v2, faults []
+GET /claims store A dataset g1_v2 page 1: 200, 3 rows
+GET /claims store A dataset g1_v2 page 2: 200, 3 rows
+GET /claims store A dataset g1_v2 page 3: 200, 2 rows
+control: dataset g1_v3, faults []
+GET /claims store A dataset g1_v3 page 1: 200, 3 rows
+GET /claims store A dataset g1_v3 page 2: 200, 3 rows
+GET /claims store A dataset g1_v3 page 3: 200, 2 rows
+control: dataset g1_v1, faults []
+GET /claims store A dataset g1_v1 page 1: 200, 3 rows
+GET /claims store A dataset g1_v1 page 2: 200, 3 rows
+GET /claims store A dataset g1_v1 page 3: 200, 2 rows
+control: dataset g1_v4, faults []
+GET /claims store A dataset g1_v4 page 1: 200, 3 rows
+GET /claims store A dataset g1_v4 page 2: 200, 3 rows
+GET /claims store A dataset g1_v4 page 3: 200, 2 rows
+control: dataset g1_v5, faults []
+GET /claims store A dataset g1_v5 page 1: 200, 3 rows
+GET /claims store A dataset g1_v5 page 2: 200, 3 rows
+GET /claims store A dataset g1_v5 page 3: 200, 2 rows
+control: dataset g1_v6, faults []
+GET /claims store A dataset g1_v6 page 1: 200, 3 rows
+GET /claims store A dataset g1_v6 page 2: 200, 3 rows
+GET /claims store A dataset g1_v6 page 3: 200, 1 rows
+control: dataset g1_v6, faults []
+GET /claims store B dataset g1_v6 page 1: 200, 3 rows
+GET /claims store B dataset g1_v6 page 2: 200, 1 rows
+control: dataset g1_v1, faults []
+GET /claims store B dataset g1_v1 page 1: 200, 3 rows
+GET /claims store B dataset g1_v1 page 2: 200, 1 rows
+control: dataset g2_bad, faults []
+GET /claims store A dataset g2_bad page 1: 200, 3 rows
+GET /claims store A dataset g2_bad page 2: 200, 3 rows
+GET /claims store A dataset g2_bad page 3: 200, 3 rows
+GET /claims store A dataset g2_bad page 4: 200, 3 rows
+GET /claims store A dataset g2_bad page 5: 200, 1 rows
+control: dataset g2_bad, faults []
+GET /claims store A dataset g2_bad page 1: 200, 3 rows
+GET /claims store A dataset g2_bad page 2: 200, 3 rows
+GET /claims store A dataset g2_bad page 3: 200, 3 rows
+GET /claims store A dataset g2_bad page 4: 200, 3 rows
+GET /claims store A dataset g2_bad page 5: 200, 1 rows
+control: dataset g2_bad, faults []
+GET /claims store B dataset g2_bad page 1: 200, 3 rows
+GET /claims store B dataset g2_bad page 2: 200, 1 rows
+control: dataset g3, faults [{"type": "feed_error", "store": "A", "page": 2}]
+GET /claims store A dataset g3 page 1: 200, 3 rows
+GET /claims store A page 2: 500 (instructed)
+control: dataset g3, faults []
+GET /claims store A dataset g3 page 2: 200, 3 rows
+GET /claims store A dataset g3 page 3: 200, 2 rows
+control: dataset g3, faults []
+GET /claims store A dataset g3 page 1: 200, 3 rows
+GET /claims store A dataset g3 page 2: 200, 3 rows
+control: dataset g3, faults []
+GET /claims store A dataset g3 page 2: 200, 3 rows
+GET /claims store A dataset g3 page 3: 200, 2 rows
+control: dataset g3, faults []
+GET /claims store A dataset g3 page 1: 200, 3 rows
+GET /claims store A dataset g3 page 2: 200, 3 rows
+control: dataset g3, faults []
+GET /claims store A dataset g3 page 2: 200, 3 rows
+GET /claims store A dataset g3 page 3: 200, 2 rows
+control: dataset g3, faults [{"type": "cut_short", "store": "A", "page": 2}]
+GET /claims store A dataset g3 page 1: 200, 3 rows
+GET /claims store A dataset g3 page 2: 200, 3 rows (cut short, instructed)
+control: dataset g3, faults []
+GET /claims store A dataset g3 page 2: 200, 3 rows
+GET /claims store A dataset g3 page 3: 200, 2 rows
+control: dataset g3, faults [{"type": "feed_error", "store": "B", "page": 2}]
+GET /claims store B dataset g3 page 1: 200, 3 rows
+GET /claims store B page 2: 500 (instructed)
+control: dataset g3, faults []
+GET /claims store B dataset g3 page 2: 200, 3 rows
+GET /claims store B dataset g3 page 3: 200, 1 rows
+control: dataset g3, faults []
+GET /claims store B dataset g3 page 1: 200, 3 rows
+GET /claims store B dataset g3 page 2: 200, 3 rows
+control: dataset g3, faults []
+GET /claims store B dataset g3 page 2: 200, 3 rows
+GET /claims store B dataset g3 page 3: 200, 1 rows
+control: dataset g3, faults []
+GET /claims store B dataset g3 page 1: 200, 3 rows
+GET /claims store B dataset g3 page 2: 200, 3 rows
+control: dataset g3, faults []
+GET /claims store B dataset g3 page 2: 200, 3 rows
+GET /claims store B dataset g3 page 3: 200, 1 rows
+control: dataset g3, faults [{"type": "cut_short", "store": "B", "page": 2}]
+GET /claims store B dataset g3 page 1: 200, 3 rows
+GET /claims store B dataset g3 page 2: 200, 3 rows (cut short, instructed)
+control: dataset g3, faults []
+GET /claims store B dataset g3 page 2: 200, 3 rows
+GET /claims store B dataset g3 page 3: 200, 1 rows
+control: dataset g4_before, faults [{"type": "shift_after", "store": "A", "page": 1, "dataset": "g4_after"}]
+GET /claims store A dataset g4_before page 1: 200, 3 rows
+GET /claims store A dataset g4_after page 2: 200, 3 rows
+GET /claims store A dataset g4_after page 3: 200, 2 rows
+control: dataset g4_after, faults []
+GET /claims store A dataset g4_after page 1: 200, 3 rows
+GET /claims store A dataset g4_after page 2: 200, 3 rows
+GET /claims store A dataset g4_after page 3: 200, 2 rows
+control: dataset g4_before, faults [{"type": "shift_after", "store": "B", "page": 1, "dataset": "g4_after"}]
+GET /claims store B dataset g4_before page 1: 200, 3 rows
+GET /claims store B dataset g4_after page 2: 200, 3 rows
+GET /claims store B dataset g4_after page 3: 200, 1 rows
+control: dataset g4_after, faults []
+GET /claims store B dataset g4_after page 1: 200, 3 rows
+GET /claims store B dataset g4_after page 2: 200, 3 rows
+GET /claims store B dataset g4_after page 3: 200, 1 rows
+control: dataset g6_bad, faults []
+GET /claims store A dataset g6_bad page 1: 200, 3 rows
+GET /claims store A dataset g6_bad page 2: 200, 3 rows
+control: dataset g6_bad, faults []
+GET /claims store A dataset g6_bad page 2: 200, 3 rows
+control: dataset g6_good, faults []
+GET /claims store A dataset g6_good page 2: 200, 3 rows
+GET /claims store A dataset g6_good page 3: 200, 2 rows
+control: dataset g6_bad, faults []
+GET /claims store A dataset g6_bad page 1: 200, 3 rows
+control: dataset g6_bad, faults []
+GET /claims store A dataset g6_bad page 1: 200, 2 rows
+control: dataset g6_bad, faults []
+GET /claims store B dataset g6_bad page 1: 200, 3 rows
+GET /claims store B dataset g6_bad page 2: 200, 1 rows
+control: dataset g6_good, faults []
+GET /claims store B dataset g6_good page 2: 200, 1 rows
+control: dataset g7_probe, faults []
+GET /claims store A dataset g7_probe page 1: 200, 1 rows
+GET /claims store A dataset g7_probe page 2: 200, 1 rows
+control: dataset g7_probe, faults []
+GET /claims store B dataset g7_probe page 1: 200, 1 rows
+GET /claims store B dataset g7_probe page 2: 200, 1 rows
+control: dataset g5, faults []
+GET /claims store B dataset g5 page 1: 200, 3 rows
+GET /claims store A dataset g5 page 1: 200, 3 rows
+GET /claims store A dataset g5 page 1: 200, 3 rows
+GET /claims store B dataset g5 page 2: 200, 3 rows
+GET /claims store A dataset g5 page 2: 200, 3 rows
+GET /claims store B dataset g5 page 3: 200, 0 rows
+GET /claims store A dataset g5 page 2: 200, 3 rows
+GET /claims store A dataset g5 page 3: 200, 3 rows
+GET /claims store A dataset g5 page 3: 200, 3 rows
+GET /claims store A dataset g5 page 4: 200, 0 rows
+GET /claims store A dataset g5 page 4: 200, 0 rows
+GET /claims store B dataset g5 page 1: 200, 3 rows
+GET /claims store A dataset g5 page 1: 200, 3 rows
+GET /claims store A dataset g5 page 2: 200, 3 rows
+GET /claims store B dataset g5 page 2: 200, 3 rows
+GET /claims store A dataset g5 page 1: 200, 3 rows
+GET /claims store B dataset g5 page 3: 200, 0 rows
+GET /claims store A dataset g5 page 3: 200, 3 rows
+GET /claims store A dataset g5 page 2: 200, 3 rows
+GET /claims store A dataset g5 page 4: 200, 0 rows
+GET /claims store A dataset g5 page 3: 200, 3 rows
+GET /claims store A dataset g5 page 4: 200, 0 rows
+GET /claims store A dataset g5 page 1: 200, 3 rows
+GET /claims store A dataset g5 page 1: 200, 3 rows
+GET /claims store A dataset g5 page 2: 200, 3 rows
+GET /claims store A dataset g5 page 3: 200, 3 rows
+GET /claims store A dataset g5 page 2: 200, 3 rows
+GET /claims store A dataset g5 page 4: 200, 0 rows
+GET /claims store B dataset g5 page 1: 200, 3 rows
+GET /claims store A dataset g5 page 3: 200, 3 rows
+GET /claims store A dataset g5 page 4: 200, 0 rows
+GET /claims store B dataset g5 page 2: 200, 3 rows
+GET /claims store B dataset g5 page 3: 200, 0 rows
+GET /claims store A dataset g5 page 1: 200, 3 rows
+GET /claims store B dataset g5 page 1: 200, 3 rows
+GET /claims store A dataset g5 page 2: 200, 3 rows
+GET /claims store A dataset g5 page 1: 200, 3 rows
+GET /claims store A dataset g5 page 3: 200, 3 rows
+GET /claims store B dataset g5 page 2: 200, 3 rows
+GET /claims store A dataset g5 page 2: 200, 3 rows
+GET /claims store A dataset g5 page 4: 200, 0 rows
+GET /claims store B dataset g5 page 3: 200, 0 rows
+GET /claims store A dataset g5 page 3: 200, 3 rows
+GET /claims store A dataset g5 page 4: 200, 0 rows
+GET /claims store A dataset g5 page 1: 200, 3 rows
+GET /claims store A dataset g5 page 1: 200, 3 rows
+GET /claims store B dataset g5 page 1: 200, 3 rows
+GET /claims store A dataset g5 page 2: 200, 3 rows
+GET /claims store A dataset g5 page 2: 200, 3 rows
+GET /claims store B dataset g5 page 2: 200, 3 rows
+GET /claims store A dataset g5 page 3: 200, 3 rows
+GET /claims store A dataset g5 page 3: 200, 3 rows
+GET /claims store B dataset g5 page 3: 200, 0 rows
+GET /claims store A dataset g5 page 4: 200, 0 rows
+GET /claims store A dataset g5 page 4: 200, 0 rows
+control: dataset g8_limits, faults []
+GET /claims store A dataset g8_limits page 1: 200, 3 rows
+GET /claims store A dataset g8_limits page 2: 200, 3 rows
+GET /claims store A dataset g8_limits page 3: 200, 3 rows
+GET /claims store A dataset g8_limits page 4: 200, 3 rows
+GET /claims store A dataset g8_limits page 5: 200, 3 rows
+GET /claims store A dataset g8_limits page 6: 200, 3 rows
+GET /claims store A dataset g8_limits page 7: 200, 3 rows
+GET /claims store A dataset g8_limits page 8: 200, 1 rows
+control: dataset g8_limits, faults []
+GET /claims store B dataset g8_limits page 1: 200, 3 rows
+GET /claims store B dataset g8_limits page 2: 200, 3 rows
+control: dataset g8_limits, faults []
+GET /claims store B dataset g8_limits page 2: 200, 3 rows
+GET /claims store B dataset g8_limits page 3: 200, 1 rows
+control: dataset g8_limits, faults []
+GET /claims store A dataset g8_limits page 1: 200, 3 rows
+GET /claims store A dataset g8_limits page 2: 200, 3 rows
+GET /claims store A dataset g8_limits page 3: 200, 3 rows
+GET /claims store A dataset g8_limits page 4: 200, 3 rows
+GET /claims store A dataset g8_limits page 5: 200, 3 rows
+GET /claims store A dataset g8_limits page 6: 200, 3 rows
+GET /claims store A dataset g8_limits page 7: 200, 3 rows
+GET /claims store A dataset g8_limits page 8: 200, 1 rows
+control: dataset g11_plain, faults []
+GET /claims store A dataset g11_plain page 1: 200, 3 rows
+GET /claims store A dataset g11_plain page 2: 200, 2 rows
+control: dataset g11_plain, faults []
+GET /claims store A dataset g11_plain page 2: 200, 2 rows
+control: dataset g9_before, faults []
+GET /claims store A dataset g9_before page 1: 200, 3 rows
+GET /claims store A dataset g9_before page 2: 200, 3 rows
+GET /claims store A dataset g9_before page 3: 200, 3 rows
+control: dataset g9_after, faults []
+GET /claims store A dataset g9_after page 3: 200, 2 rows
+control: dataset g9_after, faults []
+GET /claims store A dataset g9_after page 1: 200, 3 rows
+GET /claims store A dataset g9_after page 2: 200, 3 rows
+GET /claims store A dataset g9_after page 3: 200, 2 rows
+control: dataset g9_before, faults []
+GET /claims store B dataset g9_before page 1: 200, 3 rows
+GET /claims store B dataset g9_before page 2: 200, 3 rows
+GET /claims store B dataset g9_before page 3: 200, 3 rows
+control: dataset g9_after, faults []
+GET /claims store B dataset g9_after page 3: 200, 2 rows
+control: dataset g9_after, faults []
+GET /claims store B dataset g9_after page 1: 200, 3 rows
+GET /claims store B dataset g9_after page 2: 200, 3 rows
+GET /claims store B dataset g9_after page 3: 200, 2 rows
+control: dataset g10_attack, faults []
+GET /claims store B dataset g10_attack page 1: 200, 1 rows
+control: dataset g10_attack, faults []
+GET /claims store B dataset g10_attack page 1: 200, 1 rows
+control: dataset g10_attack, faults []
+GET /claims store B dataset g10_attack page 1: 200, 1 rows

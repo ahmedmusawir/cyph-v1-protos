@@ -1,0 +1,4 @@
+89c89
+<          e.expected - p.paid_operand AS owed
+---
+>          GREATEST(e.expected - p.paid_operand, 0) /* MUTATION MUT-CLAMP-OWED-01 */ AS owed

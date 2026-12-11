@@ -1,0 +1,6 @@
+port is the standard https port: yes
+host is written as a name, not a number: yes
+host name has a dot and no space: yes
+proxy variables set in this environment: none
+name lookup: ok, 1 address(es), IPv4, private or loopback: no
+TCP connect (IPv4): FAILED (TimeoutError)

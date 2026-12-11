@@ -1,0 +1,2 @@
+case_id,vector_id,origin,field,grade_mode,expected_value,row_value,set_value,row_verdict,set_verdict,observed_vs_reference,open_dependency,source_ref
+V-13b#priced-path,V-13b,original,owed,GRADED,-3.76,0,0,FAIL,FAIL,,,L4 V-13b; QA RW-1: 36.24 - 40.00 with the supplied operand; signed and never clamped

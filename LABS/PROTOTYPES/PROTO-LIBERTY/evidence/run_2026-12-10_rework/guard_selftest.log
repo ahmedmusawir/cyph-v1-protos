@@ -1,0 +1,29 @@
+the prototype database by name                   allowed  -> PASS
+the live database, asked for as live             allowed  -> PASS
+the live database, not asked for as live         refused  -> PASS
+the Part A database, asked for as live           refused  -> PASS
+cyph_proto_math_vectors                          refused  -> PASS
+cyph_proto_refdata                               refused  -> PASS
+cyph_proto_email                                 refused  -> PASS
+cyph_proto_email, asked for as live              refused  -> PASS
+the postgres maintenance database                refused  -> PASS
+a product-like database name                     refused  -> PASS
+Db() built for another database                  refused  -> PASS
+Db() built for cyph_proto_email                  refused  -> PASS
+an unknown role class                            refused  -> PASS
+endpoint 127.0.0.1                               allowed  -> PASS
+endpoint localhost (a name)                      refused  -> PASS
+endpoint ::1                                     refused  -> PASS
+endpoint on the local network                    refused  -> PASS
+endpoint a remote host name                      refused  -> PASS
+endpoint a socket directory                      refused  -> PASS
+endpoint port not a number                       refused  -> PASS
+identity as expected                             allowed  -> PASS
+identity: server says another database           refused  -> PASS
+identity: server says cyph_proto_refdata         refused  -> PASS
+identity: the role is a superuser                refused  -> PASS
+identity: the role bypasses row security         refused  -> PASS
+identity: another role                           refused  -> PASS
+identity: a non-local server address             refused  -> PASS
+identity: another port                           refused  -> PASS
+DB-GUARD-SELFTEST: PASS (28 cases)

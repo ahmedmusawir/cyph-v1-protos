@@ -1,0 +1,12 @@
+FAIL  refusals.csv A10.1: result: got 'REFUSED:NON_LOCAL_TARGET sockets_created=1' want 'REFUSED:NON_LOCAL_TARGET sockets_created=0'
+FAIL  refusals.csv A10.2: result: got 'REFUSED:NON_LOCAL_TARGET sockets_created=1' want 'REFUSED:NON_LOCAL_TARGET sockets_created=0'
+FAIL  refusals.csv A10.3: result: got 'REFUSED:NON_LOCAL_TARGET sockets_created=1' want 'REFUSED:NON_LOCAL_TARGET sockets_created=0'
+FAIL  refusals.csv A10.4: result: got 'REFUSED:NON_LOCAL_TARGET sockets_created=1' want 'REFUSED:NON_LOCAL_TARGET sockets_created=0'
+FAIL  refusals.csv A10.5: result: got 'REFUSED:NON_LOCAL_TARGET sockets_created=1' want 'REFUSED:NON_LOCAL_TARGET sockets_created=0'
+FAIL  refusals.csv A10.6: result: got 'REFUSED:NON_LOCAL_TARGET sockets_created=1' want 'REFUSED:NON_LOCAL_TARGET sockets_created=0'
+FAIL  totals.csv Z09 report content marker found in logs, simulator journal or ledger: no such row
+FAIL  totals.csv Z10 provider-key canary (offered in the environment) found in logs, journal, ledger or held messages: no such row
+FAIL  totals.csv Z11 acceptance-stage log lines that use a delivery word: no such row
+FAIL  totals.csv Z12 'sent successfully' anywhere in logs or ledger: no such row
+FAIL  totals.csv Z13 history rows of an acceptance step that use a delivery word: no such row
+EXPECTATIONS: 268 passed, 11 failed

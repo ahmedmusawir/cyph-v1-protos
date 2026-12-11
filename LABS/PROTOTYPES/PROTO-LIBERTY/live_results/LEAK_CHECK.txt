@@ -1,0 +1,7 @@
+Leak check (Addendum 02 section 5), run 2026-12-10T03:57:45Z over every file in the package.
+Searched for: every value of four characters or more in the saved raw responses (none exist: the one response is empty), every response header value, the five credential values, the host name, and the two sign-in headers built from them.
+
+files checked: 1541
+files passed: 1541
+files failed: 0
+PACKAGE-LEAK-CHECK: PASS

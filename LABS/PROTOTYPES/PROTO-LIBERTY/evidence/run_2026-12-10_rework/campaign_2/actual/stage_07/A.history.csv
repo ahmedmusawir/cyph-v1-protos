@@ -1,0 +1,2 @@
+claim_id,fill_date,drug_code,quantity,paid_cents,last_changed,stored_by_run,replaced_by_run
+2112702-00,2025-01-05,00378395105,2.5,1,2025-01-06T09:00:00Z,1,7

@@ -1,0 +1,56 @@
+what,where,hits
+the forged claim identifier,every file this campaign wrote,0
+the forged claim identifier,the database server log,0
+the forged claim identifier,"all four tables, every column, as reader_a",0
+the forged claim identifier,"all four tables, every column, as reader_b",0
+the forged claim identifier,"CONTROL: the file it comes from, where it must be found",found
+"the whole over-long quantity (store A, 200 characters)",every file this campaign wrote,0
+"the whole over-long quantity (store A, 200 characters)",the database server log,0
+"the whole over-long quantity (store A, 200 characters)","all four tables, every column, as reader_a",0
+"the whole over-long quantity (store A, 200 characters)","all four tables, every column, as reader_b",0
+"the whole over-long quantity (store A, 200 characters)","CONTROL: the file it comes from, where it must be found",found
+the end of the over-long quantity (store A),every file this campaign wrote,0
+the end of the over-long quantity (store A),the database server log,0
+the end of the over-long quantity (store A),"all four tables, every column, as reader_a",0
+the end of the over-long quantity (store A),"all four tables, every column, as reader_b",0
+the end of the over-long quantity (store A),"CONTROL: the file it comes from, where it must be found",found
+"the whole over-long claim_id (store A, 65 characters)",every file this campaign wrote,0
+"the whole over-long claim_id (store A, 65 characters)",the database server log,0
+"the whole over-long claim_id (store A, 65 characters)","all four tables, every column, as reader_a",0
+"the whole over-long claim_id (store A, 65 characters)","all four tables, every column, as reader_b",0
+"the whole over-long claim_id (store A, 65 characters)","CONTROL: the file it comes from, where it must be found",found
+"the whole over-long last_changed (store A, 100 characters)",every file this campaign wrote,0
+"the whole over-long last_changed (store A, 100 characters)",the database server log,0
+"the whole over-long last_changed (store A, 100 characters)","all four tables, every column, as reader_a",0
+"the whole over-long last_changed (store A, 100 characters)","all four tables, every column, as reader_b",0
+"the whole over-long last_changed (store A, 100 characters)","CONTROL: the file it comes from, where it must be found",found
+the end of the over-long last_changed (store A),every file this campaign wrote,0
+the end of the over-long last_changed (store A),the database server log,0
+the end of the over-long last_changed (store A),"all four tables, every column, as reader_a",0
+the end of the over-long last_changed (store A),"all four tables, every column, as reader_b",0
+the end of the over-long last_changed (store A),"CONTROL: the file it comes from, where it must be found",found
+"the whole over-long fill_date (store A, 100 characters)",every file this campaign wrote,0
+"the whole over-long fill_date (store A, 100 characters)",the database server log,0
+"the whole over-long fill_date (store A, 100 characters)","all four tables, every column, as reader_a",0
+"the whole over-long fill_date (store A, 100 characters)","all four tables, every column, as reader_b",0
+"the whole over-long fill_date (store A, 100 characters)","CONTROL: the file it comes from, where it must be found",found
+the end of the over-long fill_date (store A),every file this campaign wrote,0
+the end of the over-long fill_date (store A),the database server log,0
+the end of the over-long fill_date (store A),"all four tables, every column, as reader_a",0
+the end of the over-long fill_date (store A),"all four tables, every column, as reader_b",0
+the end of the over-long fill_date (store A),"CONTROL: the file it comes from, where it must be found",found
+the end of the extra field value (store A),every file this campaign wrote,0
+the end of the extra field value (store A),the database server log,0
+the end of the extra field value (store A),"all four tables, every column, as reader_a",0
+the end of the extra field value (store A),"all four tables, every column, as reader_b",0
+the end of the extra field value (store A),"CONTROL: the file it comes from, where it must be found",found
+"the whole over-long quantity (store B, 200 characters)",every file this campaign wrote,0
+"the whole over-long quantity (store B, 200 characters)",the database server log,0
+"the whole over-long quantity (store B, 200 characters)","all four tables, every column, as reader_a",0
+"the whole over-long quantity (store B, 200 characters)","all four tables, every column, as reader_b",0
+"the whole over-long quantity (store B, 200 characters)","CONTROL: the file it comes from, where it must be found",found
+the end of the over-long quantity (store B),every file this campaign wrote,0
+the end of the over-long quantity (store B),the database server log,0
+the end of the over-long quantity (store B),"all four tables, every column, as reader_a",0
+the end of the over-long quantity (store B),"all four tables, every column, as reader_b",0
+the end of the over-long quantity (store B),"CONTROL: the file it comes from, where it must be found",found

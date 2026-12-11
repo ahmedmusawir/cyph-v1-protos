@@ -1,0 +1,7 @@
+check,result
+N01 simulator totals at the end of the run,calls_received=270 calls_dropped=6 status_queries=17 status_queries_without_usable_answer=8 messages_held=253
+N02 most messages the simulator holds for any one ledger key,2
+N03 ledger records with a provider identifier that match exactly one held message,238 of 242
+N04 ledger records by state,PREPARED=0 CLAIMED=0 ACCEPTED=231 REJECTED=4 UNRESOLVED=3 DELIVERED=6 BOUNCED=2 COMPLAINED=3
+N05 provider calls the ledger says it started vs calls the simulator saw or dropped for ledger keys,ledger=265 simulator=265
+N06 history rows recording a status query with no usable answer,6

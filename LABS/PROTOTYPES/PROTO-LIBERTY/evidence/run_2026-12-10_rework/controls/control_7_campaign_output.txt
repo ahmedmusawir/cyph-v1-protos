@@ -1,0 +1,363 @@
+database cyph_proto_liberty emptied: 0 user relations remain
+SETUP-CHECK second store with same pair again: refused (23505)
+SETUP-CHECK second store with same NPI, another key: refused (23505)
+SETUP-CHECK second store with same key, another NPI: refused (23505)
+schema installed: 2 stores, 0 runs, 0 claims
+=== stage_01  store A  first: first import  [g1_v1, fresh, none]
+  importer: run 1 opened, starting at page 1
+  importer: page 1: 3 rows received, 3 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 2: 3 rows received, 3 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 3: 2 rows received, 2 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 3 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_02  store B  first: first import  [g1_v1, fresh, none]
+  importer: run 2 opened, starting at page 1
+  importer: page 1: 3 rows received, 3 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 2: 1 rows received, 1 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 2 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_03  store A  replay: the same feed again  [g1_v1, fresh, none]
+  importer: run 3 opened, starting at page 1
+  importer: page 1: 3 rows received, 0 inserted, 0 updated, 3 unchanged, 0 rejected
+  importer: page 2: 3 rows received, 0 inserted, 0 updated, 3 unchanged, 0 rejected
+  importer: page 3: 2 rows received, 0 inserted, 0 updated, 2 unchanged, 0 rejected
+  importer: page 3 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_04  store B  replay: the same feed again  [g1_v1, fresh, none]
+  importer: run 4 opened, starting at page 1
+  importer: page 1: 3 rows received, 0 inserted, 0 updated, 3 unchanged, 0 rejected
+  importer: page 2: 1 rows received, 0 inserted, 0 updated, 1 unchanged, 0 rejected
+  importer: page 2 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_05  store A  overlap: a window that overlaps the first  [g1_v1, fresh, none]
+  importer: run 5 opened, starting at page 1
+  importer: page 1: 3 rows received, 1 inserted, 0 updated, 2 unchanged, 0 rejected
+  importer: page 2: 1 rows received, 1 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 2 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_06  store B  overlap: a window that overlaps the first  [g1_v1, fresh, none]
+  importer: run 6 opened, starting at page 1
+  importer: page 1: 3 rows received, 1 inserted, 0 updated, 2 unchanged, 0 rejected
+  importer: page 2: 0 rows received, 0 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 2 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_07  store A  correction: corrected paid amount  [g1_v2, fresh, none]
+  importer: run 7 opened, starting at page 1
+  importer: page 1: 3 rows received, 0 inserted, 1 updated, 2 unchanged, 0 rejected
+  importer: page 2: 3 rows received, 0 inserted, 0 updated, 3 unchanged, 0 rejected
+  importer: page 3: 2 rows received, 0 inserted, 0 updated, 2 unchanged, 0 rejected
+  importer: page 3 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_08  store A  correction: corrected quantity and drug code  [g1_v3, fresh, none]
+  importer: run 8 opened, starting at page 1
+  importer: page 1: 3 rows received, 0 inserted, 1 updated, 2 unchanged, 0 rejected
+  importer: page 2: 3 rows received, 0 inserted, 0 updated, 3 unchanged, 0 rejected
+  importer: page 3: 2 rows received, 0 inserted, 0 updated, 2 unchanged, 0 rejected
+  importer: page 3 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_09  store A  old version: the first version served again  [g1_v1, fresh, none]
+  importer: run 9 opened, starting at page 1
+  importer: page 1: 3 rows received, 0 inserted, 0 updated, 3 unchanged, 0 rejected
+  importer: page 2: 3 rows received, 0 inserted, 0 updated, 3 unchanged, 0 rejected
+  importer: page 3: 2 rows received, 0 inserted, 0 updated, 2 unchanged, 0 rejected
+  importer: page 3 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_10  store A  correction: a real change back, newer marker  [g1_v4, fresh, none]
+  importer: run 10 opened, starting at page 1
+  importer: page 1: 3 rows received, 0 inserted, 1 updated, 2 unchanged, 0 rejected
+  importer: page 2: 3 rows received, 0 inserted, 0 updated, 3 unchanged, 0 rejected
+  importer: page 3: 2 rows received, 0 inserted, 0 updated, 2 unchanged, 0 rejected
+  importer: page 3 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_11  store A  contradiction: same marker, different content  [g1_v5, fresh, none]
+  importer: run 11 opened, starting at page 1
+  importer: page 1: 3 rows received, 0 inserted, 0 updated, 3 unchanged, 0 rejected
+  importer: page 2: 3 rows received, 0 inserted, 0 updated, 2 unchanged, 1 rejected
+  importer: page 3: 2 rows received, 0 inserted, 0 updated, 2 unchanged, 0 rejected
+  importer: page 3 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_12  store A  vanished: a claim is gone from the feed  [g1_v6, fresh, none]
+  importer: run 12 opened, starting at page 1
+  importer: page 1: 3 rows received, 0 inserted, 0 updated, 3 unchanged, 0 rejected
+  importer: page 2: 3 rows received, 0 inserted, 0 updated, 3 unchanged, 0 rejected
+  importer: page 3: 1 rows received, 0 inserted, 0 updated, 1 unchanged, 0 rejected
+  importer: page 3 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_13  store B  correction: store B's corrected paid amount  [g1_v6, fresh, none]
+  importer: run 13 opened, starting at page 1
+  importer: page 1: 3 rows received, 0 inserted, 1 updated, 2 unchanged, 0 rejected
+  importer: page 2: 1 rows received, 0 inserted, 0 updated, 1 unchanged, 0 rejected
+  importer: page 2 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_14  store B  old version: the first version served again  [g1_v1, fresh, none]
+  importer: run 14 opened, starting at page 1
+  importer: page 1: 3 rows received, 0 inserted, 0 updated, 3 unchanged, 0 rejected
+  importer: page 2: 1 rows received, 0 inserted, 0 updated, 1 unchanged, 0 rejected
+  importer: page 2 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_15  store A  bad rows: rows that cannot be stored; extra fields  [g2_bad, fresh, none]
+  importer: run 15 opened, starting at page 1
+  importer: page 1: 3 rows received, 1 inserted, 0 updated, 0 unchanged, 2 rejected
+  importer: page 2: 3 rows received, 0 inserted, 0 updated, 0 unchanged, 3 rejected
+  importer: page 3: 3 rows received, 0 inserted, 0 updated, 0 unchanged, 3 rejected
+  importer: page 4: 3 rows received, 2 inserted, 0 updated, 0 unchanged, 1 rejected
+  importer: page 5: 1 rows received, 0 inserted, 0 updated, 0 unchanged, 1 rejected
+  importer: page 5 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_16  store A  bad rows: the same page again  [g2_bad, fresh, none]
+  importer: run 16 opened, starting at page 1
+  importer: page 1: 3 rows received, 0 inserted, 0 updated, 1 unchanged, 2 rejected
+  importer: page 2: 3 rows received, 0 inserted, 0 updated, 0 unchanged, 3 rejected
+  importer: page 3: 3 rows received, 0 inserted, 0 updated, 0 unchanged, 3 rejected
+  importer: page 4: 3 rows received, 0 inserted, 0 updated, 2 unchanged, 1 rejected
+  importer: page 5: 1 rows received, 0 inserted, 0 updated, 0 unchanged, 1 rejected
+  importer: page 5 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_17  store B  bad rows: rows that cannot be stored; extra field  [g2_bad, fresh, none]
+  importer: run 17 opened, starting at page 1
+  importer: page 1: 3 rows received, 1 inserted, 0 updated, 0 unchanged, 2 rejected
+  importer: page 2: 1 rows received, 1 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 2 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_18  store A  failure: the feed fails on page 2  [g3, fresh, feed_error@2]
+  importer: run 18 opened, starting at page 1
+  importer: page 1: 3 rows received, 3 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 2: the feed returned an error; run closed as incomplete
+  importer exit code 10
+=== stage_19  store A  restart: restart after: the feed fails on page 2  [g3, resume, none]
+  importer: run 19 opened, starting at page 2
+  importer: page 2: 3 rows received, 3 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 3: 2 rows received, 2 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 3 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_20  store A  failure: killed after page 2 is stored, before progress  [g3, fresh, kill_after_store@2]
+  importer exit code -9 (killed by signal 9)
+=== stage_21  store A  restart: restart after: killed after page 2 is stored, before progress  [g3, resume, none]
+  importer: run 21 opened, starting at page 2
+  importer: page 2: 3 rows received, 0 inserted, 0 updated, 3 unchanged, 0 rejected
+  importer: page 3: 2 rows received, 2 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 3 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_22  store A  failure: killed partway through page 2  [g3, fresh, kill_mid_page@2]
+  importer exit code -9 (killed by signal 9)
+=== stage_23  store A  restart: restart after: killed partway through page 2  [g3, resume, none]
+  importer: run 23 opened, starting at page 2
+  importer: page 2: 3 rows received, 3 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 3: 2 rows received, 2 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 3 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_24  store A  failure: page 2 arrives cut short  [g3, fresh, cut_short@2]
+  importer: run 24 opened, starting at page 1
+  importer: page 1: 3 rows received, 3 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 2: a page arrived cut short; run closed as incomplete
+  importer exit code 10
+=== stage_25  store A  restart: restart after: page 2 arrives cut short  [g3, resume, none]
+  importer: run 25 opened, starting at page 2
+  importer: page 2: 3 rows received, 3 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 3: 2 rows received, 2 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 3 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_26  store B  failure: the feed fails on page 2  [g3, fresh, feed_error@2]
+  importer: run 26 opened, starting at page 1
+  importer: page 1: 3 rows received, 3 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 2: the feed returned an error; run closed as incomplete
+  importer exit code 10
+=== stage_27  store B  restart: restart after: the feed fails on page 2  [g3, resume, none]
+  importer: run 27 opened, starting at page 2
+  importer: page 2: 3 rows received, 3 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 3: 1 rows received, 1 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 3 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_28  store B  failure: killed after page 2 is stored, before progress  [g3, fresh, kill_after_store@2]
+  importer exit code -9 (killed by signal 9)
+=== stage_29  store B  restart: restart after: killed after page 2 is stored, before progress  [g3, resume, none]
+  importer: run 29 opened, starting at page 2
+  importer: page 2: 3 rows received, 0 inserted, 0 updated, 3 unchanged, 0 rejected
+  importer: page 3: 1 rows received, 1 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 3 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_30  store B  failure: killed partway through page 2  [g3, fresh, kill_mid_page@2]
+  importer exit code -9 (killed by signal 9)
+=== stage_31  store B  restart: restart after: killed partway through page 2  [g3, resume, none]
+  importer: run 31 opened, starting at page 2
+  importer: page 2: 3 rows received, 3 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 3: 1 rows received, 1 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 3 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_32  store B  failure: page 2 arrives cut short  [g3, fresh, cut_short@2]
+  importer: run 32 opened, starting at page 1
+  importer: page 1: 3 rows received, 3 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 2: a page arrived cut short; run closed as incomplete
+  importer exit code 10
+=== stage_33  store B  restart: restart after: page 2 arrives cut short  [g3, resume, none]
+  importer: run 33 opened, starting at page 2
+  importer: page 2: 3 rows received, 3 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 3: 1 rows received, 1 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 3 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_34  store A  shifting feed: a claim appears after page 1 is read  [g4_before, fresh, shift_after@1:g4_after]
+  importer: run 34 opened, starting at page 1
+  importer: page 1: 3 rows received, 3 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 2: 3 rows received, 2 inserted, 0 updated, 1 unchanged, 0 rejected
+  importer: page 3: 2 rows received, 2 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 3 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_35  store A  shifting feed: one further run  [g4_after, fresh, none]
+  importer: run 35 opened, starting at page 1
+  importer: page 1: 3 rows received, 1 inserted, 0 updated, 2 unchanged, 0 rejected
+  importer: page 2: 3 rows received, 0 inserted, 0 updated, 3 unchanged, 0 rejected
+  importer: page 3: 2 rows received, 0 inserted, 0 updated, 2 unchanged, 0 rejected
+  importer: page 3 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_36  store B  shifting feed: a claim appears after page 1 is read  [g4_before, fresh, shift_after@1:g4_after]
+  importer: run 36 opened, starting at page 1
+  importer: page 1: 3 rows received, 3 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 2: 3 rows received, 2 inserted, 0 updated, 1 unchanged, 0 rejected
+  importer: page 3: 1 rows received, 1 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 3 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_37  store B  shifting feed: one further run  [g4_after, fresh, none]
+  importer: run 37 opened, starting at page 1
+  importer: page 1: 3 rows received, 1 inserted, 0 updated, 2 unchanged, 0 rejected
+  importer: page 2: 3 rows received, 0 inserted, 0 updated, 3 unchanged, 0 rejected
+  importer: page 3: 1 rows received, 0 inserted, 0 updated, 1 unchanged, 0 rejected
+  importer: page 3 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_38  store A  location: one row on page 2 names the other store  [g6_bad, fresh, none]
+  importer: run 38 opened, starting at page 1
+  importer: page 1: 3 rows received, 3 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 2: 3 rows received, page refused for location; run stopped
+  importer exit code 11
+=== stage_39  store A  location: restart: the refused page is asked for again  [g6_bad, resume, none]
+  importer: run 39 opened, starting at page 2
+  importer: page 2: 3 rows received, page refused for location; run stopped
+  importer exit code 11
+=== stage_40  store A  location: restart after the feed is put right  [g6_good, resume, none]
+  importer: run 40 opened, starting at page 2
+  importer: page 2: 3 rows received, 3 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 3: 2 rows received, 2 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 3 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_41  store A  location: every row on the page names the other store  [g6_bad, fresh, none]
+  importer: run 41 opened, starting at page 1
+  importer: page 1: 3 rows received, page refused for location; run stopped
+  importer exit code 11
+=== stage_42  store A  location: one row names no location  [g6_bad, fresh, none]
+  importer: run 42 opened, starting at page 1
+  importer: page 1: 2 rows received, page refused for location; run stopped
+  importer exit code 11
+=== stage_43  store B  location: the only row on page 2 names the other store  [g6_bad, fresh, none]
+  importer: run 43 opened, starting at page 1
+  importer: page 1: 3 rows received, 3 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 2: 1 rows received, page refused for location; run stopped
+  importer exit code 11
+=== stage_44  store B  location: restart after the feed is put right  [g6_good, resume, none]
+  importer: run 44 opened, starting at page 2
+  importer: page 2: 1 rows received, 1 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 2 was the last page; run closed as succeeded
+  importer exit code 0
+=== stage_45  store A  cross-store: an id store B has, then a row of store B's location  [g7_probe, fresh, none]
+  importer: run 45 opened, starting at page 1
+  importer: page 1: 1 rows received, 1 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 2: 1 rows received, page refused for location; run stopped
+  importer exit code 11
+=== stage_46  store B  cross-store: an id store A has, then a row of store A's location  [g7_probe, fresh, none]
+  importer: run 46 opened, starting at page 1
+  importer: page 1: 1 rows received, 1 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 2: 1 rows received, page refused for location; run stopped
+  importer exit code 11
+=== stage_47  store B  probe: a run opened and closed by the isolation checks  [none, fresh, open_close]
+isolation checks opened and closed run 47
+=== stage_48  store A  probe: a run opened and closed by the isolation checks  [none, fresh, open_close]
+isolation checks opened and closed run 48
+=== isolation and privilege checks done: 183 results
+trial 1: three imports started together; exit codes [0, 0, 0]
+trial 2: three imports started together; exit codes [0, 0, 0]
+trial 3: three imports started together; exit codes [0, 0, 0]
+trial 4: three imports started together; exit codes [0, 0, 0]
+trial 5: three imports started together; exit codes [0, 0, 0]
+=== two-at-once trials done; the two store-A runs overlapped in 5 of 5
+=== rw/stage_64  store A  limits: values that cannot be stored, beside good rows  [g8_limits, fresh, none]
+  importer: run 64 opened, starting at page 1
+  importer: page 1: 3 rows received, 2 inserted, 0 updated, 0 unchanged, 1 rejected
+  importer: page 2: 3 rows received, 1 inserted, 0 updated, 0 unchanged, 2 rejected
+  importer: page 3: 3 rows received, 1 inserted, 0 updated, 0 unchanged, 2 rejected
+  importer: page 4: 3 rows received, 2 inserted, 0 updated, 0 unchanged, 1 rejected
+  importer: page 5: 3 rows received, 2 inserted, 0 updated, 0 unchanged, 1 rejected
+  importer: page 6: 3 rows received, 0 inserted, 0 updated, 0 unchanged, 3 rejected
+  importer: page 7: 3 rows received, 2 inserted, 0 updated, 0 unchanged, 1 rejected
+  importer: page 8: 1 rows received, 1 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 8 was the last page; run closed as succeeded
+  importer exit code 0
+=== rw/stage_65  store B  limits: killed partway through the page that holds a NUL  [g8_limits, fresh, kill_mid_page@2]
+  importer exit code -9 (killed by signal 9)
+=== rw/stage_66  store B  limits: restart: the import finishes  [g8_limits, resume, none]
+  importer: run 66 opened, starting at page 2
+  importer: page 2: 3 rows received, 1 inserted, 0 updated, 0 unchanged, 2 rejected
+  importer: page 3: 1 rows received, 1 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 3 was the last page; run closed as succeeded
+  importer exit code 0
+=== rw/stage_67  store A  limits: the same feed again  [g8_limits, fresh, none]
+  importer: run 67 opened, starting at page 1
+  importer: page 1: 3 rows received, 0 inserted, 0 updated, 2 unchanged, 1 rejected
+  importer: page 2: 3 rows received, 0 inserted, 0 updated, 1 unchanged, 2 rejected
+  importer: page 3: 3 rows received, 0 inserted, 0 updated, 1 unchanged, 2 rejected
+  importer: page 4: 3 rows received, 0 inserted, 0 updated, 2 unchanged, 1 rejected
+  importer: page 5: 3 rows received, 0 inserted, 0 updated, 2 unchanged, 1 rejected
+  importer: page 6: 3 rows received, 0 inserted, 0 updated, 0 unchanged, 3 rejected
+  importer: page 7: 3 rows received, 0 inserted, 0 updated, 2 unchanged, 1 rejected
+  importer: page 8: 1 rows received, 0 inserted, 0 updated, 1 unchanged, 0 rejected
+  importer: page 8 was the last page; run closed as succeeded
+  importer exit code 0
+=== rw/stage_68  store A  database error: a database error at page 2  [g11_plain, fresh, db_error@2]
+  importer: run 68 opened, starting at page 1
+  importer: page 1: 3 rows received, 3 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: DATABASE ERROR P0001 PLB04; run closed as incomplete
+  importer exit code 12
+=== rw/stage_69  store A  database error: restart after the database error  [g11_plain, resume, none]
+  importer: run 69 opened, starting at page 2
+  importer: page 2: 2 rows received, 2 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 2 was the last page; run closed as succeeded
+  importer exit code 0
+=== rw/stage_70  store A  dropped on restart: killed partway through page 3  [g9_before, fresh, kill_mid_page@3]
+  importer exit code -9 (killed by signal 9)
+=== rw/stage_71  store A  dropped on restart: the first claim leaves the feed; restart  [g9_after, resume, none]
+  importer: run 71 opened, starting at page 3
+  importer: page 3: 2 rows received, 2 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 3 was the last page; run closed as succeeded
+  importer exit code 0
+=== rw/stage_72  store A  dropped on restart: the next full run  [g9_after, fresh, none]
+  importer: run 72 opened, starting at page 1
+  importer: page 1: 3 rows received, 0 inserted, 0 updated, 3 unchanged, 0 rejected
+  importer: page 2: 3 rows received, 1 inserted, 0 updated, 2 unchanged, 0 rejected
+  importer: page 3: 2 rows received, 0 inserted, 0 updated, 2 unchanged, 0 rejected
+  importer: page 3 was the last page; run closed as succeeded
+  importer exit code 0
+=== rw/stage_73  store B  dropped on restart: killed partway through page 3  [g9_before, fresh, kill_mid_page@3]
+  importer exit code -9 (killed by signal 9)
+=== rw/stage_74  store B  dropped on restart: the first claim leaves the feed; restart  [g9_after, resume, none]
+  importer: run 74 opened, starting at page 3
+  importer: page 3: 2 rows received, 2 inserted, 0 updated, 0 unchanged, 0 rejected
+  importer: page 3 was the last page; run closed as succeeded
+  importer exit code 0
+=== rw/stage_75  store B  dropped on restart: the next full run  [g9_after, fresh, none]
+  importer: run 75 opened, starting at page 1
+  importer: page 1: 3 rows received, 0 inserted, 0 updated, 3 unchanged, 0 rejected
+  importer: page 2: 3 rows received, 1 inserted, 0 updated, 2 unchanged, 0 rejected
+  importer: page 3: 2 rows received, 0 inserted, 0 updated, 2 unchanged, 0 rejected
+  importer: page 3 was the last page; run closed as succeeded
+  importer exit code 0
+=== rw/stage_76  store B  ownership: store B's importer is killed after page 1; its run is left open  [g10_attack, fresh, kill_after_store@1]
+  importer exit code -9 (killed by signal 9)
+=== rw/stage_77  store A  ownership: a session with its own open run for store A attacks store B's run  [none, fresh, open_close]
+attack b: run 77 opened and closed by the attacking session
+=== rw/stage_78  store A  blocking: an attacker keeps a run and an uncommitted page open for store A  [g10_attack, fresh, held_open]
+attack c: run 78 kept open with an uncommitted page and locks taken by hand
+=== rw/stage_79  store B  blocking: store B's restart, while the importer attacker holds locks  [g10_attack, resume, none]
+  importer did not finish in 60 seconds; stopped
+=== rw/stage_80  store B  blocking: store B again, while a reader attacker holds locks  [g10_attack, fresh, none]
+  importer did not finish in 60 seconds; stopped
+=== rework part done: 17 stages, 37 attack results
+=== forbidden-value search: 10 needles, 50 places checked
+=== rework forbidden-value search: 11 needles, 55 places checked
+campaign finished

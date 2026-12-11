@@ -1,0 +1,52 @@
+    PHARMACY BOOKS / OWEDBOOK                                                                              DRAFT / FICTIONAL DATA
+
+
+
+
+        LOGO          Pharmacy Reimbursement Review
+       placeholder
+                      Example Community Pharmacy | Store DEMO-01
+
+
+
+    Report period June 1-30, 2026
+    Filter: All Claims
+
+
+
+
+   RECORDED PAID                                     ESTIMATED ALABAMA MINIMUM                NET DIFFERENCE
+   All claims                                        All claims                               All claims
+
+
+
+   $9.39                                             $9.39                                    $0.00
+ 1 claim not priced, not included in these totals.
+
+
+
+    Claim detail                                                                                                          5 claims
+
+      Claim ID                 Fill date                           Paid   Estimated Alabama Minimum            Difference vs. Paid
+
+
+      FT-0001                  Jun 01, 2026                       $0.10                      $0.20                        +$0.10
+
+      FT-0002                  Jun 02, 2026                       $0.50                      $0.70                        +$0.20
+
+      FT-0003                  Jun 03, 2026                       $8.50                      $8.20                        -$0.30
+
+      FT-0004                  Jun 04, 2026                       $0.29                      $0.29                         $0.00
+
+      FT-0005                  Jun 05, 2026                       $0.57                  Not priced                   Not priced
+
+
+
+
+    Difference equals the estimated Alabama minimum minus the recorded payment.
+    Positive means paid below the estimate. Negative means paid above it.
+    "Balance" in the filter names is the same number as Difference vs. Paid.
+
+
+Generated 2026-12-09 15:00 UTC | Synthetic prototype output                                                                  Page 1 of 1
+

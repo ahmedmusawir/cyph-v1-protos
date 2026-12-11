@@ -1,0 +1,51 @@
+what,where,hits
+extra field value (g2_bad row 5500011),"every file this campaign wrote (outcome files, importer and feed logs)",0
+extra field value (g2_bad row 5500011),the database server log,0
+extra field value (g2_bad row 5500011),"all four tables, every column, as reader_a",0
+extra field value (g2_bad row 5500011),"all four tables, every column, as reader_b",0
+extra field value (g2_bad row 5500011),"CONTROL: the fixture files, where it must be found",found
+extra field value (g2_bad row 5500012),"every file this campaign wrote (outcome files, importer and feed logs)",0
+extra field value (g2_bad row 5500012),the database server log,0
+extra field value (g2_bad row 5500012),"all four tables, every column, as reader_a",0
+extra field value (g2_bad row 5500012),"all four tables, every column, as reader_b",0
+extra field value (g2_bad row 5500012),"CONTROL: the fixture files, where it must be found",found
+value hidden in a field name (g2_bad row 5500012),"every file this campaign wrote (outcome files, importer and feed logs)",0
+value hidden in a field name (g2_bad row 5500012),the database server log,0
+value hidden in a field name (g2_bad row 5500012),"all four tables, every column, as reader_a",0
+value hidden in a field name (g2_bad row 5500012),"all four tables, every column, as reader_b",0
+value hidden in a field name (g2_bad row 5500012),"CONTROL: the fixture files, where it must be found",found
+extra field value (g2_bad row 5600004),"every file this campaign wrote (outcome files, importer and feed logs)",0
+extra field value (g2_bad row 5600004),the database server log,0
+extra field value (g2_bad row 5600004),"all four tables, every column, as reader_a",0
+extra field value (g2_bad row 5600004),"all four tables, every column, as reader_b",0
+extra field value (g2_bad row 5600004),"CONTROL: the fixture files, where it must be found",found
+claim identifier on a refused page (g6_bad A-00),"every file this campaign wrote (outcome files, importer and feed logs)",0
+claim identifier on a refused page (g6_bad A-00),the database server log,0
+claim identifier on a refused page (g6_bad A-00),"all four tables, every column, as reader_a",0
+claim identifier on a refused page (g6_bad A-00),"all four tables, every column, as reader_b",0
+claim identifier on a refused page (g6_bad A-00),"CONTROL: the fixture files, where it must be found",found
+claim identifier on a refused page (g6_bad B-00),"every file this campaign wrote (outcome files, importer and feed logs)",0
+claim identifier on a refused page (g6_bad B-00),the database server log,0
+claim identifier on a refused page (g6_bad B-00),"all four tables, every column, as reader_a",0
+claim identifier on a refused page (g6_bad B-00),"all four tables, every column, as reader_b",0
+claim identifier on a refused page (g6_bad B-00),"CONTROL: the fixture files, where it must be found",found
+claim identifier on a refused page (g6_bad C-00),"every file this campaign wrote (outcome files, importer and feed logs)",0
+claim identifier on a refused page (g6_bad C-00),the database server log,0
+claim identifier on a refused page (g6_bad C-00),"all four tables, every column, as reader_a",0
+claim identifier on a refused page (g6_bad C-00),"all four tables, every column, as reader_b",0
+claim identifier on a refused page (g6_bad C-00),"CONTROL: the fixture files, where it must be found",found
+claim identifier on a refused page (g6_bad C-01),"every file this campaign wrote (outcome files, importer and feed logs)",0
+claim identifier on a refused page (g6_bad C-01),the database server log,0
+claim identifier on a refused page (g6_bad C-01),"all four tables, every column, as reader_a",0
+claim identifier on a refused page (g6_bad C-01),"all four tables, every column, as reader_b",0
+claim identifier on a refused page (g6_bad C-01),"CONTROL: the fixture files, where it must be found",found
+claim identifier on a refused page (g6_bad C-02),"every file this campaign wrote (outcome files, importer and feed logs)",0
+claim identifier on a refused page (g6_bad C-02),the database server log,0
+claim identifier on a refused page (g6_bad C-02),"all four tables, every column, as reader_a",0
+claim identifier on a refused page (g6_bad C-02),"all four tables, every column, as reader_b",0
+claim identifier on a refused page (g6_bad C-02),"CONTROL: the fixture files, where it must be found",found
+claim identifier on a refused page (g6_bad D-00),"every file this campaign wrote (outcome files, importer and feed logs)",0
+claim identifier on a refused page (g6_bad D-00),the database server log,0
+claim identifier on a refused page (g6_bad D-00),"all four tables, every column, as reader_a",0
+claim identifier on a refused page (g6_bad D-00),"all four tables, every column, as reader_b",0
+claim identifier on a refused page (g6_bad D-00),"CONTROL: the fixture files, where it must be found",found

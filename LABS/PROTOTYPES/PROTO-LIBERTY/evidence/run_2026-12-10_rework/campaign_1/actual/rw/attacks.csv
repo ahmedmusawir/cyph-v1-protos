@@ -1,0 +1,38 @@
+check,expected
+a.importer.hand_lock_then_store_page,P0001 PLB02
+a.importer.hand_lock_then_record_progress,P0001 PLB02
+a.importer.hand_lock_then_close_run,P0001 PLB02
+a.reader_a.hand_lock_then_store_page,42501
+a.reader_a.hand_lock_then_record_progress,42501
+a.reader_a.hand_lock_then_close_run,42501
+a.reader_b.hand_lock_then_store_page,42501
+a.reader_b.hand_lock_then_record_progress,42501
+a.reader_b.hand_lock_then_close_run,42501
+b.importer_with_own_run_for_A.hand_lock_then_store_page,P0001 PLB02
+b.importer_with_own_run_for_A.hand_lock_then_record_progress,P0001 PLB02
+b.importer_with_own_run_for_A.hand_lock_then_close_run,P0001 PLB02
+b.importer_with_own_run_for_A.own_run_still_usable,incomplete
+c.importer_holds_locks_and_an_uncommitted_page_for_A.store_B_import,exit 0
+c.importer_holds_locks_and_an_uncommitted_page_for_A.own_run_then_closes,succeeded
+c.reader_a_holds_locks.store_B_import,exit 0
+hand.importer.read_run_session,42501
+hand.importer.write_run_session,42501
+hand.importer.call_run_is_mine,42501
+hand.importer.call_my_session_start,42501
+hand.importer.lock_table_store,42501
+hand.importer.lock_table_claim_share_mode,42501
+hand.importer.lock_claim_rows_for_update,42501
+hand.reader_a.read_run_session,42501
+hand.reader_a.write_run_session,42501
+hand.reader_a.call_run_is_mine,42501
+hand.reader_a.call_my_session_start,42501
+hand.reader_a.lock_table_store,42501
+hand.reader_a.lock_table_claim_share_mode,42501
+hand.reader_a.lock_claim_rows_for_update,42501
+hand.reader_b.read_run_session,42501
+hand.reader_b.write_run_session,42501
+hand.reader_b.call_run_is_mine,42501
+hand.reader_b.call_my_session_start,42501
+hand.reader_b.lock_table_store,42501
+hand.reader_b.lock_table_claim_share_mode,42501
+hand.reader_b.lock_claim_rows_for_update,42501

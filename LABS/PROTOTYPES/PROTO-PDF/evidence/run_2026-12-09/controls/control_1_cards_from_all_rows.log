@@ -1,0 +1,137 @@
+control: 1_cards_from_all_rows
+what was planted: cards computed from all rows while the table is filtered
+file: generator/report_model.py
+  was: card_rows = [c for c in selected if c["estimate"] is not None]
+  now: card_rows = [c for c in claims if c["estimate"] is not None]
+suite exit code: 1 (1 = failed, as it should)
+checks: 1039, failed: 118
+named checks (each must FAIL):
+  FAIL  mixed.positive.preview.card_paid  got '$808.40', expected '$606.25'
+  FAIL  mixed.positive.preview.card_estimate  got '$843.54', expected '$652.41'
+  FAIL  mixed.positive.preview.card_net  got '+$35.14', expected '+$46.16'
+  FAIL  mixed.positive.pdf.card_paid  got '$808.40', expected '$606.25'
+  FAIL  mixed.positive.pdf.card_estimate  got '$843.54', expected '$652.41'
+  FAIL  mixed.positive.pdf.card_net  got '+$35.14', expected '+$46.16'
+  FAIL  mixed.positive.preview.reconcile  cards (80840, 84354, 3514), sums of listed rows (60625, 65241, 4616)
+  FAIL  mixed.positive.pdf.reconcile  cards (80840, 84354, 3514), sums of listed rows (60625, 65241, 4616)
+  FAIL  mixed.negative.pdf.reconcile  cards (80840, 84354, 3514), sums of listed rows (12940, 11838, -1102)
+all failed checks:
+  float_trap.negative.pdf.card_estimate
+  float_trap.negative.pdf.card_net
+  float_trap.negative.pdf.card_paid
+  float_trap.negative.pdf.reconcile
+  float_trap.negative.pdf.signed_amounts
+  float_trap.negative.preview.card_estimate
+  float_trap.negative.preview.card_net
+  float_trap.negative.preview.card_paid
+  float_trap.negative.preview.reconcile
+  float_trap.positive.pdf.card_estimate
+  float_trap.positive.pdf.card_net
+  float_trap.positive.pdf.card_paid
+  float_trap.positive.pdf.reconcile
+  float_trap.positive.pdf.signed_amounts
+  float_trap.positive.preview.card_estimate
+  float_trap.positive.preview.card_net
+  float_trap.positive.preview.card_paid
+  float_trap.positive.preview.reconcile
+  lastpage_full.negative.pdf.card_estimate
+  lastpage_full.negative.pdf.card_net
+  lastpage_full.negative.pdf.card_paid
+  lastpage_full.negative.pdf.reconcile
+  lastpage_full.negative.preview.card_estimate
+  lastpage_full.negative.preview.card_net
+  lastpage_full.negative.preview.card_paid
+  lastpage_full.negative.preview.reconcile
+  lastpage_full.positive.pdf.card_estimate
+  lastpage_full.positive.pdf.card_net
+  lastpage_full.positive.pdf.card_paid
+  lastpage_full.positive.pdf.reconcile
+  lastpage_full.positive.pdf.signed_amounts
+  lastpage_full.positive.preview.card_estimate
+  lastpage_full.positive.preview.card_net
+  lastpage_full.positive.preview.card_paid
+  lastpage_full.positive.preview.reconcile
+  lastpage_plus1.negative.pdf.card_estimate
+  lastpage_plus1.negative.pdf.card_net
+  lastpage_plus1.negative.pdf.card_paid
+  lastpage_plus1.negative.pdf.reconcile
+  lastpage_plus1.negative.preview.card_estimate
+  lastpage_plus1.negative.preview.card_net
+  lastpage_plus1.negative.preview.card_paid
+  lastpage_plus1.negative.preview.reconcile
+  lastpage_plus1.positive.pdf.card_estimate
+  lastpage_plus1.positive.pdf.card_net
+  lastpage_plus1.positive.pdf.card_paid
+  lastpage_plus1.positive.pdf.reconcile
+  lastpage_plus1.positive.pdf.signed_amounts
+  lastpage_plus1.positive.preview.card_estimate
+  lastpage_plus1.positive.preview.card_net
+  lastpage_plus1.positive.preview.card_paid
+  lastpage_plus1.positive.preview.reconcile
+  mixed.negative.pdf.card_estimate
+  mixed.negative.pdf.card_net
+  mixed.negative.pdf.card_paid
+  mixed.negative.pdf.reconcile
+  mixed.negative.pdf.signed_amounts
+  mixed.negative.preview.card_estimate
+  mixed.negative.preview.card_net
+  mixed.negative.preview.card_paid
+  mixed.negative.preview.reconcile
+  mixed.positive.pdf.card_estimate
+  mixed.positive.pdf.card_net
+  mixed.positive.pdf.card_paid
+  mixed.positive.pdf.reconcile
+  mixed.positive.preview.card_estimate
+  mixed.positive.preview.card_net
+  mixed.positive.preview.card_paid
+  mixed.positive.preview.reconcile
+  none_positive.negative.pdf.card_estimate
+  none_positive.negative.pdf.card_paid
+  none_positive.negative.pdf.reconcile
+  none_positive.negative.preview.card_estimate
+  none_positive.negative.preview.card_paid
+  none_positive.negative.preview.reconcile
+  none_positive.positive.pdf.card_estimate
+  none_positive.positive.pdf.card_net
+  none_positive.positive.pdf.card_paid
+  none_positive.positive.pdf.reconcile
+  none_positive.positive.pdf.signed_amounts
+  none_positive.positive.preview.card_estimate
+  none_positive.positive.preview.card_net
+  none_positive.positive.preview.card_paid
+  none_positive.positive.preview.reconcile
+  pages3.negative.pdf.card_estimate
+  pages3.negative.pdf.card_net
+  pages3.negative.pdf.card_paid
+  pages3.negative.pdf.reconcile
+  pages3.negative.preview.card_estimate
+  pages3.negative.preview.card_net
+  pages3.negative.preview.card_paid
+  pages3.negative.preview.reconcile
+  pages3.positive.pdf.card_estimate
+  pages3.positive.pdf.card_net
+  pages3.positive.pdf.card_paid
+  pages3.positive.pdf.reconcile
+  pages3.positive.pdf.signed_amounts
+  pages3.positive.preview.card_estimate
+  pages3.positive.preview.card_net
+  pages3.positive.preview.card_paid
+  pages3.positive.preview.reconcile
+  stress.negative.pdf.card_estimate
+  stress.negative.pdf.card_net
+  stress.negative.pdf.card_paid
+  stress.negative.pdf.reconcile
+  stress.negative.preview.card_estimate
+  stress.negative.preview.card_net
+  stress.negative.preview.card_paid
+  stress.negative.preview.reconcile
+  stress.positive.pdf.card_estimate
+  stress.positive.pdf.card_net
+  stress.positive.pdf.card_paid
+  stress.positive.pdf.reconcile
+  stress.positive.pdf.signed_amounts
+  stress.positive.preview.card_estimate
+  stress.positive.preview.card_net
+  stress.positive.preview.card_paid
+  stress.positive.preview.reconcile
+CONTROL RESULT: CAUGHT

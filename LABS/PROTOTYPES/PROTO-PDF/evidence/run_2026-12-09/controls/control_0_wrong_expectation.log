@@ -1,0 +1,16 @@
+control: 0_wrong_expectation
+what was planted: an expected total changed by one cent (4616 -> 4617)
+file: expected/mixed.positive.summary.txt
+  was: net_difference_cents=4616
+  now: net_difference_cents=4617
+suite exit code: 1 (1 = failed, as it should)
+checks: 1039, failed: 3
+named checks (each must FAIL):
+  FAIL  mixed.positive.preview.card_net  got '+$46.16', expected '+$46.17'
+  FAIL  mixed.positive.pdf.card_net  got '+$46.16', expected '+$46.17'
+  FAIL  global.expected_and_fixtures_unchanged_since_freeze  changed: ['expected/mixed.positive.summary.txt']
+all failed checks:
+  global.expected_and_fixtures_unchanged_since_freeze
+  mixed.positive.pdf.card_net
+  mixed.positive.preview.card_net
+CONTROL RESULT: CAUGHT

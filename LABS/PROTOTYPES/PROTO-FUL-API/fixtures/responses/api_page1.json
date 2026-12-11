@@ -1,0 +1,4 @@
+{"results":[
+{"product_group":"9001","ingredient":"SYNTHETIC INGREDIENT A","strength":"10MG","dosage":"CAPSULE","route":"ORAL","mdr_unit_type":"CAP","weighted_average_of_amps":"0.714286","aca_ful":"1.250000","package_size":"30.000","ndc":"00009-0003-01","arated":"Yes","multiplier_greater_than_175_percent_of_weighted_avg_of_amps":"N","year":"2026","month":"4"},
+{"product_group":"9001","ingredient":"SYNTHETIC INGREDIENT A","strength":"10MG","dosage":"CAPSULE","route":"ORAL","mdr_unit_type":"CAP","weighted_average_of_amps":"0.714286","aca_ful":"1.250000","package_size":"100.000","ndc":"99999-0001-01","arated":"Yes","multiplier_greater_than_175_percent_of_weighted_avg_of_amps":"N","year":"2026","month":"4"}
+],"count":4}

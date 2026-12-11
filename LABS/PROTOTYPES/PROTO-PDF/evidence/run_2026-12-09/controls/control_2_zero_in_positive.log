@@ -1,0 +1,108 @@
+control: 2_zero_in_positive
+what was planted: a zero balance let into Positive
+file: generator/report_model.py
+  was: difference(c) is not None and difference(c) > 0]
+  now: difference(c) is not None and difference(c) >= 0]
+suite exit code: 1 (1 = failed, as it should)
+checks: 1039, failed: 91
+named checks (each must FAIL):
+  FAIL  mixed.positive.preview.claim_ids  got ['MX-0001', 'MX-0002', 'MX-0003', 'MX-0005', 'MX-0006', 'MX-0008', 'MX-0010'], expected ['MX-0001', 'MX-0002', 'MX-0003', 'MX-0006', 'MX-0008']
+  FAIL  mixed.positive.pdf.claim_ids  got ['MX-0001', 'MX-0002', 'MX-0003', 'MX-0005', 'MX-0006', 'MX-0008', 'MX-0010'], expected ['MX-0001', 'MX-0002', 'MX-0003', 'MX-0006', 'MX-0008']
+  FAIL  mixed.positive.preview.count  got '7 claims', expected '5 claims'
+  FAIL  mixed.positive.pdf.each_claim_once  missing [], repeated [], not expected ['MX-0005', 'MX-0010']
+  FAIL  mixed.positive.pdf.rows  7 rows, expected 5; first differing row [4]: got ['MX-0005', 'Jun 09, 2026', '$12.75', '$12.75', '$0.00'], expected ['MX-0006', 'Jun 11, 2026', '$0.15', '$20.15', '+$20.00']
+  FAIL  float_trap.positive.pdf.claim_ids  got ['FT-0001', 'FT-0002', 'FT-0004'], expected ['FT-0001', 'FT-0002']
+  FAIL  none_positive.positive.pdf.empty_message  got False, expected True
+all failed checks:
+  float_trap.positive.pdf.card_estimate
+  float_trap.positive.pdf.card_paid
+  float_trap.positive.pdf.claim_ids
+  float_trap.positive.pdf.claims_per_page
+  float_trap.positive.pdf.each_claim_once
+  float_trap.positive.pdf.every_page_items
+  float_trap.positive.pdf.rows
+  float_trap.positive.preview.card_estimate
+  float_trap.positive.preview.card_paid
+  float_trap.positive.preview.claim_ids
+  float_trap.positive.preview.count
+  float_trap.positive.preview.rows
+  lastpage_full.positive.pdf.card_estimate
+  lastpage_full.positive.pdf.card_paid
+  lastpage_full.positive.pdf.claim_ids
+  lastpage_full.positive.pdf.claims_per_page
+  lastpage_full.positive.pdf.each_claim_once
+  lastpage_full.positive.pdf.every_page_items
+  lastpage_full.positive.pdf.pages
+  lastpage_full.positive.pdf.rows
+  lastpage_full.positive.pdf.signed_amounts
+  lastpage_full.positive.preview.card_estimate
+  lastpage_full.positive.preview.card_paid
+  lastpage_full.positive.preview.claim_ids
+  lastpage_full.positive.preview.count
+  lastpage_full.positive.preview.rows
+  lastpage_plus1.positive.pdf.card_estimate
+  lastpage_plus1.positive.pdf.card_paid
+  lastpage_plus1.positive.pdf.claim_ids
+  lastpage_plus1.positive.pdf.claims_per_page
+  lastpage_plus1.positive.pdf.each_claim_once
+  lastpage_plus1.positive.pdf.every_page_items
+  lastpage_plus1.positive.pdf.rows
+  lastpage_plus1.positive.preview.card_estimate
+  lastpage_plus1.positive.preview.card_paid
+  lastpage_plus1.positive.preview.claim_ids
+  lastpage_plus1.positive.preview.count
+  lastpage_plus1.positive.preview.rows
+  mixed.positive.pdf.card_estimate
+  mixed.positive.pdf.card_paid
+  mixed.positive.pdf.claim_ids
+  mixed.positive.pdf.claims_per_page
+  mixed.positive.pdf.each_claim_once
+  mixed.positive.pdf.every_page_items
+  mixed.positive.pdf.rows
+  mixed.positive.pdf.signed_amounts
+  mixed.positive.preview.card_estimate
+  mixed.positive.preview.card_paid
+  mixed.positive.preview.claim_ids
+  mixed.positive.preview.count
+  mixed.positive.preview.rows
+  none_positive.positive.pdf.card_estimate
+  none_positive.positive.pdf.card_paid
+  none_positive.positive.pdf.claim_ids
+  none_positive.positive.pdf.claims_per_page
+  none_positive.positive.pdf.each_claim_once
+  none_positive.positive.pdf.empty_message
+  none_positive.positive.pdf.every_page_items
+  none_positive.positive.pdf.rows
+  none_positive.positive.preview.card_estimate
+  none_positive.positive.preview.card_paid
+  none_positive.positive.preview.claim_ids
+  none_positive.positive.preview.count
+  none_positive.positive.preview.empty_message
+  none_positive.positive.preview.rows
+  pages3.positive.pdf.card_estimate
+  pages3.positive.pdf.card_paid
+  pages3.positive.pdf.claim_ids
+  pages3.positive.pdf.claims_per_page
+  pages3.positive.pdf.each_claim_once
+  pages3.positive.pdf.every_page_items
+  pages3.positive.pdf.rows
+  pages3.positive.pdf.signed_amounts
+  pages3.positive.preview.card_estimate
+  pages3.positive.preview.card_paid
+  pages3.positive.preview.claim_ids
+  pages3.positive.preview.count
+  pages3.positive.preview.rows
+  stress.positive.pdf.card_estimate
+  stress.positive.pdf.card_paid
+  stress.positive.pdf.claim_ids
+  stress.positive.pdf.claims_per_page
+  stress.positive.pdf.each_claim_once
+  stress.positive.pdf.every_page_items
+  stress.positive.pdf.rows
+  stress.positive.pdf.signed_amounts
+  stress.positive.preview.card_estimate
+  stress.positive.preview.card_paid
+  stress.positive.preview.claim_ids
+  stress.positive.preview.count
+  stress.positive.preview.rows
+CONTROL RESULT: CAUGHT

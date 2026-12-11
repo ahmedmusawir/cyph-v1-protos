@@ -1,0 +1,38 @@
+
+CONTROL 0: a wrong expectation (corrected paid amount expected as 11 cents, not 10)
+  suite exit code 1; checks: 804   passed: 803   failed: 1   values compared: 57197
+  named check stage_07/A.claims                                    FAILED: line 4 expected ['2112702-00', '2025-01-05', '00378395105', '2.5', '11', '2025-01-10T08:00:00Z', '1', '7']
+CONTROL-0: CAUGHT
+
+CONTROL 1: the claim key loses the store (campaign exit code 0)
+  suite exit code 1; checks: 804   passed: 555   failed: 249   values compared: 57096
+  named check stage_02/A.claims                                    FAILED: line 2 expected ['0012345-00', '2025-01-02', '00093015001', '30', '1234', '2025-01-03T09:00:00Z', '1', '1']
+  named check stage_02/B.claims                                    FAILED: line 2 expected ['0012345-00', '2025-01-06', '00591040501', '5', '300', '2025-01-07T10:00:00Z', '2', '2']
+CONTROL-1: CAUGHT
+
+CONTROL 2: progress is recorded before the page is stored (campaign exit code 0)
+  suite exit code 1; checks: 804   passed: 683   failed: 121   values compared: 57065
+  named check stage_23/A.claims                                    FAILED: line 32 expected ['6300004-01', '2025-08-11', '00093015001', '33', '1321', '2025-08-11T12:00:00Z', '23', '23']
+  named check stage_31/B.claims                                    FAILED: line 26 expected ['7300004-01', '2025-08-11', '00591040501', '33', '1321', '2025-08-11T12:00:00Z', '31', '31']
+  named check stage_23/A.runs                                      FAILED: line 15 expected ['20', '2025-07-01', '2025-07-31', '1', '', '2', '2', '1', '6', '6', '0', '0', '0', '0', '', 'f', 'incomplete', 'the importer stopped
+CONTROL-2: CAUGHT
+
+CONTROL 3: replay inserts duplicates (campaign exit code 0)
+  suite exit code 1; checks: 804   passed: 444   failed: 360   values compared: 57197
+  named check stage_03/A.claims                                    FAILED: line 3 expected ['0012345-01', '2025-01-02', '00093015001', '30', '1234', '2025-01-03T09:00:00Z', '1', '1']
+  named check stage_04/B.claims                                    FAILED: line 2 expected ['0012345-00', '2025-01-06', '00591040501', '5', '300', '2025-01-07T10:00:00Z', '2', '2']
+CONTROL-3: CAUGHT
+
+CONTROL 4: the read barrier between stores is removed (campaign exit code 0)
+  suite exit code 1; checks: 852   passed: 411   failed: 441   values compared: 59655
+  named check isolation/read.a.claim.list_other_store              FAILED: expected rows=0, got rows=47
+  named check isolation/read.b.claim.list_other_store              FAILED: expected rows=0, got rows=62
+  named check isolation/read.a.claim.other_store_by_identifier     FAILED: expected rows=0, got rows=1
+  named check isolation/read.b.import_run.count_other_store        FAILED: expected rows=0, got rows=28
+  named check isolation/read.a.claim_history.count_other_store     FAILED: expected rows=0, got rows=1
+  named check isolation/read.a.rejected_row.count_other_store      FAILED: expected rows=0, got rows=4
+  named check stage_02/A.claims                                    FAILED: line 3 expected ['0012345-01', '2025-01-02', '00093015001', '30', '1234', '2025-01-03T09:00:00Z', '1', '1']
+CONTROL-4: CAUGHT
+
+REAL FILES UNCHANGED (sql, scripts, fixtures, expected hashed before and after): yes
+CONTROLS: ALL CAUGHT

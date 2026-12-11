@@ -1,0 +1,6 @@
+role,superuser,bypasses_row_security,owns_the_tables
+moose,t,t,f
+cyph_plb_importer,f,f,f
+cyph_plb_owner,f,f,t
+cyph_plb_reader_a,f,f,f
+cyph_plb_reader_b,f,f,f

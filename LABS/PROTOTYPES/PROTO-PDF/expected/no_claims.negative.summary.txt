@@ -1,0 +1,9 @@
+fixture=no_claims
+filter=negative
+claim_count=0
+priced_in_selection=0
+recorded_paid_cents=0
+estimated_minimum_cents=0
+net_difference_cents=0
+unpriced_in_fixture=0
+pages=1

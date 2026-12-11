@@ -1,0 +1,29 @@
+control: GUARD-IDENTITY-CONTROL-01   started_utc: 2026-12-02T03:42:37Z
+temporary passfile: mode 600, owner moose, 1 line(s), wildcard database field: 1 (contents not shown)
+
+Step A — baseline: with the NORMAL passfile the wrong database cannot even be logged in to (existing fail-closed check)
+psql: error: connection to server at "127.0.0.1", port 5432 failed: fe_sendauth: no password supplied
+GUARD REFUSAL: cannot connect to the prototype database
+exit status: 3
+  -> as expected (connection failure, exit 3)
+
+Step B — proof of SUCCESSFUL authentication to the wrong database (read-only session, temporary passfile)
+authenticated session: database=postgres session_user=cyph_pmv_runtime server=127.0.0.1:5432 backend_pid=65218 transaction_read_only=on
+pg_stat_activity (own backend): datname=postgres usename=cyph_pmv_runtime state=active backend_start=2026-12-02 03:42:37.404137+00
+psql exit status: 0
+  -> login SUCCEEDED on database 'postgres' as cyph_pmv_runtime
+
+Step C — the unmodified pmv_guard_post on that same successful connection
+GUARD REFUSAL: unexpected server identity: postgres|cyph_pmv_runtime|cyph_pmv_runtime|f|127.0.0.1|5432|17
+exit status: 3
+  -> assert exit code 3: PASS
+  -> assert output contains "unexpected server identity": PASS
+  -> the rejected identity was read from the server after login (database=postgres): PASS
+
+Step D — the normal guard is unchanged and still accepts only the prototype database
+pmv_guard on the fixed target: accepted (exit 0)
+guard.sh sha256: 3746300a64998c1df89d67477b111c1f47ccdb8b2a598ff809c141bc40786bb1
+temporary passfile removed: yes
+finished_utc: 2026-12-02T03:42:37Z
+GUARD-IDENTITY-CONTROL-01: PASS — successful login, then identity refusal with exit 3
+leak check: credential not present in this log

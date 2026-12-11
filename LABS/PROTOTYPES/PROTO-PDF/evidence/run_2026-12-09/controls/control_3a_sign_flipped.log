@@ -1,0 +1,56 @@
+control: 3a_sign_flipped
+what was planted: the sign flipped in the difference rule; the generator's self-check left in place
+file: generator/report_model.py
+  was: return claim["estimate"] - claim["paid"]
+  now: return claim["paid"] - claim["estimate"]
+suite exit code: 1 (1 = failed, as it should)
+checks: 241, failed: 43
+named checks (each must FAIL):
+  FAIL  mixed.all.generator.ran  AssertionError: cards do not reconcile
+  FAIL  mixed.positive.generator.ran  AssertionError: cards do not reconcile
+  FAIL  mixed.negative.generator.ran  AssertionError: cards do not reconcile
+all failed checks:
+  float_trap.all.pdf.reconcile
+  float_trap.all.pdf.rows
+  float_trap.all.pdf.signed_amounts
+  float_trap.all.preview.reconcile
+  float_trap.all.preview.rows
+  float_trap.negative.generator.ran
+  float_trap.positive.generator.ran
+  global.label_change_reaches_preview_and_pdf
+  lastpage_full.all.generator.ran
+  lastpage_full.negative.generator.ran
+  lastpage_full.positive.generator.ran
+  lastpage_plus1.all.generator.ran
+  lastpage_plus1.negative.generator.ran
+  lastpage_plus1.positive.generator.ran
+  mixed.all.generator.ran
+  mixed.negative.generator.ran
+  mixed.positive.generator.ran
+  none_positive.all.generator.ran
+  none_positive.negative.pdf.amounts_right_aligned
+  none_positive.negative.pdf.card_estimate
+  none_positive.negative.pdf.card_net
+  none_positive.negative.pdf.card_paid
+  none_positive.negative.pdf.claim_ids
+  none_positive.negative.pdf.claims_per_page
+  none_positive.negative.pdf.each_claim_once
+  none_positive.negative.pdf.empty_message
+  none_positive.negative.pdf.every_page_items
+  none_positive.negative.pdf.rows
+  none_positive.negative.pdf.signed_amounts
+  none_positive.negative.preview.card_estimate
+  none_positive.negative.preview.card_net
+  none_positive.negative.preview.card_paid
+  none_positive.negative.preview.claim_ids
+  none_positive.negative.preview.count
+  none_positive.negative.preview.empty_message
+  none_positive.negative.preview.rows
+  none_positive.positive.generator.ran
+  pages3.all.generator.ran
+  pages3.negative.generator.ran
+  pages3.positive.generator.ran
+  stress.all.generator.ran
+  stress.negative.generator.ran
+  stress.positive.generator.ran
+CONTROL RESULT: CAUGHT

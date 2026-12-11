@@ -1,0 +1,9 @@
+fixture=stress
+filter=positive
+claim_count=3
+priced_in_selection=3
+recorded_paid_cents=25001251
+estimated_minimum_cents=158458090
+net_difference_cents=133456839
+unpriced_in_fixture=1
+pages=1

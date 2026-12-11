@@ -1,0 +1,14 @@
+check,result
+Z01 simulator totals,calls_received=464 calls_dropped=5 status_queries=10 messages_held=243
+Z02 most messages the simulator holds for any one ledger key,2
+Z03 ledger records with a provider identifier that match exactly one held message,440 of 442
+Z04 held messages with no ledger record (simulator rule tests only),6 (sim-s01 sim-s02 sim-s03 sim-s05 sim-s06)
+Z05 ledger records for which the simulator holds no message,7 (PREPARED=1 CLAIMED=2 REJECTED=4)
+Z06 ledger records by state,PREPARED=1 CLAIMED=2 ACCEPTED=433 REJECTED=5 UNRESOLVED=1 DELIVERED=5 BOUNCED=2 COMPLAINED=3
+Z07 provider calls the ledger says it started vs calls the simulator saw or dropped for ledger keys,ledger=458 simulator=458
+Z08 accepted records carrying any delivery field,0
+"Z09 report content marker found in logs, simulator journal or ledger",0
+"Z10 provider-key canary (offered in the environment) found in logs, journal, ledger or held messages",0
+Z11 acceptance-stage log lines that use a delivery word,0
+Z12 'sent successfully' anywhere in logs or ledger,0
+Z13 history rows of an acceptance step that use a delivery word,0

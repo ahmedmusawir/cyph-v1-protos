@@ -1,0 +1,4 @@
+position,page,claim_id,fill_date,paid_cents,estimate_cents,difference_cents
+1,1,MX-0007,2026-06-12,4000,3624,-376
+2,1,MX-0009,2026-06-18,8840,8115,-725
+3,1,MX-0012,2026-06-30,100,99,-1

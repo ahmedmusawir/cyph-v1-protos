@@ -1,0 +1,14 @@
+case_id,claim_date,ndc,claim_unit,lag_days,scenario
+S01,2026-06-01,99999000101,CAP,0,boundary claim; CMS effective-date reading; two versions exist
+S02,2026-06-01,99999000101,CAP,30,boundary claim; illustrative 30-day delayed reading
+S03,2026-06-01,99999000101,CAP,1,boundary claim; illustrative 1-day delayed reading
+S04,2026-05-31,99999000101,CAP,0,day before the boundary; preceding publication
+S05,2026-04-30,99999000101,CAP,0,earlier history unavailable
+S06,2026-05-15,99999000101,CAP,30,delayed reading needs the predecessor which is not held
+S07,2026-06-15,00009000301,TAB,0,identifier dropped from the publication in force
+S08,2026-06-15,99999000202,GM,0,claim unit differs from source unit
+S09,2026-07-10,00009000301,TAB,0,leading-zero identifier returns
+S10,2026-07-31,99999000101,CAP,0,future publication must not be used
+S11,2026-08-31,99999000101,CAP,0,last day of the validation interval
+S12,2026-08-15,99999000101,CAP,30,delayed reading inside August
+S13,2026-06-01,12345678901,CAP,0,identifier never published

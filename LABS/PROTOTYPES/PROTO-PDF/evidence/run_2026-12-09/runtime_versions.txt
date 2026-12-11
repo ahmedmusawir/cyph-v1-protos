@@ -1,0 +1,4 @@
+Python 3.12.3
+pdftotext version 24.02.0
+mawk 1.3.4 20240123
+Linux 7.0.0-43-generic

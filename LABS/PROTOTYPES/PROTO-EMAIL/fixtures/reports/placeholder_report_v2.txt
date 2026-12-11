@@ -1,0 +1,4 @@
+PLACEHOLDER REPORT - SYNTHETIC - VERSION 2 (changed content)
+This is not a real report. It contains no pharmacy, patient or claim data.
+Marker for the log scan: CANARY-REPORT-CONTENT-7f3a91
+Lines: 4. Total: 0.00

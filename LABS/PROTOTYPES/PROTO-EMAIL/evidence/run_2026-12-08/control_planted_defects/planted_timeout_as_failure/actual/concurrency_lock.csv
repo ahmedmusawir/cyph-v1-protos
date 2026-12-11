@@ -1,0 +1,2 @@
+check,first_session,second_session_waited_on_lock,state_seen_by_third_session_before_commit,second_session,final_state,claimed_by
+C02,CLAIMED,yes,PREPARED,NOT_CLAIMED:CLAIMED,CLAIMED,c02-s1

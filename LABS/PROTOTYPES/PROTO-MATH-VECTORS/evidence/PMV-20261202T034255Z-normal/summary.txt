@@ -1,0 +1,8 @@
+graded_fail_row=0
+graded_fail_set=0
+helper_fail=0
+integrity_fail=0
+graded_total=69
+graded_pass_row=69
+graded_pass_set=69
+observed=36

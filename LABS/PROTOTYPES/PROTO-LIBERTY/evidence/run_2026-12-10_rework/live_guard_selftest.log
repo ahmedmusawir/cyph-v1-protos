@@ -1,0 +1,17 @@
+planned request                  allowed  -> PASS
+POST                             refused  -> PASS
+DELETE                           refused  -> PASS
+plain http                       refused  -> PASS
+another host                     refused  -> PASS
+host as a prefix of another      refused  -> PASS
+another port                     refused  -> PASS
+user information in the url      refused  -> PASS
+the prescription path            refused  -> PASS
+a path under claims              refused  -> PASS
+the patient path                 refused  -> PASS
+an extra parameter               refused  -> PASS
+a missing parameter              refused  -> PASS
+page size 101                    refused  -> PASS
+page 0                           refused  -> PASS
+a query string in the url        refused  -> PASS
+LIVE-GUARD-SELFTEST: PASS (16 cases)

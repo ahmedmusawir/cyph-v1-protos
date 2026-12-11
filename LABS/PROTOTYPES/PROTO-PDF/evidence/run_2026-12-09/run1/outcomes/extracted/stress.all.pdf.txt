@@ -1,0 +1,58 @@
+    PHARMACY BOOKS / OWEDBOOK                                                                               DRAFT / FICTIONAL DATA
+
+
+
+
+        LOGO          Pharmacy Reimbursement Review
+       placeholder
+                      Example Community Pharmacy and Compounding Center of the Greater Fictional River
+                      Valley at the Old Invented Mill Crossing Shopping Plaza (Synthetic Test Name, Not a Real...
+                      Store DEMO-LONG-NAME-02
+
+    Report period June 1-30, 2026
+    Filter: All Claims
+
+
+
+
+   RECORDED PAID                                     ESTIMATED ALABAMA MINIMUM                 NET DIFFERENCE
+   All claims                                        All claims                                All claims
+
+
+
+   $3,087,666.84                                     $2,334,580.91                             -$753,085.93
+ 1 claim not priced, not included in these totals.
+
+
+
+    Claim detail                                                                                                           8 claims
+
+      Claim ID                 Fill date                            Paid   Estimated Alabama Minimum            Difference vs. Paid
+
+
+      ST-0001                  Jun 01, 2026            $250,000.00                      $350,000.00                +$100,000.00
+
+      ST-0002                  Jun 03, 2026            $350,000.00                      $250,000.00                 -$100,000.00
+
+      ST-0003                  Jun 07, 2026                        $0.01              $1,234,567.90              +$1,234,567.89
+
+      ST-0004                  Jun 10, 2026            $987,654.32                            $0.00                 -$987,654.32
+
+      ST-0005                  Jun 14, 2026            $500,000.00                      $500,000.00                         $0.00
+
+      ST-0006                  Jun 14, 2026          $1,000,000.01                            $0.01               -$1,000,000.00
+
+      ST-0007                  Jun 22, 2026            $123,456.78                        Not priced                   Not priced
+
+      ST-0008                  Jun 29, 2026                       $12.50                     $13.00                        +$0.50
+
+
+
+
+    Difference equals the estimated Alabama minimum minus the recorded payment.
+    Positive means paid below the estimate. Negative means paid above it.
+    "Balance" in the filter names is the same number as Difference vs. Paid.
+
+
+Generated 2026-12-09 15:00 UTC | Synthetic prototype output                                                                   Page 1 of 1
+

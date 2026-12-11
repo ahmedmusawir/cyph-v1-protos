@@ -1,0 +1,4 @@
+# Example only. The real file is ~/.config/cyph-protos/pmv.pgpass (mode 0600),
+# written by scripts/setup_admin.sh. It is outside the repository.
+# host:port:database:user:password
+127.0.0.1:5432:cyph_proto_math_vectors:cyph_pmv_runtime:REPLACE_WITH_GENERATED_PASSWORD

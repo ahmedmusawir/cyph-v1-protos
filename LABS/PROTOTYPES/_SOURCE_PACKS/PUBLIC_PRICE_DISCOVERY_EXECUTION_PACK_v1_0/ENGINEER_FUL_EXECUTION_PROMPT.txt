@@ -1,0 +1,36 @@
+Claudy — execute PROTO-FUL-API through discovery, engineering evidence and a portable review-candidate handoff. This is not recon-only.
+
+SOURCE PACK
+Find PUBLIC_PRICE_DISCOVERY_EXECUTION_PACK_v1_0.zip in the VM Downloads folder. Inspect archive paths, verify SHA256SUMS.txt, and preserve its contents under the existing repo without overwriting unrelated work. If a required file is genuinely missing, report it; do independent work where possible. Read applicable AGENTS/repo instructions.
+
+Repo: ~/NEXTJS/CYBER_PHARMA/cyph-v1-protos
+Active module: LABS/PROTOTYPES/PROTO-FUL-API/
+Authority: README.md v1.0 plus REVIEW_CORRECTIONS_APPLIED.md. QA accepted the contracts with corrections; these are applied and no second contract review is needed. Director authorizes FUL-only execution.
+
+AAC IS ON HOLD
+Do not retrieve/parse AAC lists. Its permission question is with Frank and Coach; no answer has been supplied. Preserve its v1.0 README as held documentation only. Do not extend the math-only waiver. Do not modify/rerun the closed math module.
+
+BOUNDARIES
+No DB connection or installation, frontend, real claims, product credentials, .env loading, hosted product services, gcloud, third-party messages or account login. Public GET/HEAD only within the README budgets. No git add/commit/push, branch switching, reset, repo cleanup, remote change or deletion. Inspect status and preserve current work; do not pull over the uncommitted prototype artifacts. No blind filename guessing or bulk crawling.
+
+FUL DISCOVERY
+Resolve current official dataset, metadata, dictionary and resource IDs. Use the official starting URLs in README; do not confuse current catalog metadata with complete history.
+
+Cover publications effective 2026-05-01, 06-01, 07-01 and 08-01. Find historical file URLs in official listings; record them exactly and report missing months. Separate publication/filename dates from effective dates. Show both specified readings for a June-boundary synthetic claim; Alabama implementation timing remains open.
+
+Exercise bounded documented API retrieval, paging/filter behavior when supported, and official historical-file retrieval separately. Preserve actual status/error evidence. Report API capability and file capability separately, using the README's SUPPORTED/PARTIAL/BLOCKED definitions. A well-evidenced limitation is an acceptable discovery result, not something to hide or bypass.
+
+Observe request/file/byte limits. Check reported size before file body download. Reject over-budget files; cap unknown-length streaming and never present truncated files as complete. Record each FUL file's license/terms, separately from AAC.
+
+Map source identifiers, crosswalk needs, units, decimal precision and date fields. Canonical NDC, if actually supplied and resolvable, is text with exactly 11 digits and leading zeros preserved; retain raw token and conversion method. Do not invent NDCs from grouping IDs or blindly pad ambiguous ten-digit codes. Use decimal strings/Decimal, not float rate parsing.
+
+Produce source register, observed API contract, coverage table, field map, synthetic date-selection examples, rights/packaging record, open decisions, findings, request logs, hashes, reproducible scripts/dependencies, offline synthetic fixtures/checks and ENGINEERING_REPORT.md. Follow the README's complete exit criteria.
+
+PORTABLE HANDOFF
+Build PROTO_FUL_API_HANDOFF_REVIEW_CANDIDATE_v1_0.zip with 00_START_HERE.md, PHASE_4_5_TRANSFER.md, OPEN_DECISIONS.md, RESTORE_WITHOUT_REPOSITORY.md and the code/allowed evidence. Include inventory and SHA256, plus an external ZIP checksum. Include actual QA review records if available; label supplied-text transcripts honestly. Final discovery closure is pending QA review: do not fabricate it.
+
+Extract the ZIP outside the repo. Verify hashes and run offline checks using bundled relative paths and documented dependencies. It must not need the prototype repo, product services or original credentials. Mark live-source availability and any raw-evidence retention limitations honestly. Raw AAC files must never enter this FUL package.
+
+Return the new ZIP under Downloads, its checksum, both route capability statuses, four-month coverage, identifier/unit/precision/date findings, open decisions, offline check results, evidence/report paths and precise blockers. No independent QA certificate or product readiness claim.
+
+Continue through the bounded assignment without routine approval stops. If a genuine permission/input blocks one part, record it and continue independent work. QA Lead reviews the evidence afterward.

@@ -1,0 +1,6 @@
+case_id,scenario,row_expected,set_expected,f8_expected,row_minus_float8_expected,set_minus_float8_expected,row_owed,f8_owed,row_minus_float8_owed,f8_raw_rate,f8_rate,f8_base,f8_scaled_pre_floor,row_rate_rounded,row_qty_product,row_amount_before_floor
+SUP-DIVERGENCE-01,NUMERIC versus binary64 comparison,644.67,644.67,644.66,0.01,0.01,,,,8.3425,8.3425,634.03,64466.99999999999,8.34250,634.03,644.67
+SUP-MIDPOINT-01,synthetic midpoint control,134.08,134.08,134.07,0.01,0.01,,,,0.123445,0.12344,123.44,13407.999999999998,0.12344,123.44,134.08
+V-10#historical-brand-default,blank reference indicator; HISTORICAL desktop Path D brand default,68.24,68.24,68.23,0.01,0.01,,,,0.576,0.576,57.599999999999994,6823.999999999999,0.57600,57.6,68.24
+V-13b#priced-path,"full pricing path (V-02 pricing inputs), overpaid claim, supplied paid operand 40.00",36.24,36.24,36.24,0,0,0,-3.76,3.76,0.2845,0.2845,25.604999999999997,3624.4999999999995,0.28450,25.605,36.245
+V-15,zero rate / Take Action,,,0,,,,-45,,0,0,0,1064,,,

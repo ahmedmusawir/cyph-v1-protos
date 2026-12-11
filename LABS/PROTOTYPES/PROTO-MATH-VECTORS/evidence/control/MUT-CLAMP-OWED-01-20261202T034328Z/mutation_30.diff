@@ -1,0 +1,4 @@
+89c89
+<          e.expected - p.paid_operand AS owed
+---
+>          CASE WHEN e.expected - p.paid_operand < 0 THEN 0 ELSE e.expected - p.paid_operand END /* MUTATION MUT-CLAMP-OWED-01 */ AS owed

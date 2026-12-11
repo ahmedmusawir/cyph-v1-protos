@@ -1,0 +1,3 @@
+# credentials never enter git or evidence; the real pgpass lives outside the repo
+*.pgpass
+config/*.local

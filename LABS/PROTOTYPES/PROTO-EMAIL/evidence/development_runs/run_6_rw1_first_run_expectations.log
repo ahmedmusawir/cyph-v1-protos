@@ -1,0 +1,6 @@
+FAIL  status_faults.csv Q01.1: result: got 'UNRESOLVED status_no_answer=STILL_UNRESOLVED auto_calls=1' want 'UNRESOLVED status_no_answer=STILL_UNRESOLVED auto_calls=0'
+FAIL  totals_rw1.csv N01 simulator totals at the end of the run: result: got 'calls_received=263 calls_dropped=7 status_queries=34 status_queries_without_usable_answer=16 messages_held=249' want 'calls_received=262 calls_dropped=7 status_queries=34 status_queries_without_usable_answer=16 messages_held=248'
+FAIL  totals_rw1.csv N03 ledger records with a provider identifier that match exactly one held message: result: got '241 of 241' want '240 of 240'
+FAIL  totals_rw1.csv N04 ledger records by state: result: got 'PREPARED=0 CLAIMED=0 ACCEPTED=232 REJECTED=5 UNRESOLVED=3 DELIVERED=5 BOUNCED=2 COMPLAINED=3' want 'PREPARED=1 CLAIMED=0 ACCEPTED=231 REJECTED=5 UNRESOLVED=3 DELIVERED=5 BOUNCED=2 COMPLAINED=3'
+FAIL  totals_rw1.csv N05 provider calls the ledger says it started vs calls the simulator saw or dropped for ledger keys: result: got 'ledger=259 simulator=259' want 'ledger=258 simulator=258'
+EXPECTATIONS: 321 passed, 5 failed

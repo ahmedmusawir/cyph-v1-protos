@@ -1,0 +1,3 @@
+# Contract: the FUL slice goes in the private ZIP only, never in the public repo.
+*
+!.gitignore

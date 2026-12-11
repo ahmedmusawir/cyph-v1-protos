@@ -1,0 +1,27 @@
+
+DISCOVERY #1 — Dispensing fee:
+
+“We found the dispensing fee hardcoded in multiple calculation paths. Most of the app uses $10.64, but the edit/recalculation path uses $11.85. So the same claim can be priced differently depending on which part of the app recalculates it. We’re not assuming which number is right — we just need Frank to tell us which fee is the actual business rule, and whether old claims should keep the fee that applied at the time.”
+
+DISCOVERY #2 — Owed calculation:
+
+“We found one calculation path — the import path — subtracts the numbers in the opposite direction from the other paths. So if the pharmacy should have received $100 but only got $80, the other paths correctly show $20 owed, while the import path can turn that into a negative number and then clamp it to $0 owed. We just need Frank to confirm that ‘Owed’ means money the PBM still owes the pharmacy, so we can lock that definition into the web version.”
+
+DISCOVERY #3 -- Quantity Price
+
+“We found one calculation path where WAC pricing ignores the prescription quantity. The other calculation paths multiply the per-unit price by the quantity as expected. So if it’s 90 pills at $1 each, most paths calculate $90, but that one Medicaid workflow effectively calculates $1. We need Frank to confirm whether that one path is intentional or just wrong.”
+
+DISCOVERY #4 -- Brand vs Generic
+
+“We found two calculation paths that disagree about where the brand-vs-generic classification comes from. The import path trusts what the pharmacy claim says, while another path trusts the WAC reference file. So if the claim says generic but the WAC file says brand, the exact same claim can be priced differently. We need Frank to tell us which source should win when they disagree.”
+
+DISCOVERY #5 -- PBM Matching Key
+
+“We found two different PBM-matching methods in the desktop app. One matches claims using the actual PBM fields, while another relies on a combined pbm_key. At least one important PBM rule appears to depend on that key being manually entered in the spreadsheet, so a typo could stop the claim from matching. We need Frank to confirm whether that pbm_key column is intentionally maintained by hand, so the web version can automate it instead.”
+
+
+WHEN THESE BUGS COULD STRIKE
+
+Importing, editing/recalculating, using the Medicaid WAC workflow, conflicting brand/generic data, PBM matching edge cases, or re-pricing old claims after reference-data refreshes. The last one is especially nasty because the desktop replaces some historical reference data, so an old claim can legitimately calculate differently later and the record cannot prove which price vintage originally produced the number.
+
+The app can look fine because the bad behavior isn’t universal — it’s path-dependent. The same claim can be correct today and calculate differently later depending on what action touches it or what reference data it hits.

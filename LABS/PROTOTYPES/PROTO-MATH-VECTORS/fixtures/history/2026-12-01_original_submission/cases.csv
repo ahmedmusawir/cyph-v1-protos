@@ -1,0 +1,41 @@
+case_id,vector_id,scenario,origin,source_ref,calc_kind,na_reason,ref_generic_indicator,claim_flag_generic,qty,aac,ful,wac_package,package_size,package_mult,supplied_rate,supplied_method,fee,total_paid,payment,paid_operand,uc,expected_in,bin,pcn,assumption,note
+V-01,V-01,"AAC hit, brand",original,L3 V-01,priced,,N,,30,4.15230,3.90000,,,,,,10.64,118.00,,118.00,,,,,,FUL present but never consulted for a brand
+V-02,V-02,"AAC hit, generic, FUL higher",original,L3 V-02; M07 V-02,priced,,Y,,90,0.28450,0.31000,,,,,,10.64,22.10,5.00,,,,,,,"total_paid and payment both supplied and no owed figure in the ledger row: no paid operand set (owed continues in V-13)"
+V-03,V-03,"AAC hit, generic, FUL lower",original,L3 V-03,priced,,Y,,90,0.28450,0.19200,,,,,,10.64,25.00,,25.00,,,,,,
+V-04,V-04,"exact tie FUL = AAC, generic",original,L3 V-04,priced,,Y,,60,0.25000,0.25000,,,,,,10.64,,,,,,,,,desktop label on tie was FUL; label not ruled
+V-05,V-05,AAC miss to GWAC,original,L3 V-05,priced,,Y,,30,,,148.50,100,1,,,10.64,50.00,,50.00,,,,,,
+V-06,V-06,"AAC miss to BWAC, 0.96",original,L3 V-06,priced,,N,,30,,,892.34,30,1,,,10.64,800.00,,800.00,,,,,,
+V-07,V-07,"AAC miss, FUL vs GWAC, FUL lower",original,L3 V-07,priced,,Y,,100,,0.18500,24.90,100,1,,,10.64,26.00,,26.00,,,,,,
+V-08,V-08,exact tie FUL = GWAC,original,L3 V-08; M07 V-08 (wac 24.90 pkg 100 mult 1),priced,,Y,,100,,0.24900,24.90,100,1,,,10.64,,,,,,,,,desktop Path A label FUL and Path B label GWAC; label not ruled
+V-09,V-09,"brand, AAC miss, FUL present but excluded",original,L3 V-09,priced,,N,,60,,5.00000,450,60,1,,,10.64,430.00,,430.00,,,,,,ledger gives total_paid but no owed figure
+V-10,V-10,"blank reference indicator, no fallback applied",original,L3 V-10,priced,,,true,100,,,60,100,1,,,10.64,,,,,,,,,blank-indicator fallback is open; this row applies none
+V-10#proposed-fallback-claim-flag,V-10,blank reference indicator; PROPOSED fallback to claim flag (generic),original,L3 V-10; L4 V-10,priced,,,true,100,,,60,100,1,,,10.64,,,,,,,,blank_fallback_claim_flag,observation scenario only; proposal not approved
+V-10#historical-brand-default,V-10,blank reference indicator; HISTORICAL desktop Path D brand default,original,L3 V-10; ledger erratum E-1,priced,,,true,100,,,60,100,1,,,10.64,,,,,,,,blank_default_brand,"superseded desktop behaviour kept as history: 68.24 as written in MATH_SPEC-07, 68.23 in binary64"
+V-11,V-11,quantity retained for a WAC method,original,L3 V-11; L4 V-11,priced,,,,90,,,,,,1.20000,GWAC,10.64,100.00,,100.00,,,,,,superseded Path E figure 11.84 is history only
+V-12,V-12,fee 10.64 on every path,original,L3 V-12; L4 V-12,priced,,,,90,,,,,,0.28450,AAC,10.64,22.10,0.00,22.10,,,,,,superseded Path C fee 11.85 (37.45 / 15.35) is history only; payment is 0.00 so the paid operand is unambiguous
+V-13,V-13,signed subtraction with supplied paid operand 27.10,original,L3 V-13; L4 V-13,owed_only,,,,,,,,,,,,,22.10,5.00,27.10,,36.24,,,,operand 27.10 supplied explicitly; whether total_paid + payment defines paid is open
+V-13b,V-13b,signed subtraction on an overpaid claim,original,L3 V-13b; L4 V-13b,owed_only,,,,,,,,,,,,,40.00,0.00,40.00,,36.24,,,,
+V-14,V-14,negative quantity; not priced,original,L3 V-14; L5,priced,,,,-90,,,,,,0.28450,,10.64,-22.10,,-22.10,,,,,,negative/zero quantity rule is open; this row applies none
+V-14#mechanical-formula,V-14,negative quantity; formula applied mechanically,original,L3 V-14,priced,,,,-90,,,,,,0.28450,,10.64,-22.10,,-22.10,,,,,mechanical_nonpositive_qty,observation scenario only; reproduces the extracted desktop arithmetic
+V-15,V-15,zero rate / Take Action,original,L3 V-15,priced,,,,100,,,,,,0.0,,10.64,45.00,,45.00,,,,,,NULL-versus-0 representation is open
+V-16a,V-16,five-decimal rounding changes the cent (0.1522224),original,L3 V-16,priced,,,,90,,,,,,0.1522224,,10.64,,,,,,,,,full-precision alternative 24.34 is diagnostic only
+V-16b,V-16,five-decimal rounding changes the cent (0.1232246),original,L3 V-16,priced,,,,90,,,,,,0.1232246,,10.64,,,,,,,,,full-precision alternative 21.73 is diagnostic only
+V-16c,V-16,five-decimal rounding changes the cent (0.086888),original,L3 V-16,priced,,,,90,,,,,,0.086888,,10.64,,,,,,,,,full-precision alternative 18.45 is diagnostic only
+V-17,V-17,floor boundary,original,L3 V-17,priced,,,,3,,,,,,0.07,,10.64,,,,,,,,,
+V-18,V-18,BIN 004146 matched on BIN only,original,L3 V-18,bin_probe,,,,,,,,,,,,,,,,,,004146,,,minimal synthetic probe; key representation is a proposal
+V-18-CONTAM,V-18,contaminated BIN with Excel apostrophe; extracted behaviour,original,L3 V-18; L4 V-18,bin_probe,,,,,,,,,,,,,,,,,,'004146,,,no normalizer applied
+V-18-CONTAM#proposed-normalizer,V-18,contaminated BIN; PROPOSED non-digit stripping,original,L3 V-18; L4 V-18,bin_probe,,,,,,,,,,,,,,,,,,'004146,,bin_strip_nondigits,observation scenario only; proposal not approved
+V-19,V-19,cash detection versus a valid PBM match,original,L3 V-19; L5,non_arithmetic,"no arithmetic; payer classification is outside this proof. Extracted: blank insurance text demotes a BIN+PCN match to Cash. Proposed: a valid match wins. Open; owner Director/Coach",,,,,,,,,,,,,,,,,610279,1234,,
+V-20,V-20,Medicare overrides PBM; Tricare to Federal,original,L3 V-20; L5,non_arithmetic,"no arithmetic; the ledger records no money change. Medicare reference source and classification are outside this proof",,,,,,,,,,,,,,,,,610097,9999,,
+V-21,V-21,reference classification wins over the claim flag,original,L3 V-21; L4 V-21,priced,,N,true,90,0.28450,0.19200,,,,,,10.64,25.00,,25.00,,,,,,
+S-01#uc-statute,S-01,U&C cap; statute reading min(ladder; U&C),original,L7 S-01,priced,,Y,,30,1.00000,,,,,,,10.64,30.00,,30.00,35.00,,,,uc_statute,observation scenario only; fee on the U&C leg is open
+S-01#uc-fee-on-uc,S-01,U&C cap; Frank-summary reading min(ladder; U&C + fee),original,L7 S-01,priced,,Y,,30,1.00000,,,,,,,10.64,30.00,,30.00,35.00,,,,uc_fee_on_uc,observation scenario only; fee on the U&C leg is open
+S-02,S-02,fractional quantity,original,L7 S-02,priced,,Y,,42.5,0.37800,,,,,,,10.64,20.00,,20.00,,,,,,
+S-03#rate-0.02977,S-03,demo-screen reconciliation; candidate stored rate 0.02977,original,L7 S-03,priced,,,,90,,,,,,0.02977,,10.64,3.99,,3.99,,,,,,informational; displayed 2 dp rate is not an input
+S-03#rate-0.02978,S-03,demo-screen reconciliation; candidate stored rate 0.02978,original,L7 S-03,priced,,,,90,,,,,,0.02978,,10.64,3.99,,3.99,,,,,,informational
+S-03#rate-0.02979,S-03,demo-screen reconciliation; candidate stored rate 0.02979,original,L7 S-03,priced,,,,90,,,,,,0.02979,,10.64,3.99,,3.99,,,,,,informational
+S-03#rate-0.0298,S-03,demo-screen reconciliation; candidate stored rate 0.0298,original,L7 S-03,priced,,,,90,,,,,,0.0298,,10.64,3.99,,3.99,,,,,,informational
+SUP-MIDPOINT-01,SUP-MIDPOINT-01,synthetic midpoint control,supplemental,C5.3,priced,,Y,,1000,0.123445,,,,,,,10.64,,,,,,,,,synthetic rounding-mode control; not a claim about feed rates
+SUP-DIVERGENCE-01,SUP-DIVERGENCE-01,NUMERIC versus binary64 comparison,supplemental,C5.3,priced,,,,76,,,,,,8.34250,,10.64,,,,,,,,,no paid amount supplied
+SUP-ZERO-QTY-01,SUP-ZERO-QTY-01,zero quantity; not priced,supplemental,C6 zero-qty probe; L6H,priced,,,,0,,,,,,0.28450,,10.64,,,,,,,,,inputs invented for the probe; negative/zero quantity rule is open
+SUP-ZERO-QTY-01#mechanical-formula,SUP-ZERO-QTY-01,zero quantity; formula applied mechanically,supplemental,C6 zero-qty probe; L6H,priced,,,,0,,,,,,0.28450,,10.64,,,,,,,,mechanical_nonpositive_qty,observation scenario only

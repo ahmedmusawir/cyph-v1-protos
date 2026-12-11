@@ -1,0 +1,6 @@
+# Credentials and endpoints live outside the module; this is a second fence.
+*.pgpass
+*.endpoint
+*.env
+.env*
+__pycache__/

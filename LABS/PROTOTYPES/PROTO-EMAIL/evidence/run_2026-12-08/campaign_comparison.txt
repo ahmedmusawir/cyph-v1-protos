@@ -1,0 +1,19 @@
+campaign 1: /home/moose/NEXTJS/CYBER_PHARMA/cyph-v1-protos/LABS/PROTOTYPES/PROTO-EMAIL/evidence/run_2026-12-08/campaign_1 (2026-12-08T05:57:17Z to 2026-12-08T05:59:33Z)
+campaign 2: /home/moose/NEXTJS/CYBER_PHARMA/cyph-v1-protos/LABS/PROTOTYPES/PROTO-EMAIL/evidence/run_2026-12-08/campaign_2 (2026-12-08T06:04:03Z to 2026-12-08T06:06:17Z)
+concurrency.csv          rows=1    34fd94f21e9b829b04f10284bb310065f8119dcb4ab1e1b24758948915bbd5bb SAME
+concurrency_lock.csv     rows=1    556d00f540ee36afc77591c16039f129b248474f89c69e554dfe2cea981bc279 SAME
+events.csv               rows=16   36090832f30147f177da1bc2cd954c3d180d83f5c5c31c9b64acd2e833f66de0 SAME
+histories.csv            rows=43   fc9fcdacac5045f3035f5b240c5b2fa23166aeed56ecc532b86fcdf361e9b613 SAME
+ledger_history.csv       rows=220  9aea42947e142af4fc43f8d45c11c3dfaf6f44e510257ab84064c1c4761aaa47 SAME
+ledger_sends.csv         rows=243  5b1d004a4e95b48a63801ea33f98cbb74e68e0500f0b8736eaa90057e09badea SAME
+prepared.csv             rows=3    23e93d77ba2fa811ac7fe041565eecf61854f9e0586fb5d01160de79e42d9fb7 SAME
+provider_events.csv      rows=18   e161156bfe202b0875d00567d8d38ef6238f519ec64f87ddf2e7bef20acdbe55 SAME
+provider_messages.csv    rows=241  bfdeee9778c4e58723efed56be69caa610a32ad273bc46328e57912254e391b6 SAME
+refusals.csv             rows=24   ac2de8aa1e1c61eff7cb6e825836556f56546d7e3d3bbd81c41a73fd5df2725a SAME
+scenarios.csv            rows=53   bb7a5e67f877b99b1b9abc9e84c1f7810a55c829339c2aebb9ed2e37a1a7c33f SAME
+simulator.csv            rows=8    9d19c1700ebb0e754e8079b19410e0385d2ff9123b89e9d081ec5ee786c4261a SAME
+totals.csv               rows=13   011556082d6dff24665cbb8c8ecbabf5d30f5c7c9f201cfc58c969bc1df1a3db SAME
+transitions.csv          rows=70   ad23426c77341d399d0689b3ef8892520a2c2dcd1e1491b629d3e91f724009b8 SAME
+versions.csv             rows=2    c6fadbd921deacf1d9ea9ebdedb42645217bb63c3e9b2af5184ab1b34296c16b SAME
+writes.csv               rows=45   3db296ea02c2a7d831183e5834938cbe12f23e8ef1e1311408ba24d9ec9a4152 SAME
+CAMPAIGNS COMPARE: IDENTICAL (16 outcome files)

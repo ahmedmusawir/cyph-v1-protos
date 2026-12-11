@@ -1,0 +1,8 @@
+{
+  "_status": "PROVISIONAL. Taken from Frank's imports.py (lines 3066-3067, 3091, 3127) and guesses. Part B has not confirmed any of these names. Change this file after Part B, not the importer.",
+  "claim_id_parts": ["ScriptNumber", "RefillNumber"],
+  "fill_date": "DateSubmitted",
+  "paid": "RepliedTotal",
+  "drug_code": "NDC",
+  "quantity": "Quantity"
+}

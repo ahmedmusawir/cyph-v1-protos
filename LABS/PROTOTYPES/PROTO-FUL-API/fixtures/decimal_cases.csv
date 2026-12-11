@@ -1,0 +1,13 @@
+raw,valid,expected_decimal,expected_scale,why
+0.636731,yes,0.636731,6,six places as in the 2026-03 to 2026-05 publications
+0.32216,yes,0.32216,5,trailing zero already stripped by the source (2026-06 onward)
+0.004650,yes,0.004650,6,small rate: trailing zero preserved in the raw string
+1193.621336,yes,1193.621336,6,large rate
+30,yes,30,0,integer string
+0.1,yes,0.1,1,exact in Decimal although not exact in binary float
+"1,250.00",no,,,thousands separator
+1.2e3,no,,,exponent
+-0.5,no,,,sign
+,no,,,blank is not zero
+N/A,no,,,text
+.5,no,,,no leading digit

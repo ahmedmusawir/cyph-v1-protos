@@ -1,0 +1,124 @@
+case_id,field,grade_mode,expected_value,open_dependency,source_ref
+V-01,method,GRADED,AAC,,L3 V-01
+V-01,rate_rounded,GRADED,4.15230,,L3 V-01 (rate 4.1523)
+V-01,expected,GRADED,135.20,,L3 V-01
+V-01,owed,GRADED,17.20,,L3 V-01
+V-02,method,GRADED,AAC,,L3 V-02 (row 4: FUL > AAC to AAC)
+V-02,rate_rounded,GRADED,0.28450,,L3 V-02
+V-02,expected,GRADED,36.24,,L3 V-02
+V-02,owed,NOT-APPLICABLE,,definition of paid,ledger row gives no owed figure; total_paid and payment both present
+V-03,method,GRADED,FUL,,L3 V-03
+V-03,rate_rounded,GRADED,0.19200,,L3 V-03
+V-03,expected,GRADED,27.92,,L3 V-03
+V-03,owed,GRADED,2.92,,L3 V-03
+V-04,method,OBSERVED,FUL,tie label,L3 V-04 desktop label; proposed FUL on tie; not ruled
+V-04,rate_rounded,GRADED,0.25000,,L3 V-04
+V-04,expected,GRADED,25.64,,L3 V-04
+V-04,owed,NOT-APPLICABLE,,,no paid amount in the ledger row
+V-05,method,GRADED,GWAC,,L3 V-05
+V-05,wac_unit_trunc,GRADED,1.48500,,L3 V-05 (per-unit trunc5 = 1.485)
+V-05,rate_rounded,GRADED,1.48500,,L3 V-05
+V-05,expected,GRADED,55.19,,L3 V-05
+V-05,owed,GRADED,5.19,,L3 V-05
+V-06,method,GRADED,BWAC,,L3 V-06
+V-06,wac_unit_trunc,GRADED,29.74466,,L3 V-06
+V-06,raw_rate,GRADED,28.5548736,,L3 V-06 (29.74466 x 0.96)
+V-06,rate_rounded,GRADED,28.55487,,L3 V-06
+V-06,expected,GRADED,867.28,,L3 V-06
+V-06,owed,GRADED,67.28,,L3 V-06
+V-07,method,GRADED,FUL,,L3 V-07
+V-07,wac_unit_trunc,GRADED,0.24900,,L3 V-07 (24.90/100/1 to 0.249)
+V-07,rate_rounded,GRADED,0.18500,,L3 V-07
+V-07,expected,GRADED,29.14,,L3 V-07
+V-07,owed,GRADED,3.14,,L3 V-07
+V-08,method,OBSERVED,,tie label,L3 V-08: Path A FUL and Path B GWAC; proposed FUL; not ruled
+V-08,rate_rounded,GRADED,0.24900,,L3 V-08
+V-08,expected,GRADED,35.54,,L3 V-08
+V-08,owed,NOT-APPLICABLE,,,no paid amount in the ledger row
+V-09,method,GRADED,BWAC,,L3 V-09
+V-09,wac_unit_trunc,GRADED,7.50000,,L3 V-09 (450/60/1 to 7.5)
+V-09,raw_rate,GRADED,7.2,,L3 V-09 (7.5 x 0.96)
+V-09,rate_rounded,GRADED,7.20000,,L3 V-09
+V-09,expected,GRADED,442.64,,L3 V-09
+V-09,owed,OBSERVED,,,ledger row supplies total_paid 430.00 but states no owed figure; none invented
+V-10,status,OBSERVED,,blank-indicator fallback,L3 V-10; contract 6: nothing graded that depends on the fallback
+V-10,expected,OBSERVED,,blank-indicator fallback,L3 V-10
+V-10,owed,NOT-APPLICABLE,,,no paid amount in the ledger row
+V-10#proposed-fallback-claim-flag,method,OBSERVED,GWAC,blank-indicator fallback,L3 V-10 Path A/B
+V-10#proposed-fallback-claim-flag,rate_rounded,OBSERVED,0.60000,blank-indicator fallback,L4 V-10
+V-10#proposed-fallback-claim-flag,expected,OBSERVED,70.64,blank-indicator fallback,L4 V-10 proposed corrected expectation; no approval implied
+V-10#proposed-fallback-claim-flag,owed,NOT-APPLICABLE,,,no paid amount in the ledger row
+V-10#historical-brand-default,method,OBSERVED,BWAC,blank-indicator fallback,L3 V-10 Path D (historical)
+V-10#historical-brand-default,rate_rounded,OBSERVED,0.57600,blank-indicator fallback,L3 V-10 Path D (historical)
+V-10#historical-brand-default,expected,OBSERVED,68.24,blank-indicator fallback,MATH_SPEC-07 as written; ledger erratum E-1 gives 68.23 in binary64
+V-10#historical-brand-default,owed,NOT-APPLICABLE,,,no paid amount in the ledger row
+V-11,rate_rounded,GRADED,1.20000,,L4 V-11
+V-11,expected,GRADED,118.64,,L4 V-11
+V-11,owed,GRADED,18.64,,L4 V-11
+V-12,rate_rounded,GRADED,0.28450,,L3 V-12
+V-12,expected,GRADED,36.24,,L4 V-12
+V-12,owed,GRADED,14.14,,L4 V-12
+V-13,expected,NOT-APPLICABLE,,,expected 36.24 is a supplied operand here
+V-13,owed,GRADED,9.14,,L4 V-13; contract 6: 36.24 - 27.10
+V-13b,expected,NOT-APPLICABLE,,,expected 36.24 is a supplied operand here
+V-13b,owed,GRADED,-3.76,,L4 V-13b; contract 6: 36.24 - 40.00
+V-14,status,OBSERVED,,negative/zero quantity,L3 V-14; L5
+V-14,expected,OBSERVED,,negative/zero quantity,L5: no rule; recommendation is not to price
+V-14,owed,OBSERVED,,negative/zero quantity,L3 V-14: must not silently yield +7.13
+V-14#mechanical-formula,expected,OBSERVED,-14.97,negative/zero quantity,L3 V-14 extracted desktop result
+V-14#mechanical-formula,owed,OBSERVED,7.13,negative/zero quantity,L3 V-14 extracted desktop result
+V-15,status,GRADED,TAKE_ACTION,,L3 V-15; contract 6: explicit unpriceable/Take Action status
+V-15,expected,OBSERVED,0.00,NULL versus 0 representation,L3 V-15 desktop 0.00; proposed NULL with status
+V-15,owed,OBSERVED,0.00,NULL versus 0 representation,L3 V-15 desktop 0.00; proposed NULL with status
+V-16a,rate_rounded,GRADED,0.15222,,L3 V-16
+V-16a,expected,GRADED,24.33,,L3 V-16
+V-16a,owed,NOT-APPLICABLE,,,no paid amount in the ledger row
+V-16b,rate_rounded,GRADED,0.12322,,hand: 0.1232246 x 100000 = 12322.46; fraction below one half; keep 12322
+V-16b,expected,GRADED,21.72,,L3 V-16
+V-16b,owed,NOT-APPLICABLE,,,no paid amount in the ledger row
+V-16c,rate_rounded,GRADED,0.08689,,hand: 0.086888 x 100000 = 8688.8; fraction above one half; step to 8689
+V-16c,expected,GRADED,18.46,,L3 V-16
+V-16c,owed,NOT-APPLICABLE,,,no paid amount in the ledger row
+V-17,rate_rounded,GRADED,0.07000,,L3 V-17 (rate 0.07)
+V-17,expected,GRADED,10.85,,L3 V-17
+V-17,owed,NOT-APPLICABLE,,,no paid amount in the ledger row
+V-18,status,GRADED,MATCH,,L3 V-18: 004146 matched on BIN only
+V-18,method,OBSERVED,4146,key format proposal,L3 V-18 extracted lstrip gives 4146; web key representation is proposed
+V-18-CONTAM,status,OBSERVED,NO_MATCH,apostrophe normalization proposal,L3 V-18 extracted: contaminated value does not match
+V-18-CONTAM#proposed-normalizer,status,OBSERVED,MATCH,apostrophe normalization proposal,L4 V-18 proposed normalizer
+V-19,status,NOT-APPLICABLE,,cash override,non-arithmetic; both behaviours recorded in the case row
+V-19,expected,NOT-APPLICABLE,,cash override,no money in this vector
+V-19,owed,NOT-APPLICABLE,,cash override,no money in this vector
+V-20,status,NOT-APPLICABLE,,Medicare reference source,non-arithmetic; see integrity check STRUCT-V20
+V-20,expected,NOT-APPLICABLE,,,no money change in this vector
+V-20,owed,NOT-APPLICABLE,,,no money change in this vector
+V-21,method,GRADED,AAC,,L4 V-21: reference says brand; ladder row 2
+V-21,rate_rounded,GRADED,0.28450,,L4 V-21
+V-21,expected,GRADED,36.24,,L4 V-21
+V-21,owed,GRADED,11.24,,L4 V-21
+S-01#uc-statute,expected,OBSERVED,35.00,U&C fee leg,L7 S-01 statute reading
+S-01#uc-statute,owed,OBSERVED,5.00,U&C fee leg,L7 S-01 statute reading
+S-01#uc-fee-on-uc,expected,OBSERVED,40.64,U&C fee leg,L7 S-01 Frank-summary reading
+S-01#uc-fee-on-uc,owed,OBSERVED,10.64,U&C fee leg,L7 S-01 Frank-summary reading
+S-02,method,GRADED,AAC,,L7 S-02
+S-02,rate_rounded,GRADED,0.37800,,L7 S-02
+S-02,expected,GRADED,26.70,,L7 S-02
+S-02,owed,GRADED,6.70,,L7 S-02
+S-03#rate-0.02977,expected,OBSERVED,13.31,display precision,L7 S-03 informational
+S-03#rate-0.02977,owed,OBSERVED,,display precision,L7 S-03 gives no owed for this candidate
+S-03#rate-0.02978,expected,OBSERVED,13.32,display precision,L7 S-03 informational
+S-03#rate-0.02978,owed,OBSERVED,9.33,display precision,L7 S-03 demo screen
+S-03#rate-0.02979,expected,OBSERVED,13.32,display precision,L7 S-03 informational
+S-03#rate-0.02979,owed,OBSERVED,9.33,display precision,L7 S-03 demo screen
+S-03#rate-0.0298,expected,OBSERVED,13.32,display precision,L7 S-03 informational
+S-03#rate-0.0298,owed,OBSERVED,9.33,display precision,L7 S-03 demo screen
+SUP-MIDPOINT-01,rate_rounded,GRADED,0.12344,,C5.3 hand derivation: 12344.5 ties to even 12344
+SUP-MIDPOINT-01,expected,GRADED,134.08,,C5.3: 1000 x 0.12344 = 123.44; + 10.64 = 134.08
+SUP-MIDPOINT-01,owed,NOT-APPLICABLE,,,no paid amount supplied
+SUP-DIVERGENCE-01,expected,GRADED,644.67,,C5.3: 76 x 8.34250 = 634.03000; + 10.64 = 644.67000
+SUP-DIVERGENCE-01,owed,NOT-APPLICABLE,,,C5.3: no owed assertion without a supplied paid amount
+SUP-ZERO-QTY-01,status,OBSERVED,,negative/zero quantity,C6; L6H: whether zero quantity is Take Action is open
+SUP-ZERO-QTY-01,expected,OBSERVED,,negative/zero quantity,C6
+SUP-ZERO-QTY-01,owed,NOT-APPLICABLE,,,no paid amount supplied
+SUP-ZERO-QTY-01#mechanical-formula,expected,OBSERVED,10.64,negative/zero quantity,L6H: formula gives expected = fee when rate > 0
+SUP-ZERO-QTY-01#mechanical-formula,owed,NOT-APPLICABLE,,,no paid amount supplied

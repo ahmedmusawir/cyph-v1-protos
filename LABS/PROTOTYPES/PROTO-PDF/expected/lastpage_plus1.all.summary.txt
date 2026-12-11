@@ -1,0 +1,9 @@
+fixture=lastpage_plus1
+filter=all
+claim_count=35
+priced_in_selection=34
+recorded_paid_cents=464363
+estimated_minimum_cents=457507
+net_difference_cents=-6856
+unpriced_in_fixture=1
+pages=3

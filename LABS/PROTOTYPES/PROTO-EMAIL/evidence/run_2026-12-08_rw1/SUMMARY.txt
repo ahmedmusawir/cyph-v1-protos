@@ -1,0 +1,8 @@
+1 guard self-test: PASS
+2 guard identity control: PASS
+3 campaign 1 (empty database): PASS
+4 control 1: wrong expectation: PASS
+5 controls 2, 3 and 4: planted defects: PASS
+6 campaign 2 (empty database): PASS
+7 campaigns compared: PASS
+RUN_ALL: ALL OK

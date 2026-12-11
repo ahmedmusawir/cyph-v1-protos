@@ -1,0 +1,48 @@
+    PHARMACY BOOKS / OWEDBOOK                                                                                DRAFT / FICTIONAL DATA
+
+
+
+
+       LOGO            Pharmacy Reimbursement Review
+       placeholder
+                       Example Community Pharmacy | Store DEMO-01
+
+
+
+    Report period June 1-30, 2026
+    Filter: Negative Balances Figures cover claims with a negative balance only.
+
+
+
+
+   RECORDED PAID                                      ESTIMATED ALABAMA MINIMUM                    NET DIFFERENCE
+   Negative balances only                             Negative balances only                       Negative balances only
+
+
+
+   $129.40                                            $118.38                                      -$11.02
+ 2 claims not priced, not included in these totals.
+
+
+
+    Claim detail                                                                                                             3 claims
+
+      Claim ID                 Fill date                           Paid        Estimated Alabama Minimum          Difference vs. Paid
+
+
+      MX-0007                  Jun 12, 2026                    $40.00                            $36.24                      -$3.76
+
+      MX-0009                  Jun 18, 2026                    $88.40                            $81.15                      -$7.25
+
+      MX-0012                  Jun 30, 2026                      $1.00                            $0.99                      -$0.01
+
+
+
+
+    Difference equals the estimated Alabama minimum minus the recorded payment.
+    Positive means paid below the estimate. Negative means paid above it.
+    "Balance" in the filter names is the same number as Difference vs. Paid.
+
+
+Generated 2026-12-09 15:00 UTC | Synthetic prototype output                                                                     Page 1 of 1
+

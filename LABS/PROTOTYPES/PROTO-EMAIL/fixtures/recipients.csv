@@ -1,0 +1,5 @@
+pharmacy_id,recipient_norm
+PH-A,billing@pbm-one.example
+PH-A,claims@pbm-two.example
+PH-B,billing@pbm-one.example
+PH-B,billing@pbm-three.example

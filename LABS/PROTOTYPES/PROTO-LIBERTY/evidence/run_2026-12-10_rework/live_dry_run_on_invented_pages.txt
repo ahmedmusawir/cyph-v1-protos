@@ -1,0 +1,103 @@
+Dry run of the Part B and Part C scripts on INVENTED pages, after the rework (2026-12-10).
+No socket, no credentials file, no live folder: LIBERTY_DRYRUN_DIR pointed at a scratch folder.
+scripts/live/* is byte-identical to the candidate; the shared code that changed is scripts/plb/importer.py and sql/*.
+Live guard self-test: LIVE-GUARD-SELFTEST: PASS (16 cases)
+
+===== dryrun (released by the leak check)
+request  1  step S1  status 200  bytes 1,605  rows 5  2 ms
+request  2  step S2  status 200  bytes 1,605  rows 5  1 ms
+request  3  step S3  status 200  bytes 1,608  rows 5  4 ms
+request  4  step S4  status 200  bytes 31,999  rows 100  1 ms
+request  5  step S4  status 200  bytes 32,112  rows 100  2 ms
+request  6  step S4  status 200  bytes 10,601  rows 33  1 ms
+request  7  step S5  status 200  bytes 14  rows 0  1 ms
+request  8  step S6  status 200  bytes 332  rows 1  2 ms
+S7 skipped: S6 returned at least one row
+request  9  step S8  status 200  bytes 14  rows 0  1 ms
+requests used: 9 of 40
+
+===== live_profile (released by the leak check)
+## 1. Requests
+requests made: 9 (limit 40)
+step S1  requests 1  statuses 200  rows 5
+step S2  requests 1  statuses 200  rows 5
+step S3  requests 1  statuses 200  rows 5
+step S4  requests 3  statuses 200  rows 100,100,33
+step S5  requests 1  statuses 200  rows 0
+step S6  requests 1  statuses 200  rows 1
+step S8  requests 1  statuses 200  rows 0
+
+## 2. Response envelope
+9 responses: object with keys: Claims(list)
+
+## 3. Fields in the week's rows (233 rows)
+field | in rows | types | empty | distinct | person-flag | length | most common masked patterns
+ScriptNumber | 233 | number (whole) 233 | 0% | 117 | no | 7-7 | 9999999 (100%)
+RefillNumber | 233 | number (whole) 233 | 0% | 2 | no | 1-1 | 9 (100%)
+Coverage | 233 | text 233 | 0% | 2 | no | 10-10 | AAAAAAAA-A (100%)
+DateSubmitted | 233 | text 233 | 0% | 233 | no | 19-19 | 9999-99-99A99:99:99 (100%)
+RepliedTotal | 233 | number (decimal) 233 | 0% | 23 | no | 4-5 | 99.99 (69%); 9.99 (13%); 99.9 (9%)
+BIN | 233 | text 233 | 0% | 1 | no | 6-6 | 999999 (100%)
+PCN | 233 | text 233 | 0% | 1 | no | 3-3 | AAA (100%)
+AuthNumber | 233 | text 186, null 47 | 20% | 186 | no | 12-12 | AAA999999999 (100%)
+NDC | 233 | text 233 | 0% | 7 | no | 13-13 | 99999-9999-99 (100%)
+Quantity | 233 | number (whole) 174, number (decimal) 59 | 0% | 2 | no | 2-3 | 99 (75%); 9.9 (25%)
+Patient.Id | 233 | number (whole) 233 | 0% | withheld | YES | withheld | withheld
+Patient.Name.FirstName | 233 | text 233 | 0% | withheld | YES | withheld | withheld
+Patient.Name.LastName | 233 | text 233 | 0% | withheld | YES | withheld | withheld
+fields not present in every row: none
+
+## 4. Numbers and signs (fields not person-flagged)
+ScriptNumber: numeric values 233, below zero 0, exactly zero 0
+RefillNumber: numeric values 233, below zero 0, exactly zero 117
+RepliedTotal: numeric values 233, below zero 22, exactly zero 0
+BIN: numeric values 233, below zero 0, exactly zero 0
+Quantity: numeric values 233, below zero 0, exactly zero 0
+
+## 5. Dates
+DateSubmitted: no zone 233; inside the requested week 100% of 233
+
+## 6. Paging
+same request twice (S1, S2): same rows yes, same order yes
+page 2 against page 1 at page size 5: rows in common 0
+pages 1 and 2 at size 5 equal the first 10 rows at size 100: yes
+week at page size 100: pages 3, rows per page 100,100,33
+rows 233, distinct rows 233, rows seen on more than one page 0
+end of the week reached: yes
+one page past the end (S5): status 200, rows 0, body bytes 14
+ordering across the week's rows, by field:
+  ScriptNumber: never decreases
+  DateSubmitted: never decreases
+  BIN: never decreases
+  (fields not listed are not in order)
+
+## 7. Window ends (S6, S7)
+probe field: DateSubmitted
+S6 (start and end both at the row's instant): status 200, rows 1, the probed row is among them: yes
+
+## 8. History (S8)
+one row asked for from a month 24 months back: status 200, rows 0
+
+## 9. Response headers
+header names: Content-Type, Set-Cookie, X-RateLimit-Remaining
+rate-limit header X-RateLimit-Remaining: first 57, last 57
+
+===== live_import (released by the leak check)
+## Part C: the saved pages through the importer (numbers only)
+pages replayed: 3; rows in them: 233; page size used: 100
+the week was read to its end in Part B: yes
+first import: status succeeded, pages stored 3, received 233, inserted 211, updated 0, unchanged 0, rejected 22; received = inserted + updated + unchanged + rejected: holds
+  rejected, by reason: negative paid amount: 22
+second import of the same pages: status succeeded, pages stored 3, received 233, inserted 0, updated 0, unchanged 211, rejected 22; received = inserted + updated + unchanged + rejected: holds
+  rejected, by reason: negative paid amount: 22
+claims stored: 211; history entries: 0
+second import changed nothing: yes
+unknown field names dropped at the door: 5
+  dropped field AuthNumber: on 233 rows
+  dropped field BIN: on 233 rows
+  dropped field Coverage: on 233 rows
+  dropped field PCN: on 233 rows
+  dropped field Patient: on 233 rows
+identifier check on the raw rows (ScriptNumber + RefillNumber): rows 233, distinct identifiers 233, identifiers on more than one row 0, most rows for one identifier 1
+prescription numbers with more than one refill number in the week: 116 (the refill part separates them: yes)
+location check: NOT exercised (the adapter supplies the store's own NPI)

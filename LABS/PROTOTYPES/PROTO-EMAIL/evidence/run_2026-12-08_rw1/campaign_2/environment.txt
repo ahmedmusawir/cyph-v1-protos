@@ -1,0 +1,12 @@
+started_utc=2026-12-08T07:59:59Z
+finished_utc=2026-12-08T08:02:21Z
+identity=cyph_proto_email|cyph_pem_runtime|cyph_pem_runtime|f|127.0.0.1|54340
+server_version=17.12 (Ubuntu 17.12-1.pgdg24.04+1)
+server_version_num=170012
+client=psql (PostgreSQL) 19.0 (Ubuntu 19.0-2.pgdg24.04+1)
+endpoint_kind=tcp
+python=3.12.3
+concurrency_trials=200
+simulated_clock_start=1767603600
+simulated_clock_end=1768276444
+status=sections_with_errors=0

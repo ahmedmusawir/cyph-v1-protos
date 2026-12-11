@@ -1,0 +1,9 @@
+seq,source_code,http_status,outcome,message
+C01,FUL,403,COULD_NOT_CHECK,could not check for updates (HTTP 403)
+C02,FUL,200,NEW_RELEASE_LISTED,checked: new release listed: 2026-03 2026-04
+C03,FUL,200,NEW_RELEASE_LISTED,checked: new release listed: 2026-05
+C04,FUL,403,COULD_NOT_CHECK,could not check for updates (HTTP 403)
+C05,FUL,200,NEW_RELEASE_LISTED,checked: new release listed: 2026-06
+C06,FUL,200,NO_NEW_RELEASE,checked: no new release
+C07,AAC,200,NEW_RELEASE_LISTED,checked: new release listed: 2026-04 2026-05 2026-06
+C08,WAC,200,NEW_RELEASE_LISTED,checked: new release listed: 2026-05 2026-06 2026-07
